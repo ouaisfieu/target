@@ -6,6 +6,7 @@ Aucune dépendance hors bibliothèque standard.
 """
 import csv
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -18,12 +19,14 @@ import graphiques
 import pages_a
 import pages_b
 import pages_d
-from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, POLE, SYSTEME
-from pages_e import CORRESPONDANCE, SCENARIOS
+from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, SYSTEME
+from pages_e import CORRESPONDANCE, RECHERCHE, SCENARIOS
 from sources import S
 
 SITE = "Vulnérabilités belges"
 MAJ = "26 décembre 2026"
+MAJ_ISO = "2026-12-26"
+URL = "https://ouaisfieu.github.io/target/"
 GROUPES = [
     ("État", ["gouvernance", "finances", "justice", "criminalite"]),
     ("Économie", ["economie", "emploi", "epargne", "euroclear"]),
@@ -56,6 +59,7 @@ NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8
            12: "douze", 13: "treize", 14: "quatorze", 15: "quinze", 16: "seize", 19: "dix-neuf", 20: "vingt", 21: "vingt et un",
            22: "vingt-deux"}
 utilisees = {}
+index_recherche = []
 
 
 def typo(t):
@@ -136,7 +140,7 @@ def menu(actif):
 <div class="barre"><a class="marque" href="index.html">{SITE}</a>
 <nav aria-label="Principale"><ul>
 <li class="themes"><details><summary{ouvert}>Domaines</summary><ul>{themes}</ul></details></li>
-{lien("systeme", "Interactions")}{lien("scenarios", "Scénarios")}{lien("critique", "Autocritique")}{lien("sources", "Sources")}
+{lien("systeme", "Interactions")}{lien("scenarios", "Scénarios")}{lien("critique", "Autocritique")}{lien("sources", "Sources")}{lien("recherche", "Rechercher")}
 </ul></nav></div></header>"""
 
 
@@ -156,6 +160,9 @@ def page(slug, titre, description, corps, notes=None):
     corps = re.sub(r"<h2>(.*?)</h2>", ancre, corps)
     if notes:
         corps += notes.liste()
+    indexer(slug, titre, corps)
+    adresse = URL + ("" if slug == "index" else f"{slug}.html")
+    apercu = html.escape(typo(re.sub(r"<.*?>", "", description)), quote=True)
     entier = SITE if slug == "index" else f"{re.sub('<.*?>', '', titre)} · {SITE}"
     (RACINE / f"{slug}.html").write_text(f"""<!DOCTYPE html>
 <html lang="fr">
@@ -163,7 +170,19 @@ def page(slug, titre, description, corps, notes=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{entier}</title>
-<meta name="description" content="{html.escape(re.sub(r'<.*?>', '', description), quote=True)}">
+<meta name="description" content="{apercu}">
+<link rel="canonical" href="{adresse}">
+<meta property="og:type" content="{'website' if slug == 'index' else 'article'}">
+<meta property="og:site_name" content="{SITE}">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="{html.escape(typo(re.sub('<.*?>', '', titre)), quote=True)}">
+<meta property="og:description" content="{apercu}">
+<meta property="og:url" content="{adresse}">
+<meta property="og:image" content="{URL}assets/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{SITE} : ce qui fragilise la Belgique, et ce qu'on en sait vraiment">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
 <link rel="preload" href="assets/polices/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -180,6 +199,21 @@ def page(slug, titre, description, corps, notes=None):
 </body>
 </html>
 """, encoding="utf-8")
+
+
+def indexer(slug, titre, corps):
+    """Découpe la page en sections pour la recherche interne."""
+    if slug in ("sources", "recherche"):
+        return
+    corps = re.sub(r'<(sup|svg|nav|figcaption|details)\b.*?</\1>|<section class="notes".*', " ", corps, flags=re.S)
+    morceaux = re.split(r'<h2 id="(.*?)">(.*?)</h2>', corps)
+    sections = [("", "", morceaux[0])] + list(zip(morceaux[1::3], morceaux[2::3], morceaux[3::3]))
+    for ident, titre_section, texte in sections:
+        texte = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", texte))).strip()
+        texte = re.sub(r" ([,.)])", r"\1", texte)
+        if texte:
+            index_recherche.append({"p": f"{slug}.html", "t": html.unescape(typo(re.sub("<.*?>", "", titre))),
+                                    "a": ident, "s": html.unescape(re.sub("<.*?>", "", titre_section)), "x": texte})
 
 
 def ancre(m):
@@ -235,17 +269,6 @@ def bloc_domaines():
                    for nom, slugs in GROUPES)
 
 
-def liens_du_schema():
-    """Regroupe les liens entre pages en liens entre pôles et garde le statut le plus solide."""
-    ordre, garde = list(STATUT), {}
-    for de, vers, texte, st, src in LIENS:
-        a, b = POLE.get(de, de), POLE.get(vers, vers)
-        if a != b:
-            textes, ancien = garde.get((a, b), ([], st))
-            garde[a, b] = (textes + [texte], min(ancien, st, key=ordre.index))
-    return [(a, b, " ".join(t), st, "") for (a, b), (t, st) in garde.items()]
-
-
 def bloc_liens():
     ordre = list(STATUT)
     lignes = "".join(
@@ -288,7 +311,7 @@ def main():
             t = t.replace("{{%s}}" % cle, NOMBRES.get(n, str(n)))
         return re.sub(r"(?<=\. )[a-z]+(?= reposent)", lambda m: m[0].capitalize(), t)
 
-    schema = graphiques.schema(NOEUDS, liens_du_schema(), STATUT, NOM)
+    schema = graphiques.schema(NOEUDS, LIENS, STATUT, NOM)
     for i, p in enumerate(THEMES):
         construire_theme(i, p)
     page("index", SITE, "Dix-sept fragilités de la Belgique, leurs liens et la solidité des preuves.",
@@ -303,6 +326,8 @@ def main():
     page("critique", "Autocritique", "Erreurs corrigées, biais des sources et limites de la méthode.",
          CRITIQUE.replace("{{composition}}", composition(cites)), Notes("critique"))
 
+    page("recherche", "Rechercher", "Recherche dans toutes les pages et les sources du site.", RECHERCHE)
+
     corps = ["<h1>Sources</h1>", typo(f'<p class="chapo">Les {len(cites)} références citées sur le site, classées par type. '
              "Le type indique qui parle, pas qui a raison.</p>")]
     noms = {**NOM, "index": "Accueil", "systeme": "Interactions", "scenarios": "Scénarios", "correspondance": "Correspondance", "critique": "Autocritique"}
@@ -311,7 +336,7 @@ def main():
         corps.append(f"<h2>{nom} ({len(ids)})</h2><ul class=\"biblio\">")
         for i in ids:
             ou = ", ".join(f'<a href="{s}.html">{noms[s]}</a>' for s in noms if s in utilisees[i])
-            corps.append(f'<li>{reference(i)} <span class="ou">Utilisée dans : {ou}.</span></li>')
+            corps.append(f'<li id="s-{i}">{reference(i)} <span class="ou">Utilisée dans : {ou}.</span></li>')
         corps.append("</ul>")
     page("sources", "Sources", "Bibliographie complète du site.", "".join(corps))
 
@@ -329,8 +354,17 @@ def main():
         for de, vers, texte, st, src in LIENS:
             for i in src.split():
                 w.writerow([f"{NOM[de]} vers {NOM[vers]}", "lien", texte, "", STATUT[st][0], *S[i][:3], S[i][3]])
+    for i in sorted(cites):
+        titre, editeur, date, *_ = S[i]
+        index_recherche.append({"p": "sources.html", "t": "Sources", "a": f"s-{i}", "s": typo(titre), "x": f"{editeur}, {date}."})
+    with open(RACINE / "donnees/recherche.json", "w", encoding="utf-8") as f:
+        json.dump(index_recherche, f, ensure_ascii=False, separators=(",", ":"))
+    pages = [""] + [f"{s}.html" for s in [*NOM, "systeme", "scenarios", "correspondance", "critique", "sources"]]
+    (RACINE / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{URL}{p}</loc><lastmod>{MAJ_ISO}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
     (RACINE / ".nojekyll").touch()
-    print(f"{len(THEMES) + 6} pages, {len(cites)} sources")
+    print(f"{len(THEMES) + 7} pages, {len(cites)} sources")
 
 
 if __name__ == "__main__":

@@ -30,7 +30,8 @@ SCENARIOS = """
 <tr><th scope="row">31 décembre 2027</th><td>Fin annoncée des libérations anticipées temporaires [[vasilescu]]</td><td>Si le nouveau Code pénal a réduit le nombre de détenus.</td></tr>
 <tr><th scope="row">1er janvier 2028</th><td>Date limite pour la police bruxelloise unique [[fusion]]</td><td>Si le financement a suivi la réforme.</td></tr>
 <tr><th scope="row">2028</th><td>Fin des arrêts prolongés de Doel 4 et Tihange 3 [[elia-crm]]</td><td>La marge électrique une fois les travaux terminés.</td></tr>
-<tr><th scope="row">2029</th><td>Objectif de déficit fédéral et bruxellois, conteneurs dans les prisons [[accord dpr-bxl conteneurs]]</td><td>L'écart entre promesse et exécution.</td></tr>
+<tr><th scope="row">2029</th><td>Équilibre budgétaire promis par Bruxelles, conteneurs dans les prisons [[dpr-bxl conteneurs]]</td><td>L'écart entre promesse et exécution.</td></tr>
+<tr><th scope="row">2030</th><td>Déficit fédéral sous 3 % du PIB, selon l'accord du gouvernement sortant [[accord]]</td><td>Si l'objectif survit au changement de majorité.</td></tr>
 <tr><th scope="row">2035</th><td>Fin de la prolongation nucléaire et cible de l'OTAN [[bronsgroen otan-bt]]</td><td>Deux factures qui tombent la même année.</td></tr>
 </tbody></table></div>
 
@@ -161,4 +162,15 @@ CORRESPONDANCE = """
 <li>La ventilation détaillée des nouvelles dépenses de défense.</li>
 <li>Une liste consolidée des engagements implicites de l'ensemble des pouvoirs publics.</li>
 </ul>
+"""
+
+RECHERCHE = """
+<h1>Rechercher</h1>
+<form class="recherche" role="search" action="recherche.html">
+<label for="q">Un mot, un lieu, une institution</label>
+<div><input id="q" name="q" type="search" autocomplete="off" spellcheck="false"><button>Rechercher</button></div>
+</form>
+<p id="bilan" role="status"></p>
+<ol id="resultats"></ol>
+<noscript><p>La recherche demande JavaScript. Sans lui, la <a href="sources.html">bibliographie</a> et la page <a href="correspondance.html">Correspondance</a> donnent accès à tout le contenu.</p></noscript>
 """

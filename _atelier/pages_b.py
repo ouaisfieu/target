@@ -22,15 +22,16 @@ PAGES.append(dict(
 
 <h2>Cinq réacteurs arrêtés, deux qui s'absentent l'été</h2>
 <p>Cinq des sept réacteurs belges ont fermé entre 2022 et 2025. La Chambre a abrogé en mai 2025 la loi de sortie du nucléaire, mais aucune nouvelle centrale n'est décidée [[bronsgroen]]. Doel 4 et Tihange 3, prolongés jusqu'en 2035, sont à l'arrêt d'avril à octobre pendant trois années de travaux, de 2026 à 2028 [[elia-crm]].</p>
+{{graphique:prix_record}}
 <p>L'effet s'est vu le 24 juin 2026. Le prix de gros a atteint 1 038 euros par mégawattheure pour un quart d'heure en soirée, un record. Une vague de chaleur, un vent très faible en Europe et l'absence de 2,3 gigawatts nucléaires se sont combinés [[kpler]]. Un tel pic touche surtout les acheteurs exposés au marché. Il révèle que la marge se resserre aussi en été.</p>
 <p>À d'autres heures, le problème est inverse. En 2025, le prix est passé sous zéro pendant 519 heures, faute de pouvoir absorber la production solaire [[elia-data]]. Le système manque moins d'énergie que de souplesse : stockage, réseau et consommation déplaçable.</p>
 
 <h2>Les déchets, une décision toujours reportée</h2>
-<p>Les déchets les plus dangereux doivent être isolés pendant des centaines de milliers d'années. Ni le lieu ni le calendrier de leur stockage en profondeur ne sont fixés [[ondraf]]. L'Ondraf recense aussi 565 sites contenant des substances radioactives à assainir ou à démanteler un jour, bien au-delà des centrales [[ondraf-sites]].</p>
+<p>L'État a retenu en 2022 le principe d'un stockage en profondeur pour les déchets les plus dangereux. Le lieu n'est pas choisi. Les 587 communes sont invitées à dire si elles sont intéressées. L'Ondraf évoque une autorisation vers 2050, sans calendrier ferme [[ondraf]]. L'Ondraf recense aussi 565 sites contenant des substances radioactives à assainir ou à démanteler un jour, bien au-delà des centrales [[ondraf-sites]].</p>
 <p>Dans l'accord avec Engie, l'État reprend la responsabilité des déchets [[bronsgroen]]. L'institut Itinera critique une négociation menée sous pression du calendrier, où l'État hériterait de passifs difficiles à évaluer [[itinera]]. Le montant qu'Engie devrait verser pour le démantèlement restait ouvert à l'automne, entre 8 et 11 milliards d'euros [[bronsgroen]].</p>
 
 <h2>Le prix de l'électricité dépend de l'adresse</h2>
-<p>Le tarif de référence pour la recharge d'une voiture à domicile dépasse de 17 % en Wallonie et de 15 % à Bruxelles celui de la Flandre [[creg-recharge]]. Les ménages bruxellois ont aussi moins de choix, avec 5 à 6 fournisseurs actifs contre 18 à 20 en Flandre [[creg-scan]]. Les coûts de réseau, les taxes et les obligations sociales varient selon les Régions. Ces dernières protègent aussi des ménages, ce que le nombre de fournisseurs ne montre pas.</p>
+<p>Le tarif de référence pour la recharge d'une voiture à domicile dépasse de 17 % en Wallonie et de 15 % à Bruxelles celui de la Flandre [[creg-recharge]]. Les ménages bruxellois ont aussi moins de choix, avec 6 fournisseurs actifs fin septembre 2025, contre 12 en Wallonie et 22 en Flandre [[creg-scan]]. Les coûts de réseau, les taxes et les obligations sociales varient selon les Régions. Ces dernières protègent aussi des ménages, ce que le nombre de fournisseurs ne montre pas.</p>
 
 <h2>L'île énergétique, un coût que l'on ne connaît pas</h2>
 <p>L'île Princesse Élisabeth doit raccorder de nouveaux parcs éoliens en mer. La facture totale n'est pas publiée. Les estimations de presse et d'experts vont d'environ 7 à plus de 9 milliards d'euros. La première phase, à 3,6 milliards, avance [[ile]]. Le premier appel d'offres éolien a été annulé en juillet 2025 [[mog]]. À terre, le courant ne pourra circuler que si de nouvelles lignes à haute tension sont acceptées et construites.</p>
@@ -56,6 +57,7 @@ PAGES.append(dict(
  corps="""
 <h2>Un été qui valide les alertes</h2>
 <p>Sciensano mesure trois vagues de surmortalité entre juin et août 2026 [[chaleur-en sciensano]]. La première a été la plus meurtrière. À cette période, la Belgique affichait la surmortalité relative la plus élevée du réseau européen EuroMOMO, devant la France et les Pays-Bas [[chaleur-libre]].</p>
+{{graphique:canicule}}
 <p>La comparaison demande de la prudence. Les chercheurs de Sciensano relèvent que le nord de la France, au climat voisin, a connu une situation équivalente. Ils citent des facteurs socio-économiques, l'urbanisation et la qualité des bâtiments [[chaleur-libre]]. La surmortalité mesure un écart à la moyenne, pas des certificats de décès mentionnant la chaleur.</p>
 <p>Le Centre d'évaluation des risques climatiques (CERAC) prévoyait en novembre 2025 plus de 1 000 décès par an liés à la chaleur, même avec un réchauffement limité [[bcra]].</p>
 
@@ -130,11 +132,12 @@ PAGES.append(dict(
  corps="""
 <h2>Des prisons en « crise humanitaire »</h2>
 <p>L'expression vient du Conseil central de surveillance pénitentiaire, organe indépendant rattaché au Parlement. Il relève pour 2025 un taux d'occupation moyen de 117 % et 1 048 personnes internées détenues en prison, alors qu'elles relèvent de soins psychiatriques [[ccsp]].</p>
+{{graphique:prisons}}
 <p>La situation s'aggrave après une amélioration. Le taux d'occupation était tombé de 121,4 % au début des années 2010 à 112,7 % en 2024. Il est remonté à 122,8 % en mars 2026. Quatorze prisons dépassaient alors leur capacité de plus de 30 % [[vasilescu]].</p>
 <p>Le Conseil de l'Europe cite trois causes : plus de peines allant jusqu'à trois ans, plus de mandats d'arrêt et plus de personnes internées [[vasilescu]]. L'exécution des courtes peines, décidée pour lutter contre l'impunité, remplit donc des prisons déjà pleines.</p>
 <p>Des conteneurs aménagés devaient offrir 300 places en quelques mois. Le calendrier annoncé en octobre 2026 parle désormais de 2029 [[conteneurs]].</p>
 
-<p>Le Comité européen pour la prévention de la torture a visité des prisons belges en mai 2025. Il relève que le nombre de détenus dormant sur un matelas au sol a plus que doublé en quatorze mois [[cpt]].</p>
+<p>Le Comité européen pour la prévention de la torture a visité des prisons belges en mai 2025. Son président constatait en 2026 que le nombre de personnes dormant sur un matelas au sol avait plus que doublé dans les quatorze mois suivant la visite. Beaucoup disposaient de moins de 4 mètres carrés [[cpt]].</p>
 
 <h2>Douze ans après un premier arrêt</h2>
 <p>En 2014, la Cour européenne des droits de l'homme a condamné la Belgique dans l'affaire Vasilescu pour des conditions de détention inhumaines. Le dossier est toujours ouvert. En juin 2026, le secrétariat du Conseil de l'Europe constatait que les mesures prises n'avaient pas produit les résultats attendus. Il manque toujours un recours préventif efficace pour tous les détenus [[vasilescu]].</p>

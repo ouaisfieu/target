@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Image de partage (assets/apercu.png, 1200 x 630). À ouvrir depuis un serveur local, puis à capturer. -->
+<html lang="fr"><meta charset="utf-8"><link rel="stylesheet" href="../assets/style.css">
+<style>
+body{width:1200px;height:630px;overflow:hidden;position:relative;padding:64px 70px}
+h1{font-size:54px;max-width:470px;margin:0 0 24px}
+p{font-size:25px;line-height:1.4;max-width:430px}
+.nom{position:absolute;left:70px;bottom:54px;margin:0;font-weight:680;color:var(--bleu)}
+.schema{position:absolute;margin:0;right:36px;top:92px;width:640px}
+.schema figcaption{display:none}
+</style>
+<h1>Ce qui fragilise la Belgique, et ce qu’on en sait vraiment</h1>
+<p id="n"></p>
+<p class="nom">Vulnérabilités belges</p>
+<script>fetch("../index.html").then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,"text/html");document.body.append(d.querySelector(".schema"));document.getElementById("n").textContent="Dix-sept domaines, des chiffres sourcés, des preuves évaluées.";document.body.dataset.pret=1})</script>
+</html>

@@ -1,21 +1,25 @@
 """Pages transversales : accueil, interactions, autocritique."""
 
-# (id, nom court, page, x, y) : position relative dans le schéma, de 0 à 1
+# (id, nom, x, y, nom sur téléphone, x, y) : positions relatives dans le schéma, de 0 à 1
 NOEUDS = [
- ("gouvernance", "Gouvernance", .50, .07),
- ("euroclear", "Euroclear", .84, .20),
- ("securite", "Sécurité", .96, .48),
- ("justice", "Justice", .84, .76),
- ("finances", "Finances", .50, .50),
- ("social", "Social, santé, école", .50, .93),
- ("climat", "Climat, eau", .16, .76),
- ("economie", "Économie", .04, .48),
- ("energie", "Énergie", .16, .20),
+ ("gouvernance", "Gouvernance", .50, .04, "Gouvernance", .42, .02),
+ ("criminalite", "Narcotrafic, police", .92, .04, "Narcotrafic", 1, .10),
+ ("energie", "Énergie", .22, .20, "Énergie", .29, .14),
+ ("justice", "Prisons, justice", .74, .26, "Justice", .92, .25),
+ ("economie", "Économie, industrie", .05, .32, "Économie", 0, .25),
+ ("euroclear", "Euroclear", .96, .40, "Euroclear", 1, .39),
+ ("finances", "Finances", .50, .47, "Finances", .55, .39),
+ ("infrastructures", "Port, rail, ponts", .05, .54, "Port, ponts", 0, .37),
+ ("securite", "Sécurité", .80, .58, "Sécurité", 1, .52),
+ ("epargne", "Épargne, banques", .05, .76, "Épargne", 0, .50),
+ ("climat", "Climat, eau", .28, .68, "Climat", .27, .63),
+ ("sante", "Pensions, santé", .60, .78, "Santé", .55, .72),
+ ("numerique", "Cyber, numérique", .94, .80, "Numérique", 1, .66),
+ ("pollutions", "Pollutions", .82, .97, "Pollutions", 1, .79),
+ ("ecole", "École", .06, .97, "École", 0, .92),
+ ("emploi", "Emploi", .26, .97, "Emploi", .42, .92),
+ ("social", "Pauvreté, logement", .52, .97, "Pauvreté", 1, .92),
 ]
-
-# Le schéma regroupe les pages : chaque page ajoutée renvoie à l'un des neuf pôles
-POLE = {"emploi": "economie", "epargne": "finances", "sante": "social", "ecole": "social", "infrastructures": "economie",
-        "pollutions": "climat", "numerique": "securite", "criminalite": "justice"}
 
 # (de, vers, mécanisme, statut, sources)
 # statut : etabli | projete | hypothese
@@ -95,7 +99,7 @@ SYSTEME = """
 
 {{schema}}
 
-<p>Le schéma regroupe les dix-sept domaines en neuf pôles pour rester lisible. Le tableau qui suit donne tous les liens.</p>
+<p>Une chaîne reste à part, celle qui va de l'école à l'emploi puis à la pauvreté. Son effet sur les finances publiques est plausible, mais aucune des sources lues ne le chiffre pour la Belgique.</p>
 
 <h2>Les liens, un par un</h2>
 {{liens}}
