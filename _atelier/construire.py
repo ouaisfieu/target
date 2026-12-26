@@ -19,6 +19,7 @@ import graphiques
 import pages_a
 import pages_b
 import pages_d
+import pages_f
 from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, SYSTEME
 from pages_e import CORRESPONDANCE, RECHERCHE, SCENARIOS
 from sources import S
@@ -36,6 +37,7 @@ GROUPES = [
 ]
 PAR_SLUG = {p["slug"]: p for p in pages_a.PAGES + pages_b.PAGES + pages_d.PAGES}
 THEMES = [PAR_SLUG[s] for _, slugs in GROUPES for s in slugs]
+DOSSIER = pages_f.PAGES
 SOLIDITE = {
     "solide": ("Solide", "Publié par l'organisme qui mesure, ou relayé sans contestation connue."),
     "discute": ("Discuté", "Des méthodes rivales donnent un autre résultat, ou la mesure demande une réserve."),
@@ -46,6 +48,11 @@ STATUT = {
     "projete": ("Projeté", "Une institution l'estime pour l'avenir."),
     "hypothese": ("Hypothèse", "Le lien est plausible, aucune source ne le démontre."),
 }
+ATTRIBUTION = {
+    "solide": ("Établie", "L'origine est publique ou reconnue."),
+    "discute": ("Soupçonnée", "Une autorité ou des indices désignent un État, sans preuve publiée."),
+    "fragile": ("Non prouvée", "Rien de public ne permet de conclure, ou une autre piste existe."),
+}
 NATURE = {
     "officiel": "Institution belge",
     "international": "Institution internationale",
@@ -55,6 +62,7 @@ NATURE = {
     "citoyen": "Initiative citoyenne ou privée",
 }
 NOM = {p["slug"]: p["nav"] for p in THEMES}
+NOM_DOSSIER = {p["slug"]: p["nav"] for p in DOSSIER}
 NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8: "huit", 9: "neuf", 10: "dix", 11: "onze",
            12: "douze", 13: "treize", 14: "quatorze", 15: "quinze", 16: "seize", 19: "dix-neuf", 20: "vingt", 21: "vingt et un",
            22: "vingt-deux"}
@@ -135,7 +143,8 @@ def menu(actif):
         a = ' aria-current="page"' if slug == actif else ""
         return f'<li><a href="{slug}.html"{a}>{nom}</a></li>'
     themes = "".join(f'<li><span>{nom}</span><ul>{"".join(lien(s, NOM[s]) for s in slugs)}</ul></li>' for nom, slugs in GROUPES)
-    ouvert = " class=\"actif\"" if actif in NOM else ""
+    themes += f'<li><span>Dossier : guerre hybride</span><ul>{"".join(lien(s, n) for s, n in NOM_DOSSIER.items())}</ul></li>'
+    ouvert = " class=\"actif\"" if actif in NOM or actif in NOM_DOSSIER else ""
     return f"""<header class="entete"><a class="evitement" href="#contenu">Aller au contenu</a>
 <div class="barre"><a class="marque" href="index.html">{SITE}</a>
 <nav aria-label="Principale"><ul>
@@ -239,10 +248,17 @@ def liens_du_theme(slug):
     return '<ul class="liens">' + "".join(li) + "</ul>"
 
 
-def construire_theme(i, p):
+def liens_du_dossier(p):
+    return '<ul class="liens">' + "".join(
+        f'<li>{pastille(statut, STATUT)} <a href="{vers}.html">{NOM[vers]}</a>. {texte} [[{src}]]</li>'
+        for vers, texte, statut, src in p["liens"]) + "</ul>"
+
+
+def construire_theme(i, p, serie):
     n = Notes(p["slug"])
-    av, ap = THEMES[i - 1] if i else None, THEMES[i + 1] if i + 1 < len(THEMES) else None
+    av, ap = serie[i - 1] if i else None, serie[i + 1] if i + 1 < len(serie) else None
     corps = re.sub(r"\{\{graphique:(\w+)\}\}", lambda m: graphiques.GRAPHIQUES[m[1]](), p["corps"])
+    corps = re.sub(r"\{\{a:(\w+)\}\}", lambda m: pastille(m[1], ATTRIBUTION) + "<br>", corps).replace("{{legende-attribution}}", legende(ATTRIBUTION))
     suite = "".join(f'<a href="{q["slug"]}.html"><span>{mot}</span> {q["nav"]}</a>'
                     for mot, q in (("Précédent :", av), ("Suivant :", ap)) if q)
     page(p["slug"], p["titre"], p["resume"], f"""
@@ -251,7 +267,7 @@ def construire_theme(i, p):
 {tableau_reperes(p)}
 {corps}
 <h2>Liens avec les autres domaines</h2>
-{liens_du_theme(p['slug'])}
+{liens_du_dossier(p) if 'liens' in p else liens_du_theme(p['slug'])}
 <h2>Ce qui nuance ce tableau</h2>
 {p['nuance']}
 <h2>Ce que les sources ne disent pas</h2>
@@ -267,6 +283,11 @@ def bloc_domaines():
         return f'<li><h4><a href="{p["slug"]}.html">{p["nav"]}</a></h4><p>{p["carte"]}</p></li>'
     return "".join(f'<div class="groupe"><h3>{nom}</h3><ul class="domaines">{"".join(carte(PAR_SLUG[s]) for s in slugs)}</ul></div>'
                    for nom, slugs in GROUPES)
+
+
+def bloc_dossier():
+    return '<ul class="domaines">' + "".join(
+        f'<li><h3 class="titre-carte"><a href="{p["slug"]}.html">{p["nav"]}</a></h3><p>{p["carte"]}</p></li>' for p in DOSSIER) + "</ul>"
 
 
 def bloc_liens():
@@ -296,8 +317,9 @@ def composition(ids):
 
 
 def main():
-    tous = [x for p in THEMES for x in re.findall(r"\[\[(.*?)\]\]", str(p))]
+    tous = [x for p in THEMES + DOSSIER for x in re.findall(r"\[\[(.*?)\]\]", str(p))]
     tous += re.findall(r"\[\[(.*?)\]\]", ACCUEIL + SYSTEME + CRITIQUE + SCENARIOS + CORRESPONDANCE) + [x[4] for x in LIENS]
+    tous += [x[3] for p in DOSSIER for x in p["liens"]]
     tous += [x for g in graphiques.GRAPHIQUES.values() for x in re.findall(r"\[\[(.*?)\]\]", g())]
     cites = {i for x in tous for i in x.split()}
     if set(S) - cites:
@@ -314,10 +336,11 @@ def main():
         return re.sub(r"(?<=\. )[a-z]+(?= reposent)", lambda m: m[0].capitalize(), t)
 
     schema = graphiques.schema(NOEUDS, LIENS, STATUT, NOM)
-    for i, p in enumerate(THEMES):
-        construire_theme(i, p)
+    for serie in (THEMES, DOSSIER):
+        for i, p in enumerate(serie):
+            construire_theme(i, p, serie)
     page("index", SITE, "Dix-sept fragilités de la Belgique, leurs liens et la solidité des preuves.",
-         compter(ACCUEIL).replace("{{schema}}", schema).replace("{{domaines}}", bloc_domaines())
+         compter(ACCUEIL).replace("{{schema}}", schema).replace("{{domaines}}", bloc_domaines()).replace("{{dossier}}", bloc_dossier())
          .replace("{{legende}}", legende(SOLIDITE)), Notes("index"))
     page("systeme", "Comment les fragilités se répondent", "Les liens entre fragilités, avec le statut de chaque preuve.",
          compter(SYSTEME).replace("{{schema}}", schema).replace("{{liens}}", bloc_liens()), Notes("systeme"))
@@ -332,7 +355,7 @@ def main():
 
     corps = ["<h1>Sources</h1>", typo(f'<p class="chapo">Les {len(cites)} références citées sur le site, classées par type. '
              "Le type indique qui parle, pas qui a raison.</p>")]
-    noms = {**NOM, "index": "Accueil", "systeme": "Interactions", "scenarios": "Scénarios", "correspondance": "Correspondance", "critique": "Autocritique"}
+    noms = {**NOM, **NOM_DOSSIER, "index": "Accueil", "systeme": "Interactions", "scenarios": "Scénarios", "correspondance": "Correspondance", "critique": "Autocritique"}
     for k, nom in NATURE.items():
         ids = sorted((i for i in cites if S[i][4] == k), key=lambda i: S[i][1].lower())
         corps.append(f"<h2>{nom} ({len(ids)})</h2><ul class=\"biblio\">")
@@ -349,7 +372,7 @@ def main():
 
         def nu(t):
             return html.unescape(re.sub(r"\s*\[\[.*?\]\]|<.*?>", "", t))
-        for p in THEMES:
+        for p in THEMES + DOSSIER:
             for a, b, c in p["reperes"]:
                 for i in re.search(r"\[\[(.*?)\]\]", b)[1].split():
                     w.writerow([p["nav"], "chiffre", nu(a), nu(b), SOLIDITE[c][0], *S[i][:3], S[i][3]])
@@ -361,12 +384,12 @@ def main():
         index_recherche.append({"p": "sources.html", "t": "Sources", "a": f"s-{i}", "s": typo(titre), "x": f"{editeur}, {date}."})
     with open(RACINE / "donnees/recherche.json", "w", encoding="utf-8") as f:
         json.dump(index_recherche, f, ensure_ascii=False, separators=(",", ":"))
-    pages = [""] + [f"{s}.html" for s in [*NOM, "systeme", "scenarios", "correspondance", "critique", "sources"]]
+    pages = [""] + [f"{s}.html" for s in [*NOM, *NOM_DOSSIER, "systeme", "scenarios", "correspondance", "critique", "sources"]]
     (RACINE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{URL}{p}</loc><lastmod>{MAJ_ISO}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
     (RACINE / ".nojekyll").touch()
-    print(f"{len(THEMES) + 7} pages, {len(cites)} sources")
+    print(f"{len(THEMES) + len(DOSSIER) + 7} pages, {len(cites)} sources")
 
 
 if __name__ == "__main__":

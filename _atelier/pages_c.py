@@ -69,6 +69,12 @@ ACCUEIL = """
 </section>
 
 <section>
+<h2>Dossier : la guerre hybride</h2>
+<p>La Belgique subit de vraies pressions étrangères, mais l'épisode le plus médiatisé n'a laissé aucune preuve matérielle. Six pages séparent ce qui est établi, soupçonné ou non prouvé.</p>
+{{dossier}}
+</section>
+
+<section>
 <h2>Ce qui va mieux</h2>
 <p>Une enquête sur les vulnérabilités sélectionne les mauvaises nouvelles. Voici ce qu'elle laisserait dans l'ombre.</p>
 <ul>
@@ -83,7 +89,7 @@ ACCUEIL = """
 
 <section>
 <h2>Et ensuite ?</h2>
-<p>La page <a href="scenarios.html">Scénarios et leviers</a> décrit trois trajectoires possibles d'ici 2035, les dates à surveiller et les décisions qui changeraient le cours des choses. La page <a href="correspondance.html">Correspondance</a> indique, chapitre par chapitre, ce que deviennent ici les deux documents de départ. Elle liste aussi ce que nous avons écarté, et pourquoi.</p>
+<p>La page <a href="scenarios.html">Scénarios et leviers</a> décrit trois trajectoires possibles d'ici 2035, les dates à surveiller et les décisions qui changeraient le cours des choses. La page <a href="correspondance.html">Correspondance</a> indique, chapitre par chapitre, ce que deviennent ici les quatre documents de départ. Elle liste aussi ce que nous avons écarté, et pourquoi.</p>
 </section>
 
 <section>
@@ -113,7 +119,7 @@ SYSTEME = """
 <p>Une vague de chaleur frappe d'abord les personnes âgées, isolées ou mal logées. Elle sollicite des hôpitaux dont la marge est presque nulle [[maha]]. Le premier maillon est mesuré. Nous n'avons pas trouvé de données sur l'effet de l'été 2026 sur les hôpitaux.</p>
 
 <h2>Les dix boucles des documents de départ, maillon par maillon</h2>
-<p>Les deux synthèses décrivent chacune cinq boucles, où chaque problème finirait par aggraver le premier [[doc-a doc-b]]. Trois se recoupent, ce qui en laisse sept. Une boucle n'est démontrée que si tous ses maillons le sont. Aucune ne l'est entièrement.</p>
+<p>Les documents A et B décrivent chacun cinq boucles, où chaque problème finirait par aggraver le premier [[doc-a doc-b]]. Trois se recoupent, ce qui en laisse sept. Une boucle n'est démontrée que si tous ses maillons le sont. Aucune ne l'est entièrement.</p>
 <div class="defile"><table class="large3">
 <thead><tr><th scope="col">Boucle</th><th scope="col">Ce qui est établi</th><th scope="col">Le maillon qui manque</th></tr></thead>
 <tbody>
@@ -125,6 +131,8 @@ SYSTEME = """
 <tr><th scope="row">Climat, assurance, finances régionales (B)</th><td>En 2021, les assureurs ont payé au-delà du plafond légal et les Régions remboursent [[assuralia-22]].</td><td>Le retrait des réassureurs est une projection. Il n'est pas observé en Belgique.</td></tr>
 <tr><th scope="row">École, emploi, pauvreté à Bruxelles (B)</th><td>Le diplôme pèse fortement sur l'emploi [[statbel-t2]].</td><td>Le recul scolaire est le plus fort en Flandre, là où l'emploi est le plus élevé [[pisa-ulg emploi-t3]]. Les élèves testés en 2025 ne travaillent pas encore.</td></tr>
 </tbody></table></div>
+
+<p>Le <a href="guerre-hybride.html">dossier Guerre hybride</a> applique le même test aux enchaînements décrits par les documents C et D, par exemple entre Euroclear, les drones et le trafic de drogue.</p>
 
 <h2>Constaté, en cours ou possible</h2>
 <p>Ce classement est notre jugement, pas celui d'une institution. Il repose sur une question simple : le dommage a-t-il déjà eu lieu ?</p>
@@ -143,10 +151,10 @@ SYSTEME = """
 
 CRITIQUE = """
 <h1>Autocritique : ce que ce site peut mal voir</h1>
-<p class="chapo">Ce site part de deux synthèses existantes, complétées par une recherche menée en décembre 2026 avec l'aide d'une intelligence artificielle. Les trois étapes peuvent introduire des erreurs. Voici celles que nous avons trouvées, et celles que nous ne pouvons pas exclure.</p>
+<p class="chapo">Ce site part de quatre synthèses existantes, complétées par une recherche menée en décembre 2026 avec l'aide d'une intelligence artificielle. Les trois étapes peuvent introduire des erreurs. Voici celles que nous avons trouvées, et celles que nous ne pouvons pas exclure.</p>
 
 <h2>Les erreurs corrigées dans les synthèses de départ</h2>
-<p>Les deux documents, appelés ici A et B, sont solides sur l'ensemble et richement référencés. La vérification a toutefois révélé des points à corriger.</p>
+<p>Les quatre documents, appelés ici A, B, C et D, sont solides sur l'ensemble et richement référencés. Les deux derniers portent sur la guerre hybride. La vérification a toutefois révélé des points à corriger.</p>
 <div class="defile"><table>
 <thead><tr><th scope="col">Affirmation</th><th scope="col">Ce que la vérification montre</th></tr></thead>
 <tbody>
@@ -158,6 +166,11 @@ CRITIQUE = """
 <tr><td>4 ans et 9 mois pour exécuter un arrêt de Strasbourg (A)</td><td>Le rapport européen de 2026 donne cinq ans [[etat-droit]].</td></tr>
 <tr><td>Déclin scolaire centré sur la Fédération Wallonie-Bruxelles (B)</td><td>En lecture, la Flandre recule bien plus depuis 2018 [[pisa-ulg]]. B s'appuyait sur le communiqué d'un parti [[pisa-mr]].</td></tr>
 <tr><td>Aucune estimation des transferts entre Régions (A et B)</td><td>Il en existe au moins deux, qui divergent du simple au double [[bnb-regions sas-truyts]].</td></tr>
+<tr><td>Le sabotage redouté « s'est concrétisé » la veille de Noël (D)</td><td>Une alerte a été donnée. Rien ne s'est produit ce jour-là [[alerte-crimesite]].</td></tr>
+<tr><td>Les agents recrutés pour la Russie se limitent en Belgique à des tracts (C)</td><td>Un homme est détenu depuis mai 2026, soupçonné d'avoir transmis des secrets d'État [[agent-anvers]].</td></tr>
+<tr><td>Un ancien élu aurait travaillé pour le renseignement chinois (C)</td><td>L'affaire a été classée sans suite en mars 2026 [[elu-chine]].</td></tr>
+<tr><td>L'île énergétique réunira 3,5 gigawatts et plusieurs liaisons internationales (C et D)</td><td>Le projet financé en raccorde 2,1, sans liaison internationale [[ile-bei ile-hvdc]].</td></tr>
+<tr><td>La Hongrie bloque le prêt européen de 90 milliards (C)</td><td>Le veto a été levé en avril 2026 [[hongrie]].</td></tr>
 </tbody></table></div>
 
 <p>Le tableau complet de ce qui a été repris, corrigé ou écarté se trouve à la page <a href="correspondance.html">Correspondance</a>.</p>
@@ -173,16 +186,21 @@ CRITIQUE = """
 <li>L'écart d'emploi entre la Belgique et l'Union pour les immigrés non européens est de 7,5 points selon l'étude ouverte, et non de près de 14 [[immigres]]. Les deux chiffres ne portent pas sur la même population.</li>
 <li>Nous citions Bruxelles et la Flandre pour les difficultés à chauffer son logement, sans la Wallonie, qui est pourtant au moins aussi touchée que Bruxelles [[privation]].</li>
 </ul>
+<p>Le travail sur la guerre hybride a révélé une autre erreur de notre part. Nous avions classé comme introuvable la mise en garde de l'OCDE sur une dette à 117 % du PIB. Elle est rapportée par la presse économique [[defense-bnb]], et le document de départ avait raison de la citer. Une recherche infructueuse ne prouve pas qu'un chiffre est faux.</p>
 <p>Une source ouverte n'est pas une source infaillible. Elle permet seulement de vérifier que le chiffre y figure.</p>
 
-<h2>Ce que les deux synthèses ne voyaient pas</h2>
+<h2>Ce que les synthèses ne voyaient pas</h2>
 <ul>
+<li>L'enquête d'avril 2026 qui conteste la vague de drones et les achats qui ont suivi [[pano-bt]], absente de C et D.</li>
+<li>Les trois incendies de 2026 près de Liège et leur revendication anarchiste [[incendies-bt]].</li>
+<li>La saisie d'un pétrolier sous faux pavillon [[ethera-bt]].</li>
+<li>Le contenu de l'avis du Comité R sur les nouveaux pouvoirs des services [[comite-r]].</li>
 <li>La surmortalité de l'été 2026 [[chaleur-en]].</li>
 <li>La condamnation d'avril 2026 sur l'accueil des demandeurs d'asile et les astreintes impayées [[cedh astreintes]].</li>
 <li>La baisse de la pauvreté des pensionnés [[cev]] et l'effet de l'âge de la pension sur les invalidités [[inami]].</li>
 <li>La sécurité d'approvisionnement de l'hiver en cours [[elia-hiver]].</li>
 </ul>
-<p>Trois de ces oublis portent sur de bonnes nouvelles ou des nuances. Chercher des vulnérabilités conduit à en trouver.</p>
+<p>Plusieurs de ces oublis portent sur de bonnes nouvelles ou des nuances. Chercher des vulnérabilités conduit à en trouver.</p>
 
 <h2>Des sources qui ont des intérêts</h2>
 {{composition}}
@@ -193,8 +211,13 @@ CRITIQUE = """
 <li><strong>Un site citoyen reste utilisé pour deux données</strong> : l'écart entre comptes OTAN et européens et la détention de la dette [[ouvalargent deficit-be]]. Elles sont signalées comme discutées.</li>
 </ul>
 
+<h2>Écrire sur la guerre hybride sans y participer</h2>
+<p>Ce sujet pose un problème particulier. Les services de renseignement ont besoin d'être crus, les industriels de vendre, les ministres de convaincre, et un État hostile de faire peur. Grossir la menace sert parfois tous ces acteurs à la fois. La minimiser sert aussi quelqu'un.</p>
+<p>Nous avons donc noté le degré d'attribution de chaque épisode et cherché l'issue des affaires citées. Nous avons aussi omis les noms de suspects, les entreprises visées, les lieux sensibles et les lacunes d'équipement. Ce choix a un coût : le lecteur doit parfois ouvrir la source pour vérifier.</p>
+
 <h2>Les limites de notre propre méthode</h2>
 <ul>
+<li><strong>Des enquêtes lues de seconde main.</strong> Nous n'avons pas pu ouvrir le site de la VRT ni celui de l'IISS. L'enquête sur les drones et le rapport sur les navires sont cités à travers d'autres médias.</li>
 <li><strong>Une lecture assistée.</strong> Les pages ont été lues par une intelligence artificielle, qui peut mal résumer un passage. Certaines l'ont été dans une copie enregistrée quelques jours plus tôt. Avant de citer un chiffre, ouvrez la source.</li>
 <li><strong>Des chiffres qui ne reposent que sur une synthèse.</strong> Certains passages disent « selon la synthèse A » ou « selon la synthèse B ». Le chiffre vient alors du document de départ, sans autre confirmation. Traitez-le comme une piste, pas comme une preuve.</li>
 <li><strong>Des documents inaccessibles.</strong> Nous n'avons pas pu lire le corps de l'enquête économique 2026 de l'OCDE, les rapports complets des agences de notation ni plusieurs pages de Statbel. Pour ces dernières, nous citons la presse ou un organisme public qui en reprend les chiffres. Quelques articles sont réservés aux abonnés, et seul leur début a été lu.</li>

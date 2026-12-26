@@ -173,6 +173,10 @@ PAGES.append(dict(
 <h2>La facture de l'entretien différé</h2>
 <p>La Wallonie gère 5 661 ouvrages d'art. Environ 40 présentent des défauts très importants. Son effort passe de 57 millions d'euros en 2025 à 88 millions par an dès 2027. Une enquête de la RTBF affirme que certains ouvrages très dégradés restent ouverts [[ponts]].</p>
 {{graphique:entretien}}
+<h2>Des ponts et des quais pour les alliés</h2>
+<p>En cas de crise, des renforts de l'OTAN passeraient par les ports belges. La Défense y réserve 250 millions d'euros [[hns-flows]]. Les documents C et D relèvent qu'aucune évaluation publique ne dit si les ouvrages et le rail suivraient [[doc-c doc-d]]. L'état des ponts devient ainsi une question de défense, ce qui peut aider à les financer ou servir à changer l'ordre des priorités civiles.</p>
+
+<h2>Le coût des bouchons</h2>
 <p>La Commission européenne estime le coût de la congestion routière à 5,3 milliards d'euros en 2024 [[ce-pays]]. Il s'agit d'une valeur du temps perdu et des nuisances, pas d'une dépense réelle.</p>
 """,
  nuance="""<p>Le port reste le deuxième d'Europe [[europost]], avec une part de marché de 29,3 % dans sa zone de concurrence [[port25]]. Les investissements dans les conteneurs et le rail sont engagés. L'état moyen des ponts wallons ne se déduit pas des 40 cas les plus graves, qui représentent moins de 1 % du parc.</p>""",
@@ -247,6 +251,9 @@ PAGES.append(dict(
 
 <h2>Corruption : beaucoup d'alertes, peu de mesures</h2>
 <p>En octobre 2025, une juge d'instruction anversoise a publié une lettre ouverte anonyme évoquant un « narco-État » [[narco]]. C'est un témoignage grave venu de l'intérieur, pas une mesure. L'indice de perception de la corruption situe la Belgique au 21e rang mondial avec 69 points sur 100, contre 77 dix ans plus tôt [[cpi]].</p>
+
+<h2>Le trafic peut-il servir un État hostile ?</h2>
+<p>L'hypothèse est sérieuse : des États recrutent des personnes au passé criminel pour des missions ponctuelles [[egmont-drones]]. Un port où l'on achète déjà des complicités faciliterait un sabotage ou un repérage. Mais aucune affaire belge connue ne relie un réseau de la cocaïne à un service étranger, ce que le document C reconnaît [[doc-c]]. Lutter contre la corruption portuaire se justifie sans cet argument.</p>
 """,
  nuance="""<p>La hausse des saisies de 2025 ne ramène pas au record de 2023 [[cocaine]]. La définition d'une fusillade est large et n'implique pas toujours un blessé. Rapporter toute la criminalité au trafic de drogue serait aussi une erreur : les vols et les violences ont d'autres causes.</p>""",
  inconnu="""<p>Le volume réel de cocaïne qui traverse le port n'est pas connu. L'infiltration criminelle dans les entreprises portuaires, les douanes ou la justice n'est pas quantifiée dans les sources publiques. Les chiffres bruxellois dépendent du nombre de plaintes et de la présence policière.</p>""",
@@ -271,17 +278,26 @@ PAGES.append(dict(
 {{graphique:cyber}}
 <p>Les fuites de données donnent un autre signal. L'Echo en a recensé au moins 47 entre janvier et le 24 octobre 2026, dans des communes, des hôpitaux et des entreprises [[fuites]]. Le Centre pour la cybersécurité en comptait 40 pour toute l'année 2025, mais les deux relevés n'ont pas la même méthode. La comparaison est donc fragile.</p>
 
+<p>Les attaques revendiquées par des groupes pro-russes ont un autre but. En janvier 2024, elles ont visé les sites de la Chancellerie, de la Chambre et du Sénat [[doc-c]]. Elles cherchent surtout à être vues, et se distinguent en cela des vols de données.</p>
+
+<h2>Décembre 2026 : un fournisseur tombe, ses clients suivent</h2>
+<p>Un recensement privé compte 34 attaques rendues publiques en Belgique en décembre 2026, contre 14 en novembre [[fmcyber]]. Le SPF Finances a annoncé un vol de données touchant environ 600 000 personnes, dont 27 000 avec adresse ou numéro de compte [[spf-fin]].</p>
+<p>Le mécanisme compte plus que la liste. Une intrusion chez bpost a atteint des clients de bol, et une autre chez Yotpo a exposé ceux d'IKEA. Sur 156 attaques recensées, 49 sont passées par un fournisseur [[fmcyber]]. Aucune attaque belge de cette liste n'y est attribuée à un État. La société qui tient ce relevé vend des services de sécurité, mais elle publie sa liste.</p>
+
 <h2>NIS2 : la règle est là, les moyens moins</h2>
 <p>La Cour des comptes juge la plupart des entités fédérales mal préparées à l'échéance du 18 avril 2027. Toutes n'ont pas de feuille de route formelle, le financement pluriannuel est incertain et les spécialistes manquent [[nis2]].</p>
 <p>Les entreprises ont aussi des retards simples à combler. Sur 250 sociétés interrogées en juillet 2025, neuf sur dix avaient un antivirus, mais moins de la moitié utilisait la double authentification [[ccb-enquete]]. Or une grande organisation bien protégée reste exposée par ses fournisseurs.</p>
+<p>L'échéance d'avril 2027 est aussi plus souple qu'il n'y paraît. Selon le document D, une entité essentielle en retard pourrait présenter un plan de rattrapage jusqu'en avril 2028 [[doc-d]]. L'information vient de portails spécialisés, et nous ne l'avons pas confirmée auprès de l'autorité.</p>
 
 <h2>Une dépendance que la panne rend visible</h2>
 <p>Les 12 et 13 novembre 2026, les services Microsoft 365 ont été interrompus pendant environ 24 heures pour des clients de plusieurs pays. L'IWEPS y voit un signe de la vulnérabilité des entreprises et des États face à des services surtout américains [[iweps]]. L'incident venait d'un défaut technique, pas d'une attaque.</p>
 <p>Selon un groupe de réflexion cité par la presse spécialisée, plus de sept institutions publiques belges sur dix utilisent chaque jour le cloud de Microsoft. Le gouvernement flamand a signé début 2025 un contrat de 10 000 licences pour son assistant d'intelligence artificielle [[cloud]].</p>
 <p>La question est aussi juridique. Un centre de données situé à Bruxelles mais exploité par une société américaine reste soumis au droit américain. Proximus, retenu en 2026 pour le cloud des institutions européennes, atteint le niveau 2 sur l'échelle européenne de souveraineté, soit le minimum exigé. Son offre repose en partie sur Google Cloud [[cloud]].</p>
 
+<p>La même question se pose pour les télécoms. Vers 2020, le gouvernement a exclu les fournisseurs jugés à risque du cœur des réseaux 5G et limité leur part à 35 % ailleurs [[5g]]. Aucun bilan public du retrait n'a été trouvé, ni par les documents C et D, ni par nous.</p>
+
 <h2>Sous la mer du Nord</h2>
-<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Depuis avril 2024, un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. Nous ne détaillons ni tracés ni points d'atterrissement.</p>
+<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Depuis avril 2024, un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. Nous ne détaillons ni tracés ni points d'atterrissement. La surveillance des navires est traitée à la page <a href="mer-du-nord.html">Mer du Nord et gaz</a>.</p>
 """,
  nuance="""<p>Les attaques par déni de service sont restées stables en 2025, avec 63 cas [[ccb]]. Le règlement européen sur les données limite depuis septembre 2025 les frais de changement de fournisseur, et les interdira à partir du 12 janvier 2027 [[iweps]]. La dépendance peut donc diminuer, à condition que des solutions de rechange existent.</p>""",
  inconnu="""<p>Les incidents non signalés sont par définition inconnus. Beaucoup de chiffres sur la cybersécurité viennent d'entreprises qui vendent de la protection. Nous avons écarté leurs projections. L'inventaire des logiciels et contrats dont dépend l'État fédéral n'est pas public.</p>""",

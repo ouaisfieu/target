@@ -1,6 +1,6 @@
 # Vulnérabilités belges
 
-Site statique sur les vulnérabilités systémiques de la Belgique : dix-sept domaines, leurs interactions, des scénarios, une table de correspondance avec les documents de départ, une page d'autocritique et une bibliographie complète. État des connaissances au 26 décembre 2026.
+Site statique sur les vulnérabilités systémiques de la Belgique : dix-sept domaines, un dossier sur la guerre hybride, leurs interactions, des scénarios, une table de correspondance avec les documents de départ, une page d'autocritique et une bibliographie complète. État des connaissances au 26 décembre 2026.
 
 ## Publier avec GitHub Pages
 
@@ -24,6 +24,7 @@ Python 3.9 ou plus récent suffit, sans dépendance.
 |---|---|
 | `_atelier/sources.py` | Registre des sources : titre, éditeur, date, adresse, type, page ouverte ou non |
 | `_atelier/pages_a.py`, `pages_b.py`, `pages_d.py` | Les dix-sept pages thématiques |
+| `_atelier/pages_f.py` | Dossier « guerre hybride », six pages |
 | `_atelier/pages_c.py` | Accueil, interactions, autocritique |
 | `_atelier/pages_e.py` | Scénarios et leviers, correspondance avec les documents de départ, page de recherche |
 | `_atelier/graphiques.py` | Schéma et graphiques |

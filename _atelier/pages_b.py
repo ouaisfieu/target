@@ -35,6 +35,10 @@ PAGES.append(dict(
 
 <h2>L'île énergétique, un coût que l'on ne connaît pas</h2>
 <p>L'île Princesse Élisabeth doit raccorder de nouveaux parcs éoliens en mer. La facture totale n'est pas publiée. Les estimations de presse et d'experts vont d'environ 7 à plus de 9 milliards d'euros. La première phase, à 3,6 milliards, avance [[ile]]. Le premier appel d'offres éolien a été annulé en juillet 2025 [[mog]]. À terre, le courant ne pourra circuler que si de nouvelles lignes à haute tension sont acceptées et construites.</p>
+<p>Le projet a rétréci. La partie en courant continu a été retirée en juin 2025 [[ile-hvdc]]. L'île raccorderait deux parcs sur trois à partir de 2031, et la troisième liaison n'a plus de solution [[ile-bei]].</p>
+
+<h2>2026, année record pour les importations</h2>
+<p>Près d'un tiers de l'électricité consommée en 2026 venait de l'étranger. Les importations ont augmenté de 37 % sur un an, surtout parce que deux réacteurs étaient à l'arrêt d'avril à novembre [[bx1-import]]. Des travaux semblables sont prévus en 2027 et 2028. La page <a href="mer-du-nord.html">Mer du Nord et gaz</a> examine cette dépendance et la fin du gaz russe.</p>
 
 """,
  nuance="""<p>La sécurité d'approvisionnement à court terme est meilleure que ne le laisse penser le débat public. Pour l'hiver 2027-2028, il reste environ 1 000 MW à contracter, ce que le mécanisme de rémunération de capacité est conçu pour faire [[elia-hiver]].</p>""",
@@ -44,7 +48,7 @@ PAGES.append(dict(
 
 PAGES.append(dict(
  slug="climat", nav="Climat et eau", titre="La chaleur tue déjà, la préparation suit de loin",
- resume="L'été 2026 a coûté 2 935 décès supplémentaires en Belgique. C'est la vulnérabilité la plus concrète de cette enquête, et aucune des deux synthèses de départ n'en parlait.",
+ resume="L'été 2026 a coûté 2 935 décès supplémentaires en Belgique. C'est la vulnérabilité la plus concrète de cette enquête, et aucune des synthèses de départ n'en parlait.",
  carte="2 935 décès de plus que la normale pendant l'été 2026, le plus chaud jamais mesuré dans le pays.",
  reperes=[
   ("Surmortalité, été 2026", "2 935 décès supplémentaires [[chaleur-en]]", "solide"),
