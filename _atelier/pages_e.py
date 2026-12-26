@@ -1,0 +1,164 @@
+"""Pages transversales : scénarios et leviers, correspondance avec les documents de départ."""
+
+SCENARIOS = """
+<h1>Trois avenirs possibles, et ce qui les sépare</h1>
+<p class="chapo">Le document B propose trois scénarios pour 2027-2035. Nous les reprenons comme des récits à tester, pas comme des prévisions. Aucune source ne leur attribue de probabilité, et nous n'en inventons pas.</p>
+
+<h2>L'enlisement</h2>
+<p>Une nouvelle formation dure, ou des élections interrompent tout. Les budgets se votent par tranches mensuelles et les économies glissent en fin de législature. Aucune catastrophe n'est nécessaire : ce scénario prolonge ce qui existe.</p>
+<p>C'est le seul que des institutions chiffrent en partie, car leurs projections supposent une politique inchangée. Le déficit atteindrait 6,4 % du PIB en 2029 pour la Banque nationale [[bnb-proj]], ou 6,3 % en 2031 pour le Bureau du Plan [[bfp-budget]]. L'écart entre les deux montre l'incertitude, même sans surprise.</p>
+<p><strong>Signes à surveiller.</strong> Des douzièmes provisoires reconduits, un nouvel abaissement de note, une lettre d'intention nucléaire qui expire sans accord.</p>
+
+<h2>Le choc composé</h2>
+<p>Plusieurs chocs se rencontrent : une crue comparable à 2021 ou une canicule, une flambée de l'énergie, une attaque informatique, un revers judiciaire autour d'Euroclear. Chacun serait gérable seul. Ensemble, ils demanderaient au même moment de l'argent, du personnel et des décisions.</p>
+<p>Une version réduite a déjà eu lieu. Le 24 juin 2026, la chaleur, l'absence de vent et l'arrêt de réacteurs ont produit un record de prix de l'électricité [[kpler]]. L'été a causé 2 935 décès supplémentaires [[chaleur-en]]. La question utile est moins « quelle catastrophe ? » que « combien de services comptent sur la même réserve ? ».</p>
+<p><strong>Signes à surveiller.</strong> Des assureurs qui restreignent leur couverture, une hausse des taux belges sans hausse chez les voisins, plusieurs plans d'urgence activés en même temps.</p>
+
+<h2>Le sursaut coordonné</h2>
+<p>Une majorité s'accorde sur un petit nombre de règles pluriannuelles, partagées entre le fédéral, les Régions et les Communautés. Le document B rappelle que la plupart des solutions sont déjà écrites par des institutions belges ou européennes [[doc-b]]. Le manque porte sur l'accord politique, pas sur les idées.</p>
+<p>Ce scénario a un coût que les synthèses mentionnent peu. Réduire le déficit, réarmer, rénover et adapter le pays en même temps suppose de choisir qui paie. Un sursaut peut donc aussi provoquer des conflits.</p>
+<p><strong>Signes à surveiller.</strong> Un accord budgétaire entre tous les niveaux de pouvoir, une loi commune sur les catastrophes naturelles, des marchés signés plutôt que des plans annoncés.</p>
+
+<h2>Le calendrier connu</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Date</th><th scope="col">Échéance</th><th scope="col">Ce qu'elle révélera</th></tr></thead>
+<tbody>
+<tr><th scope="row">12 janvier 2027</th><td>Fin des frais de changement de fournisseur cloud dans l'Union [[iweps]]</td><td>Si des administrations peuvent réellement changer de prestataire.</td></tr>
+<tr><th scope="row">Printemps 2027</th><td>Nouvel examen budgétaire européen [[doc-a]]</td><td>Si la procédure pour déficit excessif reste suspendue.</td></tr>
+<tr><th scope="row">18 avril 2027</th><td>Contrôle de conformité NIS2 [[nis2]]</td><td>Le niveau réel de préparation des entités fédérales.</td></tr>
+<tr><th scope="row">30 juin 2027</th><td>Fin de la lettre d'intention avec Engie [[nuc-moustique]]</td><td>Qui assume les réacteurs et leurs déchets.</td></tr>
+<tr><th scope="row">31 décembre 2027</th><td>Fin annoncée des libérations anticipées temporaires [[vasilescu]]</td><td>Si le nouveau Code pénal a réduit le nombre de détenus.</td></tr>
+<tr><th scope="row">1er janvier 2028</th><td>Date limite pour la police bruxelloise unique [[fusion]]</td><td>Si le financement a suivi la réforme.</td></tr>
+<tr><th scope="row">2028</th><td>Fin des arrêts prolongés de Doel 4 et Tihange 3 [[elia-crm]]</td><td>La marge électrique une fois les travaux terminés.</td></tr>
+<tr><th scope="row">2029</th><td>Objectif de déficit fédéral et bruxellois, conteneurs dans les prisons [[accord dpr-bxl conteneurs]]</td><td>L'écart entre promesse et exécution.</td></tr>
+<tr><th scope="row">2035</th><td>Fin de la prolongation nucléaire et cible de l'OTAN [[bronsgroen otan-bt]]</td><td>Deux factures qui tombent la même année.</td></tr>
+</tbody></table></div>
+
+<h2>Les leviers, et qui les tient</h2>
+<p>Les deux documents proposent des remèdes. Nous avons gardé ceux qu'une source permet d'appuyer, en séparant ce qui est documenté de ce qui relève du choix politique.</p>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Levier</th><th scope="col">Qui décide</th><th scope="col">Ce que l'on sait de son effet</th></tr></thead>
+<tbody>
+<tr><th scope="row">Trajectoire budgétaire pluriannuelle commune</th><td>Fédéral, Régions et Communautés</td><td>L'effort de 10 milliards stabiliserait le déficit autour de 5 %, sans le ramener à 3 % [[bnb-proj]].</td></tr>
+<tr><th scope="row">Stabilité et simplicité fiscales</th><td>Fédéral et Régions</td><td>La Commission recense 43 changements fiscaux en un an [[kom0630]]. Le gain d'une pause n'est pas chiffré.</td></tr>
+<tr><th scope="row">Garantie européenne sur Euroclear</th><td>États membres de l'Union</td><td>Elle partagerait la perte éventuelle. Le transfert du compte est une autre option, plus contestée [[epc]].</td></tr>
+<tr><th scope="row">Décision sur le parc nucléaire après 2035</th><td>Fédéral, avec Engie</td><td>Le stockage des déchets reste à décider dans tous les cas [[ondraf]].</td></tr>
+<tr><th scope="row">Régime unique pour les catastrophes naturelles</th><td>Fédéral, Régions, assureurs</td><td>Les assureurs le demandent [[assuralia-22]]. Le partage du coût avec l'État reste le point de conflit.</td></tr>
+<tr><th scope="row">Plans pour les fortes chaleurs</th><td>Régions, communes, employeurs</td><td>L'étude Be-Adapt propose des mesures, sans engagement du gouvernement [[be-adapt]]. C'est le risque dont le bilan humain est le plus lourd.</td></tr>
+<tr><th scope="row">Entretien pluriannuel des ponts et des voies d'eau</th><td>Régions</td><td>La Wallonie passe à 88 millions d'euros par an dès 2027 [[ponts]].</td></tr>
+<tr><th scope="row">Peines de substitution à la prison</th><td>Fédéral, Communautés, juges</td><td>Le conseil de surveillance pénitentiaire juge que la surpopulation résulte de choix [[ccsp]].</td></tr>
+<tr><th scope="row">Accompagnement des exclus du chômage</th><td>Régions, CPAS</td><td>Le retour à l'emploi restait limité à environ un exclu sur dix au premier trimestre 2026 [[chomage-libre]].</td></tr>
+<tr><th scope="row">Financement stable de la cybersécurité</th><td>Fédéral</td><td>La Cour des comptes désigne l'incertitude budgétaire comme un frein [[nis2]].</td></tr>
+</tbody></table></div>
+
+<h2>Par où commencer ?</h2>
+<p>Le document A classe dix vulnérabilités de la première à la dernière. Nous ne reprenons pas ce classement, car il mélange des dommages présents, des dérives lentes et des chocs possibles. Voici plutôt trois questions pour ordonner les priorités.</p>
+<ul>
+<li><strong>Le dommage a-t-il déjà lieu ?</strong> La chaleur, les prisons et les jugements non exécutés touchent des personnes aujourd'hui.</li>
+<li><strong>Attendre rend-il la suite plus chère ?</strong> C'est le cas de la dette, des ponts et des déchets nucléaires.</li>
+<li><strong>La décision dépend-elle de la Belgique seule ?</strong> Pour Euroclear ou les câbles sous-marins, non. Pour la norme de financement de la police ou les prisons, oui.</li>
+</ul>
+"""
+
+CORRESPONDANCE = """
+<h1>Ce que deviennent les deux documents de départ</h1>
+<p class="chapo">Ce site s'appuie sur deux synthèses, A et B [[doc-a doc-b]]. Voici où se retrouve chaque chapitre, ce qui a été corrigé en chemin, et ce que nous avons laissé de côté volontairement.</p>
+
+<h2>Document A, « Anatomie d'un État sous tension »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">Prologue : prospérité privée, vulnérabilité publique</th><td><a href="epargne.html">Épargne et banques</a></td><td>Repris. Les chiffres du tableau de bord figurent dans les pages concernées.</td></tr>
+<tr><th scope="row">1. Chute du gouvernement</th><td><a href="gouvernance.html">Gouvernance</a></td><td>Repris et complété par les scénarios de sortie.</td></tr>
+<tr><th scope="row">2. Fédéralisme et Bruxelles</th><td><a href="gouvernance.html">Gouvernance</a>, <a href="criminalite.html">Narcotrafic et police</a></td><td>Repris. Deux estimations des transferts entre Régions ont été ajoutées.</td></tr>
+<tr><th scope="row">3. Dérive budgétaire</th><td><a href="finances.html">Finances</a></td><td>Repris. Trois prévisions concurrentes au lieu d'une.</td></tr>
+<tr><th scope="row">4. Effet boule de neige et refinancement</th><td><a href="finances.html">Finances</a></td><td>Repris, avec les données de l'Agence de la Dette.</td></tr>
+<tr><th scope="row">5. Stabilité financière et patrimoine</th><td><a href="epargne.html">Épargne et banques</a></td><td>Repris. L'étude du PTB est signalée comme partisane.</td></tr>
+<tr><th scope="row">6. Croissance, énergie, faillites</th><td><a href="economie.html">Économie et industrie</a></td><td>Repris et mis à jour avec les faillites de septembre 2026.</td></tr>
+<tr><th scope="row">7. Coin fiscal et salaires</th><td><a href="economie.html">Économie et industrie</a></td><td>Repris. L'estimation de 12 à 13 % est écartée.</td></tr>
+<tr><th scope="row">8. Marché du travail et industrie</th><td><a href="emploi.html">Emploi</a>, <a href="economie.html">Économie et industrie</a></td><td>Repris.</td></tr>
+<tr><th scope="row">9. Vieillissement et pensions</th><td><a href="sante.html">Pensions et santé</a></td><td>Repris. Les pertes de pension avancées par le PTB sont écartées.</td></tr>
+<tr><th scope="row">10. Invalidité et soins</th><td><a href="sante.html">Pensions et santé</a></td><td>Repris. Une partie de la hausse vient du recul de l'âge de la pension.</td></tr>
+<tr><th scope="row">11. Pauvreté et PISA</th><td><a href="social.html">Pauvreté et logement</a>, <a href="ecole.html">École</a></td><td>Repris. L'indice de bonheur est écarté.</td></tr>
+<tr><th scope="row">12. Nucléaire, déchets, tarifs</th><td><a href="energie.html">Énergie</a></td><td>Repris. Le coût de consultance est corrigé.</td></tr>
+<tr><th scope="row">13. Port, ponts, commerce</th><td><a href="infrastructures.html">Port, rail et ponts</a></td><td>Repris. Les périodes précises de fermeture d'ouvrages sont omises.</td></tr>
+<tr><th scope="row">14. Climat, assurance, PFAS, Seveso</th><td><a href="climat.html">Climat et eau</a>, <a href="pollutions.html">Pollutions</a></td><td>Repris en partie. Plusieurs chiffres sont écartés, voir plus bas.</td></tr>
+<tr><th scope="row">15. Narcotrafic</th><td><a href="criminalite.html">Narcotrafic et police</a></td><td>Repris. Les tonnages divergents sont expliqués.</td></tr>
+<tr><th scope="row">16. Prisons et État de droit</th><td><a href="justice.html">Prisons et État de droit</a></td><td>Repris et complété par le suivi du Conseil de l'Europe.</td></tr>
+<tr><th scope="row">17. Défense</th><td><a href="securite.html">Sécurité</a></td><td>Repris. L'inventaire du matériel est omis.</td></tr>
+<tr><th scope="row">18. Euroclear</th><td><a href="euroclear.html">Euroclear</a></td><td>Repris. Le montant de 185 milliards est corrigé.</td></tr>
+<tr><th scope="row">19. Espionnage et actes hybrides</th><td><a href="securite.html">Sécurité</a></td><td>Repris, sans noms d'entreprises menacées ni lieux sensibles.</td></tr>
+<tr><th scope="row">20. Cyber, NIS2, réseaux vitaux</th><td><a href="numerique.html">Cyber et numérique</a></td><td>Repris. Les 635 « notifications » sont corrigées.</td></tr>
+<tr><th scope="row">Épilogue : matrice et leviers</th><td><a href="systeme.html">Interactions</a>, <a href="scenarios.html">Scénarios et leviers</a></td><td>Boucles examinées maillon par maillon. Le classement de 1 à 10 est écarté.</td></tr>
+</tbody></table></div>
+
+<h2>Document B, « Anatomie d'une fragilité »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">1. Cartographie officielle des risques</th><td><a href="climat.html">Climat et eau</a>, <a href="index.html">Accueil</a></td><td>Repris. L'écart entre l'évaluation nationale et l'été 2026 est ajouté.</td></tr>
+<tr><th scope="row">2. Architecture fédérale</th><td><a href="gouvernance.html">Gouvernance</a></td><td>Repris, avec les réserves du CRISP.</td></tr>
+<tr><th scope="row">3. Finances et refinancement</th><td><a href="finances.html">Finances</a></td><td>Repris.</td></tr>
+<tr><th scope="row">4. Vieillissement et emploi</th><td><a href="sante.html">Pensions et santé</a>, <a href="emploi.html">Emploi</a></td><td>Repris.</td></tr>
+<tr><th scope="row">5. Compétitivité et déséquilibres extérieurs</th><td><a href="economie.html">Économie et industrie</a></td><td>Repris. La prévision de déficit courant est mise à jour.</td></tr>
+<tr><th scope="row">6. Chimie, pharmacie, acier, port</th><td><a href="economie.html">Économie et industrie</a>, <a href="infrastructures.html">Port, rail et ponts</a></td><td>Repris. Aucun bilan récent de la sidérurgie n'a été trouvé.</td></tr>
+<tr><th scope="row">7. Sécurité électrique et mer du Nord</th><td><a href="energie.html">Énergie</a>, <a href="numerique.html">Cyber et numérique</a></td><td>Repris, sans tracés de câbles.</td></tr>
+<tr><th scope="row">8. Euroclear</th><td><a href="euroclear.html">Euroclear</a></td><td>Repris et complété par les arbitrages d'investisseurs.</td></tr>
+<tr><th scope="row">9. Hybride, cyber, défense</th><td><a href="securite.html">Sécurité</a>, <a href="numerique.html">Cyber et numérique</a></td><td>Repris.</td></tr>
+<tr><th scope="row">10. Climat, assurance, PFAS</th><td><a href="climat.html">Climat et eau</a>, <a href="pollutions.html">Pollutions</a></td><td>Repris.</td></tr>
+<tr><th scope="row">11. Bruxelles, santé, école</th><td><a href="social.html">Pauvreté et logement</a>, <a href="sante.html">Pensions et santé</a>, <a href="ecole.html">École</a></td><td>Repris. Le diagnostic scolaire est corrigé : la Flandre recule davantage.</td></tr>
+<tr><th scope="row">12. Prisons et condamnations</th><td><a href="justice.html">Prisons et État de droit</a></td><td>Repris.</td></tr>
+<tr><th scope="row">13. Cinq boucles de contagion</th><td><a href="systeme.html">Interactions</a></td><td>Examinées maillon par maillon. Aucune n'est entièrement démontrée.</td></tr>
+<tr><th scope="row">14. Scénarios, leviers, zones d'ombre</th><td><a href="scenarios.html">Scénarios et leviers</a></td><td>Repris comme récits, sans probabilité.</td></tr>
+</tbody></table></div>
+
+<h2>Ce que nous avons écarté, et pourquoi</h2>
+<p>Écarté ne veut pas dire faux. Cela signifie que nous n'avons pas trouvé de base suffisante pour l'affirmer, ou que la publication poserait un problème.</p>
+
+<h3>Origine partisane ou commerciale, sans confirmation</h3>
+<ul>
+<li>La perte de pension « de 10 % à un quart », avancée par le PTB. Les hypothèses individuelles derrière ce chiffre ne sont pas comparables à une moyenne.</li>
+<li>L'objectif du MR de ramener la part de détenus étrangers de 45 à 25 %. C'est un programme de parti, pas une description de la situation.</li>
+<li>« 5 % » des PFAS dans les pesticides, selon une page politique. Le document A calculait lui-même 3,2 % à partir des mêmes tonnages.</li>
+<li>« Une entreprise sur quatre n'a pas commencé sa mise en conformité NIS2 » et la projection de 790 incidents cyber. Ces chiffres circulent sur des sites qui vendent des services de sécurité, ou prolongent une tendance.</li>
+</ul>
+
+<h3>Source trop faible pour le poids du chiffre</h3>
+<ul>
+<li>Un handicap salarial de 12 à 13 %, tiré d'un mémoire universitaire, sans lien avec une mesure publiée. Le Conseil central de l'économie publie une mesure officielle [[cce]].</li>
+<li>De 2 700 à 40 000 personnes touchées chaque année par les inondations selon le réchauffement. Le chiffre vient d'une étude de 2015 citée par un site tiers.</li>
+<li>Un coût des PFAS de 2,85 milliards d'euros par an en Flandre, l'arsenic chez les Wallons et les microplastiques dans les légumes. Le document A n'y accédait qu'à travers une revue de presse et appelait lui-même à les valider.</li>
+<li>Un coût des inondations de 2,57 milliards tiré de Wikipédia. Nous gardons l'estimation des assureurs et la fourchette publiée [[assuralia]].</li>
+<li>Les achats d'or des banques centrales, présentés comme un effet du gel des avoirs russes. Le lien vient d'un site d'opinion et n'est pas démontré.</li>
+</ul>
+
+<h3>Mesure trop imprécise pour comparer</h3>
+<ul>
+<li>Le classement des Régions selon le bonheur déclaré. Bruxelles y devance la Flandre d'un centième de point, ce qui ne permet pas de conclure.</li>
+<li>La matrice qui classe dix vulnérabilités. Elle donne un rang exact à des risques qui n'ont pas la même unité de mesure.</li>
+</ul>
+
+<h3>Publication inopportune</h3>
+<ul>
+<li>Les noms d'entreprises de défense menacées, les tracés de câbles, les dates de fermeture d'ouvrages et les usines qui reçoivent des filtres contaminés. L'information est parfois publique, mais la rassembler ici n'aide pas à comprendre.</li>
+<li>L'inventaire des équipements de l'armée et les motifs de refus de candidats, sans lien direct avec le sujet.</li>
+<li>Un site du même auteur que ce dépôt, cité comme source. S'y référer aurait créé une confirmation circulaire.</li>
+</ul>
+
+<h2>Des écarts que nous n'avons pas tranchés</h2>
+<ul>
+<li><strong>Budget de la fusion des polices.</strong> 65 millions d'euros selon le Brussels Governance Monitor [[fusion]], 55 millions selon le MR, cité par A.</li>
+<li><strong>Trafic du port d'Anvers-Bruges.</strong> Eurostat et le port publient des tonnages différents, car ils ne pèsent pas les conteneurs de la même façon [[europost port25]].</li>
+<li><strong>Demandes de logement social à Bruxelles.</strong> 55 572 ou 62 234 ménages selon la date et la source [[vivalis doc-b]].</li>
+</ul>
+
+<h2>Les lacunes que tout le monde constate</h2>
+<p>Les deux documents terminent par une liste d'informations manquantes. La recherche en a comblé quelques-unes, comme les scores PISA par Communauté [[pisa-ulg]] et des estimations de transferts entre Régions [[bnb-regions]]. D'autres restent ouvertes.</p>
+<ul>
+<li>Le coût total de l'île énergétique et des passifs nucléaires.</li>
+<li>Un inventaire national des ponts et des sites Seveso.</li>
+<li>La durée globale de l'arriéré judiciaire.</li>
+<li>La ventilation détaillée des nouvelles dépenses de défense.</li>
+<li>Une liste consolidée des engagements implicites de l'ensemble des pouvoirs publics.</li>
+</ul>
+"""

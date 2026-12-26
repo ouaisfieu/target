@@ -22,16 +22,38 @@ PAGES.append(dict(
 <p>Le désaccord porte sur la répartition de l'effort. Le MR veut limiter les nouvelles recettes. Vooruit demande une contribution plus forte des hauts revenus et le maintien de l'indexation [[tle]]. Les Engagés refusent des coupes dans les soins de santé [[rtbf-crise]]. Il s'agit donc d'un conflit de priorités, pas seulement d'un défaut de méthode.</p>
 <p>Le 17 décembre, le Premier ministre démissionnaire a lancé la procédure de révision de la Constitution. L'adoption d'une déclaration de révision dissoudrait les Chambres, mais aucune date d'élection n'est fixée [[rtbf-crise]]. Des constitutionnalistes discutent de cet usage de la procédure et de l'étendue réelle des affaires courantes, notamment pour le dossier nucléaire [[circ]].</p>
 
+<h2>Un accord qui portait déjà sa contradiction</h2>
+<p>L'accord de la coalition Arizona, de plus de 200 pages, voulait ramener le déficit sous 3 % du PIB sans augmenter la pression fiscale globale. Il ajoutait des dépenses de défense, protégeait une partie de l'État social et promettait une contribution des « épaules les plus larges » [[accord]]. Cinq partis pouvaient y lire cinq priorités différentes.</p>
+<p>Une partie des recettes reposait en outre sur des effets futurs. Fitch relevait en 2025 que près d'un tiers de l'effort dépendait du rendement indirect des réformes, et que le gros des mesures était repoussé en fin de législature [[fitch25]].</p>
+
+<h2>Quatre sorties possibles</h2>
+<ul>
+<li><strong>Recoller la coalition</strong>, au moins sur le budget. La confiance entre partenaires est très abîmée.</li>
+<li><strong>Remplacer Vooruit</strong> par Anders et un député indépendant. Cette majorité aurait 76 sièges, soit exactement le minimum. Selon la synthèse A, le CD&amp;V et la N-VA n'y sont pas favorables [[doc-a]].</li>
+<li><strong>Gouverner en minorité</strong>, avec un soutien à trouver texte par texte.</li>
+<li><strong>Voter plus tôt.</strong> BX1 juge un scrutin en mars 2027 plus probable que les autres dates [[bx1-scenarios]].</li>
+</ul>
+<p>Le politologue Dave Sinardet estime qu'après des élections, le pays pourrait rester une année en affaires courantes [[reuters]]. Le nouveau gouvernement n'agirait alors qu'en 2028, juste avant l'échéance budgétaire de 2029.</p>
+
 <h2>Ce que l'attente bloque concrètement</h2>
 <ul>
 <li>L'effort budgétaire de 10 milliards n'est pas compris dans les projections de la Banque nationale, faute de décision [[bnb-proj]].</li>
 <li>La reprise des activités nucléaires d'Engie par l'État est suspendue. Les parties prolongent leur lettre d'intention jusqu'au 30 juin 2027 [[nuc-moustique]].</li>
+<li>La norme de financement de la future police bruxelloise unique ne peut pas être adoptée [[fusion]].</li>
+<li>L'achat de onze avions F-35 supplémentaires, contesté par Vooruit et le CD&amp;V, reste en suspens [[businessam]].</li>
 <li>Le financement pluriannuel de la cybersécurité fédérale reste flou, selon la Cour des comptes [[nis2]].</li>
 </ul>
 
 <h2>Le fédéralisme, facteur de risque ou bouc émissaire ?</h2>
 <p>Plusieurs évaluations indépendantes convergent sur un point : la dispersion des compétences ralentit la réponse aux risques transversaux. Le CERAC l'écrit pour le climat [[bcra]]. La Commission européenne la relève pour le budget et note que la Belgique était, jusqu'à récemment, le seul pays de l'Union sans planification budgétaire nationale pluriannuelle [[ce-pays]].</p>
 <p>Cela ne prouve pas qu'un État plus centralisé, ou au contraire plus régionalisé, ferait mieux. La Wallonie et la Flandre ont formé leur gouvernement en quelques semaines ou quelques mois dans le même système [[bgm]]. L'argument institutionnel sert aussi des projets politiques opposés, et ce site ne tranche pas entre eux.</p>
+
+<h2>Bruxelles, la crise dans la crise</h2>
+<p>La Région bruxelloise a formé son gouvernement vingt mois après les élections [[bgm]]. Elle promet l'équilibre budgétaire en 2029, à 80 % par des économies. Elle annonce en même temps des allègements fiscaux [[dpr-bxl]].</p>
+<p>Les désaccords n'ont pas disparu avec la formation. En octobre 2026, deux ministres socialistes ont quitté une réunion du gouvernement à propos de 131 millions d'euros destinés au logement social. Le renouvellement des conseils d'administration des organismes régionaux est resté bloqué jusqu'à l'été [[inst-bxl]]. La capitale cumule ainsi la dette régionale la plus lourde, la pauvreté la plus élevée et la gouvernance la plus fragmentée.</p>
+
+<h2>Une dégradation que les agences ont notée</h2>
+<p>Selon Fitch, les indicateurs de gouvernance de la Banque mondiale placent la Belgique sept rangs centiles plus bas qu'en 2014. Le recul vient de la stabilité politique et de l'efficacité du gouvernement [[fitch25]]. Moody's a invoqué la qualité des institutions pour abaisser la note en avril 2026 [[moodys]]. Ces indices agrègent des perceptions d'experts. Ils confirment une réputation autant qu'ils mesurent un fait.</p>
 
 <h2>Les transferts entre Régions : un chiffre par méthode</h2>
 <p>Les deux synthèses de départ de ce site affirment qu'aucune estimation n'est disponible. Il en existe au moins deux. La Banque nationale évalue la contribution annuelle moyenne de la Flandre à 4,2 milliards d'euros et celle de Bruxelles à environ 3 milliards, sur la période 2010-2021 [[bnb-regions]]. Willem Sas et Tom Truyts arrivent à 8,5 milliards pour la Flandre et 2,9 milliards pour Bruxelles autour de 2023 [[sas-truyts]].</p>
@@ -60,10 +82,27 @@ PAGES.append(dict(
 <p>L'État fédéral porte 23,8 des 33,4 milliards de déficit, les Communautés et Régions 9 milliards, les pouvoirs locaux moins d'un milliard. La sécurité sociale affiche un léger excédent de 375 millions [[icn]]. Ce dernier chiffre trompe s'il est lu seul, car le fédéral finance une partie de la sécurité sociale par dotation.</p>
 <p>La Banque nationale juge les déficits insoutenables à long terme à tous les niveaux de pouvoir, sauf au niveau local. Bruxelles est dans la situation la plus tendue : sa dette atteint environ 370 % de ses recettes disponibles et dépasserait 500 % en 2030 au rythme actuel [[bnb-rapport]]. Le Bureau du Plan qualifie le risque à moyen terme d'« élevé » pour la Wallonie, Bruxelles et la Communauté française, et de « modéré » pour la Flandre [[bfp-regions]].</p>
 
+<p>Le problème est ancien. Entre 1995 et 2025, les comptes publics n'ont été en excédent que trois fois, en 2001, 2006 et 2007 [[deficit-dette]]. La faible charge d'intérêts des années 2010 a masqué cette habitude, que la remontée des taux rend de nouveau visible.</p>
+
 <h2>Trois prévisions, trois hypothèses</h2>
 {{graphique:deficit}}
 <p>La Banque nationale (décembre 2026) prévoit une baisse temporaire à 4,7 % en 2026, puis une remontée à 6,4 % en 2029 [[bnb-proj]]. La Commission (novembre) voit 5,2 % en 2026 et 5,7 % en 2028 [[ce-prev]]. Le Bureau du Plan (février) tablait sur 4,9 % en 2026 et 6,3 % en 2031 [[bfp-budget]].</p>
 <p>Les trois suivent une logique de politique inchangée : elles n'intègrent que les mesures décidées ou assez détaillées. Ce sont des avertissements, pas des prédictions. La Banque nationale précise qu'avec l'effort de 10 milliards en discussion, le déficit se stabiliserait autour de 5 % en 2029 [[bnb-proj]]. Son gouverneur évoque un ajustement d'environ 25 milliards sur cinq ans pour revenir à 3 % [[libre-gouv]].</p>
+
+<h2>L'effet boule de neige</h2>
+<p>Quand le taux moyen payé sur la dette dépasse la croissance du PIB en valeur, la dette augmente toute seule en proportion du PIB. La Belgique s'en approche sans disposer d'un excédent pour compenser. En 2025, son déficit hors intérêts était déjà proche de 2,9 % du PIB, selon notre calcul [[icn]].</p>
+<p>Le taux moyen de la dette fédérale était encore de 2,01 % fin 2025, mais les nouveaux emprunts à long terme coûtaient 3,12 % [[bda]]. L'écart entre ces deux chiffres est la hausse déjà programmée. Les charges d'intérêts passeraient d'environ 14 milliards en 2025 à 27,5 milliards en 2031, selon une projection du Bureau du Plan citée par la synthèse A [[doc-a]]. Celle-ci s'appuie sur un site personnel [[cm-dette]], où nous n'avons pas retrouvé le chiffre.</p>
+
+<h2>Un refinancement étalé, qui se raccourcit</h2>
+<p>La durée de vie moyenne de la dette fédérale est passée de 10,38 à 9,98 ans en 2025. Elle reste au-dessus du plancher que l'Agence de la Dette se fixe, soit 9,25 ans. L'État doit rembourser en moyenne 30,7 milliards d'euros par an pendant cinq ans, avec un pic de 39,6 milliards en 2028 [[bda]].</p>
+<p>Cette structure protège : une hausse des taux n'agit que sur la part à renouveler. Elle retarde l'effet, elle ne l'annule pas.</p>
+
+<h2>Des notes très différentes selon les entités</h2>
+<p>Moody's attribue en avril 2026 la même note, A1, au fédéral et à la Flandre. La Communauté française reçoit A3 et la Wallonie Baa1. Pour la Communauté française, l'agence cite des déficits répétés et une faible marge de manœuvre. Elle compte aussi sur une intervention fédérale en cas de difficulté [[moodys-regions]]. La dette des uns est donc, en partie, garantie implicitement par les autres.</p>
+
+<h2>Un plan d'économies difficile à chiffrer</h2>
+<p>L'accord de gouvernement annonçait 23,3 milliards d'euros d'effort net en 2029 [[accord]]. Fitch parlait d'un paquet brut de 29,5 milliards et n'en retenait qu'une partie [[fitch25]]. Des économistes de l'Université de Namur calculent que l'État fédéral pourrait respecter sa norme européenne de dépenses et dépasser pourtant de plus de 20 milliards d'euros, en 2029, le déficit prévu. Il échapperait alors sans doute aux sanctions, malgré des comptes dégradés [[unamur]].</p>
+<p>La règle elle-même est instable. La Commission recense 43 changements fiscaux en Belgique en 2025, contre 14 en moyenne dans l'Union. Elle estime que l'écart entre la TVA due et la TVA perçue atteint environ 12 %, soit 2,5 points de plus que la moyenne européenne [[kom0630]].</p>
 
 <h2>Ce que la chute du gouvernement a changé</h2>
 <p>Le premier jour de cotation après la démission, le taux belge à dix ans a dépassé 4 % en séance [[rendement]]. Reuters note que les taux belges montaient alors que d'autres baissaient en Europe [[reuters]]. L'écart avec la France restait de 38 points de base en faveur de la Belgique [[rendement]]. La réaction est donc réelle mais contenue, et nous n'avons pas de recul suffisant pour parler de tendance.</p>
@@ -73,7 +112,7 @@ PAGES.append(dict(
 <p>Le Comité d'étude sur le vieillissement chiffre le coût budgétaire à 1,5 point de PIB entre 2025 et 2070, réforme des pensions comprise [[cev]]. La Commission européenne retient 4,7 points d'ici 2070, contre 1,3 pour l'Union, et estime que le projet de réforme en compenserait 1,3 [[ce-pays]]. Les périmètres et les hypothèses de productivité diffèrent. Le Comité lui-même arrive à 3,3 points si la productivité progresse de 0,9 % au lieu de 1,1 % par an [[cev]].</p>
 """,
  nuance="""<p>La Commission ne juge pas nécessaire un examen approfondi de la Belgique pour déséquilibres macroéconomiques en 2027 [[alerte]]. Elle maintient aussi la suspension de la procédure pour déficit excessif, en partie grâce aux dérogations liées à la défense [[pde]].</p>
-<p>Les ménages détiennent 1 408 milliards d'euros de patrimoine financier net [[bnb-patrimoine]]. Ce coussin est très inégalement réparti : 10 % des ménages possèdent 54,4 % du patrimoine net total, la moitié la moins riche 7,7 % [[bnb-distrib]]. Le présenter comme une réserve de l'État serait une erreur.</p>""",
+<p>Les ménages détiennent 1 408 milliards d'euros de patrimoine financier net [[bnb-patrimoine]]. Ce coussin est très inégalement réparti : 10 % des ménages possèdent 54,4 % du patrimoine net total, la moitié la moins riche 7,7 % [[bnb-distrib]]. Le présenter comme une réserve de l'État serait une erreur, comme l'explique la page <a href="epargne.html">Épargne et banques</a>.</p>""",
  inconnu="""<p>La part de dette détenue à l'étranger provient d'Eurostat, repris par un site citoyen que nous n'avons pas pu recouper. Une obligation détenue par un fonds luxembourgeois peut y compter comme étrangère, même si l'épargnant final est belge. Les notes d'agences sont des opinions, produites par des entreprises privées rémunérées pour cela.</p>""",
  debat="""<p>Le FMI recommande de réduire les dépenses courantes et les dépenses fiscales, et de faire participer les Régions et Communautés à l'ajustement [[fmi]]. La Cour des comptes doute du rendement de plusieurs mesures du budget 2026, dont la lutte contre la fraude et les retours à l'emploi, selon une synthèse de presse [[cdc-budget]]. Le dosage entre impôts et économies reste un choix politique.</p>""",
 ))
@@ -102,6 +141,15 @@ PAGES.append(dict(
 </ul>
 <p>Le contraste entre 202 milliards d'avoirs et 9,2 milliards de fonds propres explique la demande belge de garanties. Il ne signifie pas qu'une perte de 202 milliards soit plausible : ces avoirs ont pour contrepartie une dette envers leur propriétaire russe, et ne sont pas l'argent d'Euroclear.</p>
 
+<h2>Le risque de liquidité, moins visible</h2>
+<p>Une garantie européenne ne vaut que si elle peut être activée immédiatement. Or un dépositaire central règle des transactions chaque jour. Une perte juridique contestée pendant des années n'aurait pas le même effet qu'une obligation de payer un lundi matin. C'est l'un des arguments d'Euroclear contre le prêt adossé aux avoirs, selon la synthèse A [[doc-a]].</p>
+
+<h2>Les investisseurs privés, un front parallèle</h2>
+<p>La banque centrale russe n'est pas la seule à agir. L'Institut Veblen recense 28 procédures ou menaces d'arbitrage liées aux sanctions, pour au moins 62 milliards de dollars dans le monde. Plusieurs investisseurs russes visent la Belgique pour des avoirs bloqués chez Euroclear [[veblen]]. Ces procédures passent par des traités d'investissement anciens et se plaident souvent sans publicité. L'institut milite contre ce type d'arbitrage, ce qui oriente sa présentation.</p>
+
+<h2>Le coût politique du refus</h2>
+<p>En bloquant le prêt en décembre 2025, la Belgique s'est protégée et exposée à la fois. Trois auteurs publiés par l'European Policy Centre proposent depuis de transférer tout le compte russe vers un dépositaire contrôlé par l'Union, avec une indemnité éventuelle pour la Belgique [[epc]]. Le pays perdrait un risque, et avec lui un moyen de peser dans la négociation.</p>
+
 <h2>Attention au chiffre de 185 milliards</h2>
 <p>L'une des deux synthèses de départ retient 185 milliards, l'autre 202. Le premier montant circulait en 2025. Le second est celui publié par Euroclear pour fin juin 2026 et porte sur l'ensemble des avoirs russes sanctionnés [[euroclear]]. Nous retenons le second.</p>
 """,
@@ -112,29 +160,33 @@ PAGES.append(dict(
 
 PAGES.append(dict(
  slug="securite", nav="Sécurité", titre="Menaces hybrides : entre alerte et brouillard",
- resume="Bruxelles héberge l'OTAN et l'Union européenne, ce qui en fait une cible d'espionnage documentée. Le sabotage, lui, reste surtout une menace annoncée. Le niveau de préparation est le point le plus vérifiable, et il est insuffisant.",
- carte="La plupart des administrations fédérales risquent de manquer l'échéance cyber d'avril 2027, selon la Cour des comptes.",
+ resume="Bruxelles héberge l'OTAN et l'Union européenne, ce qui en fait une cible d'espionnage documentée. Le sabotage, lui, reste surtout une menace annoncée. L'effort de défense augmente vite, mais se mesure mal et n'est pas financé dans la durée.",
+ carte="Dépenses militaires à 2 % du PIB selon l'OTAN, 1,4 % selon l'Europe. L'objectif de 2035 est de 3,5 %.",
  reperes=[
   ("Dépenses militaires 2025, norme OTAN", "2,0 % du PIB [[sipri otan-bt]]", "solide"),
   ("Dépenses militaires 2025, comptes européens", "1,4 % du PIB [[ouvalargent]]", "discute"),
   ("Hausse réelle des dépenses en 2025", "environ 59 % [[sipri]]", "solide"),
-  ("Incidents cyber signalés", "372 en 2024, 556 en 2025, 588 de janvier à septembre 2026 [[cyber-bt]]", "discute"),
-  ("Conformité NIS2 des entités fédérales", "échéance d'avril 2027 probablement manquée par la plupart [[nis2]]", "solide"),
+  ("Militaires d'active", "environ 27 000, pour un objectif de 34 500 en 2035 [[mil]]", "solide"),
+  ("Engagements OTAN pour 2035", "3,5 % du PIB pour la défense et 1,5 % pour la sécurité au sens large [[otan-bt vrt-def]]", "solide"),
  ],
  corps="""
 <h2>Ce que disent les services de renseignement</h2>
 <p>La Sûreté de l'État décrit une menace hybride russe en hausse depuis 2022 et le recours à des exécutants occasionnels, pour l'instant sur des tâches mineures. Elle précisait en janvier 2026 que la Belgique avait été épargnée par les sabotages physiques graves [[vsse]].</p>
-<p>Sur les drones de l'automne 2025, sa prudence mérite d'être soulignée. Beaucoup de signalements étaient de fausses alertes, et le lien des cas réels avec une campagne russe était encore à l'enquête [[vsse]]. L'une des synthèses de départ présente ce lien comme rapporté par des sources de défense : il est rapporté, il n'est pas établi.</p>
+<p>Sur les drones de l'automne 2025, sa prudence mérite d'être soulignée. Beaucoup de signalements étaient de fausses alertes, et le lien des cas réels avec une campagne russe était encore à l'enquête [[vsse]]. L'une des synthèses de départ présente ce lien comme rapporté par des sources de défense : il est rapporté [[iiss]], il n'est pas établi.</p>
 <p>Le 24 décembre 2026, l'OCAM a relevé temporairement le niveau de menace pour certains sites industriels du secteur militaire. Des sources anonymes citées par la presse désignent la Russie, ce que les autorités n'ont pas confirmé [[sgrs]].</p>
 <p>La menace terroriste persiste sous une forme plus diffuse. En 2025, environ un tiers des dossiers de projets d'attentat impliquaient des mineurs [[vsse]].</p>
 
-<h2>Cybersécurité : que mesure la hausse ?</h2>
-<p>Les signalements augmentent nettement. Une part de cette hausse peut venir de l'obligation de notifier, étendue par la loi NIS2, et la source ne permet pas de séparer les deux effets [[cyber-bt]]. Le détail aide : les compromissions de comptes ont doublé en 2025, alors que les rançongiciels ont légèrement reculé, à 105 cas [[ccb]].</p>
-<p>La Cour des comptes juge la plupart des entités fédérales mal préparées. Toutes n'ont pas de feuille de route formelle, le financement pluriannuel est incertain et les spécialistes manquent [[nis2]].</p>
+<h2>La Chine, les diasporas et les autres dossiers</h2>
+<p>L'attention portée à la Russie en masque d'autres. La Chine dispose d'environ 130 diplomates en Belgique, dont tous ne sont pas des espions, précise la Sûreté. Elle s'intéresse à l'innovation et à la décision européenne [[vsse]]. Des États autoritaires surveillent ou intimident aussi des opposants réfugiés en Belgique. Cette répression touche des personnes précises et reçoit peu d'écho.</p>
+<p>L'OCAM maintient le niveau général de la menace à 3 sur 4, tout en observant une baisse des signalements en 2025 [[ocam]]. Les deux constats ne se contredisent pas : le niveau décrit une possibilité, les signalements une fréquence.</p>
 
 <h2>Défense : deux chiffres exacts pour une même année</h2>
 <p>La Belgique est à 2,0 % du PIB selon l'OTAN et à 1,4 % selon les comptes européens. L'écart vient surtout du calendrier : l'Europe compte le matériel à la livraison, l'OTAN au paiement [[ouvalargent]]. Le gouvernement prévoit de rester à 2 % jusqu'en 2029 [[vrt-def]].</p>
-<p>L'objectif allié pour 2035 est de 3,5 % en dépenses militaires strictes. Il faudrait environ 1,5 point de PIB supplémentaire [[otan-bt]], soit près de 10 milliards d'euros par an au PIB de 2025 (calcul propre).</p>
+<p>L'objectif allié pour 2035 est de 3,5 % en dépenses militaires strictes. Il faudrait environ 1,5 point de PIB supplémentaire [[otan-bt]], soit près de 10 milliards d'euros par an au PIB de 2025, selon notre calcul.</p>
+<p>L'OCDE, citée par la presse, avertit que le vieillissement et la défense porteraient ensemble la dette à 117 % du PIB en 2030 sans discipline budgétaire [[businessam]].</p>
+
+<h2>Des hommes et des femmes avant du matériel</h2>
+<p>La Défense a reçu plus de 16 000 candidatures et engagé 2 993 militaires en un an, au-delà de son objectif. Elle vise 34 500 militaires, 12 800 réservistes et 8 500 civils en 2035, contre environ 27 000, 3 257 et 3 500 aujourd'hui [[mil]]. Le recrutement s'améliore. La capacité à garder ces recrues pendant dix ans reste à démontrer.</p>
 """,
  nuance="""<p>L'évaluation nationale des risques présentée en 2024 place les menaces hybrides, la désinformation, l'ingérence et l'espionnage en tête de 118 risques examinés. Elle juge les vagues de chaleur probables mais d'impact comparativement faible [[bnra]]. L'été 2026 invite à relire ce classement : la <a href="climat.html">chaleur</a> a causé près de 3 000 décès supplémentaires [[chaleur-en]]. C'est un jugement d'experts, pas un relevé de dommages.</p>""",
  inconnu="""<p>Par nature, une partie des faits est classifiée. Les services de renseignement ont une expertise réelle et aussi un intérêt à ce que la menace soit prise au sérieux. Nous n'avons volontairement pas repris les noms des entreprises menacées ni la localisation d'infrastructures sensibles, bien qu'ils soient publics.</p>""",
@@ -142,33 +194,48 @@ PAGES.append(dict(
 ))
 
 PAGES.append(dict(
- slug="economie", nav="Économie et emploi", titre="L'industrie recule, l'emploi se divise",
- resume="La croissance reste faible, la chimie perd des emplois et le chômage des jeunes a bondi à l'automne. Le « handicap salarial », souvent cité comme cause principale, a disparu selon la mesure légale. Son calcul reste contesté de tous côtés.",
- carte="Chômage des jeunes à 22,1 % au troisième trimestre 2026. Douze points d'écart d'emploi entre la Flandre et Bruxelles.",
+ slug="economie", nav="Économie et industrie", titre="L'industrie recule, l'énergie renchérit tout",
+ resume="La croissance reste faible, la chimie et la technologie perdent des emplois, et la hausse de l'énergie se transmet aux salaires. Le « handicap salarial », souvent cité comme cause principale, a disparu selon la mesure légale. Son calcul reste contesté de tous côtés.",
+ carte="Croissance inférieure à 1 % et inflation proche de 4 %. La chimie a perdu 23 % de son chiffre d'affaires depuis 2022.",
  reperes=[
   ("Croissance 2026", "0,8 % (BNB) ou 0,7 % (Commission) [[bnb-proj ce-prev]]", "solide"),
   ("Inflation 2026 et 2027", "3,7 % puis 3,8 % [[bnb-proj]]", "solide"),
-  ("Taux d'emploi au 3e trimestre 2026", "73 % ; Flandre 77,2 %, Wallonie 68,1 %, Bruxelles 65,2 % [[emploi-t3]]", "solide"),
-  ("Chômage des 15-24 ans", "22,1 %, contre 18,2 % au trimestre précédent [[emploi-t3]]", "discute"),
+  ("Chiffre d'affaires de la chimie et des plastiques", "-23 % depuis 2022 [[essenscia]]", "discute"),
+  ("Emplois perdus dans la technologie en un an", "près de 4 000 [[agoria]]", "discute"),
+  ("Emplois perdus dans les faillites de 2025", "29 877 [[statbel-cles]]", "solide"),
   ("Coin fiscal, célibataire au salaire moyen", "52,5 % du coût du travail, le plus élevé de l'OCDE [[coin]]", "solide"),
   ("Écart salarial depuis 1996, mesure légale", "-1,0 à -1,1 % [[cce]]", "discute"),
  ],
  corps="""
 <h2>La chimie, point de bascule</h2>
 <p>Le secteur chimique a perdu 2 100 emplois en 2025. Le bénéfice cumulé des entreprises serait passé de 12,4 à 3 milliards d'euros en un an, selon une analyse de GraydonCreditsafe pour De Standaard [[chimie-bt]]. Il emploie encore un peu moins de 43 000 personnes [[chimie-bt]].</p>
-<p>Le port d'Anvers-Bruges donne un signal plus partagé. Le trafic a baissé de 4,1 % en 2025, dont environ un point lié aux grèves [[port25]]. Sur neuf mois en 2026, il ne recule plus que de 0,8 %, et le troisième trimestre est le meilleur depuis fin 2020 pour les conteneurs. Mais ce sont les conteneurs vides qui progressent, de 11,7 %, tandis que les pleins baissent [[port]].</p>
+<p>La fédération essenscia ajoute que le chiffre d'affaires de la chimie et des plastiques a baissé de 23 % depuis le record de 2022, et les exportations hors Union de 9,6 % en 2025 [[essenscia]]. Le point de départ compte : 2022 était une année de prix exceptionnels.</p>
+<p>L'investissement inquiète davantage que la production. La Belgique attirait 15,3 % des grands projets européens du secteur entre 2016 et 2019, et 0,8 % depuis 2023 [[essenscia-inv]]. Ces parts reposent sur des annonces, où quelques projets suffisent à changer le résultat.</p>
+
+<h2>Pharmacie, acier, technologie : trois situations</h2>
+<ul>
+<li><strong>Pharmacie.</strong> Elle porte des investissements record en recherche, de 7 milliards d'euros avec les biotechnologies et la chimie [[essenscia]]. Sa force est aussi une concentration : un petit nombre d'entreprises pèse sur les exportations, la recherche et l'impôt.</li>
+<li><strong>Acier.</strong> Depuis le 1er janvier 2026, un mécanisme européen fait payer le carbone de l'acier, du ciment ou des engrais importés [[cbam]]. Il protège les producteurs européens et renchérit les achats des industries qui transforment ces matériaux. Nous n'avons pas trouvé de bilan chiffré récent de la sidérurgie belge.</li>
+<li><strong>Technologie.</strong> Le secteur a perdu près de 4 000 emplois en un an, dont 70 % dans l'industrie, alors que son activité augmentait de 2,5 %. Agoria attribue au plus 80 à 100 pertes nettes à l'intelligence artificielle [[agoria]].</li>
+</ul>
+
+<h2>Faillites : moins nombreuses à l'automne, plus lourdes</h2>
+<p>L'année 2025 a vu les faillites augmenter de 5,6 %, au plus haut depuis 2013 [[statbel-cles]]. En septembre 2026, leur nombre recule de 13 % sur un an, mais les pertes d'emplois progressent de 13 %. Les transports, l'information et les services aux personnes battent des records sur neuf mois [[faillites26]]. Le nombre de faillites renseigne donc mal sur les dégâts : une seule grande entreprise peut peser plus que cent petites.</p>
 
 <h2>Énergie, index, coûts : une transmission mesurable</h2>
 <p>La Banque nationale prévoit une hausse de l'indice-santé de 4,4 % en 2027 et, la même année, une hausse des coûts salariaux horaires de 4,4 % [[bnb-proj]]. L'indexation transmet donc le choc énergétique aux salaires. Elle protège aussi en partie les ménages : malgré elle, leur pouvoir d'achat recule de 1,4 % en 2026 [[bnb-proj]].</p>
 
+<p>Depuis juin 2026, l'indexation est plafonnée au-delà de 4 000 euros bruts [[bnb-proj]]. Cette mesure limite le coût pour les employeurs et réduit la protection des salaires moyens et élevés.</p>
+
+<h2>Une économie ouverte dans un commerce qui se ferme</h2>
+<p>Seuls 5 % environ des exportations belges partent directement vers les États-Unis, mais la Belgique subit les droits de douane par ses voisins, dont elle fournit les usines [[sp25]]. La Commission européenne relève aussi peu d'entreprises à forte croissance, 0,25 % contre 0,79 % dans l'Union [[ce-pays]]. Le pays invente beaucoup et fait grandir peu.</p>
+
 <h2>Le handicap salarial, une bataille de formules</h2>
 <p>Le Conseil central de l'économie estime que le coût salarial belge aura progressé de 1,0 à 1,1 % de moins que chez les voisins depuis 1996. Les syndicats parlent de près de 5 %. La fédération patronale FEB évoque un handicap d'environ 10 % en niveau en 2024 [[cce]]. L'un mesure une évolution, l'autre un niveau : les deux peuvent être exacts, et servent des conclusions opposées.</p>
+<p>Le syndicat libéral ajoute que les entreprises belges affichent des marges brutes de 44 %, au-dessus de celles des trois pays voisins [[synova]]. La marge moyenne ne dit rien, toutefois, des secteurs exposés comme la chimie, où elle peut être bien plus faible.</p>
 
-<h2>Que deviennent les exclus du chômage ?</h2>
-<p>De janvier à juillet 2026, près de 119 000 personnes ont perdu leurs allocations en raison de la limitation dans le temps. Un peu moins de 47 000, soit 39,3 %, ont obtenu un revenu d'intégration auprès d'un CPAS. Au premier trimestre, le retour à l'emploi allait de 7,5 % à Bruxelles à 10,5 % en Flandre [[chomage-libre]].</p>
-<p>Une partie du coût se déplace donc du fédéral vers l'aide sociale, en partie communale. Ces chiffres précoces ne disent rien des trajectoires à deux ou trois ans. Le PS avance un taux plus élevé de recours au CPAS, 43 %, soit 59 000 personnes [[chomage-ps]].</p>
 """,
  nuance="""<p>Le solde courant est presque à l'équilibre selon la Banque nationale (-0,2 % du PIB) et légèrement négatif selon la Commission (-0,8 %) [[bnb-proj ce-prev]]. Les synthèses de départ parlaient de déficits de 1,3 % à 2,0 %, fondés sur des estimations plus anciennes. La recherche des entreprises atteint 3,36 % du PIB [[ce-pays]].</p>""",
- inconnu="""<p>Le bond du chômage des jeunes repose sur un trimestre et sur une enquête par échantillon. Il faut attendre pour savoir s'il traduit la réforme du chômage, la conjoncture ou la rentrée. Les chiffres sur la chimie viennent d'études sectorielles qui n'ont pas toutes le même périmètre.</p>""",
- debat="""<p>Baisser le coin fiscal fait consensus, son financement non. L'indexation automatique était l'un des points de rupture du gouvernement : Vooruit voulait la maintenir [[tle]]. Elle renchérit le travail à court terme et amortit la perte de pouvoir d'achat. Ces deux effets sont réels, et le débat porte sur leur poids respectif.</p>""",
+ inconnu="""<p>La part de l'énergie dans les pertes d'emplois industriels n'est pas isolée. La concurrence chinoise, les droits de douane et la faible demande européenne agissent en même temps. Les chiffres sur la chimie viennent d'études sectorielles qui n'ont pas toutes le même périmètre.</p>""",
+ debat="""<p>L'OCDE recommande une formation des salaires plus souple, moins de charges réglementaires et plus d'investissement dans les compétences [[ocde26]]. Baisser le coin fiscal fait consensus, son financement non. L'indexation automatique était l'un des points de rupture du gouvernement : Vooruit voulait la maintenir [[tle]]. Elle renchérit le travail à court terme et amortit la perte de pouvoir d'achat. Ces deux effets sont réels, et le débat porte sur leur poids respectif.</p>""",
 ))
