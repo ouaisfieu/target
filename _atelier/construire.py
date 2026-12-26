@@ -20,8 +20,10 @@ import pages_a
 import pages_b
 import pages_d
 import pages_f
+import pages_g
+from incidents import ETATS, INCIDENTS, TYPES
 from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, SYSTEME
-from pages_e import CORRESPONDANCE, RECHERCHE, SCENARIOS
+from pages_e import CORRESPONDANCE, METHODE, RECHERCHE, SCENARIOS
 from sources import S
 
 SITE = "Vulnérabilités belges"
@@ -37,7 +39,9 @@ GROUPES = [
 ]
 PAR_SLUG = {p["slug"]: p for p in pages_a.PAGES + pages_b.PAGES + pages_d.PAGES}
 THEMES = [PAR_SLUG[s] for _, slugs in GROUPES for s in slugs]
-DOSSIER = pages_f.PAGES
+ORDRE_DOSSIER = ["guerre-hybride", "registre", "drones", "mer-du-nord", "espionnage", "information", "contradictions", "services-vitaux",
+                 "riposte", "comparaison", "bilan"]
+DOSSIER = sorted(pages_f.PAGES + pages_g.PAGES, key=lambda p: ORDRE_DOSSIER.index(p["slug"]))
 SOLIDITE = {
     "solide": ("Solide", "Publié par l'organisme qui mesure, ou relayé sans contestation connue."),
     "discute": ("Discuté", "Des méthodes rivales donnent un autre résultat, ou la mesure demande une réserve."),
@@ -49,9 +53,16 @@ STATUT = {
     "hypothese": ("Hypothèse", "Le lien est plausible, aucune source ne le démontre."),
 }
 ATTRIBUTION = {
-    "solide": ("Établie", "L'origine est publique ou reconnue."),
-    "discute": ("Soupçonnée", "Une autorité ou des indices désignent un État, sans preuve publiée."),
+    "solide": ("Établie", "L'acte est public, reconnu par son auteur ou jugé."),
+    "attribue": ("Attribuée", "Une autorité désigne officiellement un État, un service ou un groupe qui lui est lié, sans jugement qui le confirme."),
+    "discute": ("Soupçonnée", "Une enquête ou des indices visent un État, sans désignation officielle."),
     "fragile": ("Non prouvée", "Rien de public ne permet de conclure, ou une autre piste existe."),
+}
+VERDICT = {
+    "solide": ("Solide", "La fonction est remplie, avec des preuves publiques."),
+    "progres": ("En progrès", "Un cadre récent existe, son exécution reste à démontrer."),
+    "discute": ("Insuffisant", "La fonction est remplie en partie, avec un manque reconnu ou mesuré."),
+    "fragile": ("Défaillant", "La fonction a échoué, ou ses moyens ont été réduits en connaissance de cause."),
 }
 NATURE = {
     "officiel": "Institution belge",
@@ -66,6 +77,11 @@ NOM_DOSSIER = {p["slug"]: p["nav"] for p in DOSSIER}
 NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8: "huit", 9: "neuf", 10: "dix", 11: "onze",
            12: "douze", 13: "treize", 14: "quatorze", 15: "quinze", 16: "seize", 19: "dix-neuf", 20: "vingt", 21: "vingt et un",
            22: "vingt-deux"}
+JEU_DE_DONNEES = "\n<script type=\"application/ld+json\">" + json.dumps({
+    "@context": "https://schema.org", "@type": "Dataset", "name": "Registre des incidents hybrides en Belgique, 2013-2026",
+    "description": "Incidents attribués à un État étranger ou soupçonnés de l'être, avec leur degré d'attribution, leur suite connue et leurs sources.",
+    "url": URL + "registre.html", "inLanguage": "fr", "dateModified": MAJ_ISO, "temporalCoverage": "2013/2026", "spatialCoverage": "Belgique",
+    "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": URL + "donnees/incidents.csv"}}, ensure_ascii=False) + "</script>"
 utilisees = {}
 index_recherche = []
 
@@ -149,7 +165,7 @@ def menu(actif):
 <div class="barre"><a class="marque" href="index.html">{SITE}</a>
 <nav aria-label="Principale"><ul>
 <li class="themes"><details><summary{ouvert}>Domaines</summary><ul>{themes}</ul></details></li>
-{lien("systeme", "Interactions")}{lien("scenarios", "Scénarios")}{lien("critique", "Autocritique")}{lien("sources", "Sources")}{lien("recherche", "Rechercher")}
+{lien("systeme", "Interactions")}{lien("scenarios", "Scénarios")}{lien("critique", "Autocritique")}{lien("methode", "Méthode")}{lien("sources", "Sources")}{lien("recherche", "Rechercher")}
 </ul></nav></div></header>"""
 
 
@@ -160,11 +176,11 @@ def etiqueter(m):
     def ligne(l):
         k = iter(noms[1:])
         return re.sub("<td>", lambda _: f'<td data-col="{html.escape(typo(next(k)), quote=True)}">', l[0])
-    return re.sub(r"<tr><th scope=\"row\">.*?</tr>", ligne, m[0], flags=re.S)
+    return re.sub(r"<tr[^>]*><th scope=\"row\">.*?</tr>", ligne, m[0], flags=re.S)
 
 
 def page(slug, titre, description, corps, notes=None):
-    corps = re.sub(r'<table class="large3">.*?</table>', etiqueter, corps, flags=re.S)
+    corps = re.sub(r'<table class="(?:large3|registre|verdicts)".*?</table>', etiqueter, corps, flags=re.S)
     corps = typo(notes.appliquer(corps)) if notes else corps
     corps = re.sub(r"<h2>(.*?)</h2>", ancre, corps)
     if notes:
@@ -195,16 +211,16 @@ def page(slug, titre, description, corps, notes=None):
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
 <link rel="preload" href="assets/polices/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css">{JEU_DE_DONNEES if slug == "registre" else ""}
 <script src="assets/site.js" defer></script>
 </head>
 <body>
 {menu(slug)}
-<main id="contenu" class="p-{slug if slug in ('index', 'systeme', 'sources', 'scenarios', 'correspondance') else 'texte'}">
+<main id="contenu" class="p-{slug if slug in ('index', 'systeme', 'sources', 'scenarios', 'correspondance', 'registre') else 'texte'}">
 {corps}
 </main>
 <footer class="pied"><p>Mis à jour le {MAJ}. Rédigé avec l'aide d'une intelligence artificielle, à vérifier avant toute citation : <a href="critique.html">limites et méthode</a>, <a href="correspondance.html">éléments écartés</a>.</p>
-<p><a href="donnees/affirmations.csv" download>Données (CSV)</a> · <a href="https://github.com/ouaisfieu/target">Code et corrections</a></p></footer>
+<p><a href="methode.html">Méthode et citation</a> · <a href="donnees/affirmations.csv" download>Données (CSV)</a> · <a href="donnees/incidents.csv" download>Incidents (CSV)</a> · <a href="https://github.com/ouaisfieu/target">Code et corrections</a></p></footer>
 </body>
 </html>
 """, encoding="utf-8")
@@ -214,7 +230,8 @@ def indexer(slug, titre, corps):
     """Découpe la page en sections pour la recherche interne."""
     if slug in ("sources", "recherche"):
         return
-    corps = re.sub(r'<(sup|svg|nav|figcaption|details)\b.*?</\1>|<section class="notes".*', " ", corps, flags=re.S)
+    corps = re.sub(r'<table class="registre">.*?</table>', " ", corps, flags=re.S)
+    corps = re.sub(r'<(sup|svg|nav|figcaption|details|form)\b.*?</\1>|<section class="notes".*', " ", corps, flags=re.S)
     morceaux = re.split(r'<h2 id="(.*?)">(.*?)</h2>', corps)
     sections = [("", "", morceaux[0])] + list(zip(morceaux[1::3], morceaux[2::3], morceaux[3::3]))
     for ident, titre_section, texte in sections:
@@ -255,27 +272,53 @@ def liens_du_dossier(p):
 
 
 def construire_theme(i, p, serie):
+    p = {k: compter_incidents(v) if isinstance(v, str) else v for k, v in p.items()}
     n = Notes(p["slug"])
     av, ap = serie[i - 1] if i else None, serie[i + 1] if i + 1 < len(serie) else None
     corps = re.sub(r"\{\{graphique:(\w+)\}\}", lambda m: graphiques.GRAPHIQUES[m[1]](), p["corps"])
-    corps = re.sub(r"\{\{a:(\w+)\}\}", lambda m: pastille(m[1], ATTRIBUTION) + "<br>", corps).replace("{{legende-attribution}}", legende(ATTRIBUTION))
+    corps = re.sub(r"\{\{a:(\w+)\}\}", lambda m: pastille(m[1], ATTRIBUTION) + "<br>", corps)
+    corps = re.sub(r"\{\{v:(\w+)\}\}", lambda m: pastille(m[1], VERDICT), corps)
+    corps = corps.replace("{{legende-attribution}}", legende(ATTRIBUTION)).replace("{{legende-verdict}}", legende(VERDICT))
+    corps = corps.replace("{{registre}}", tableau_registre())
     suite = "".join(f'<a href="{q["slug"]}.html"><span>{mot}</span> {q["nav"]}</a>'
                     for mot, q in (("Précédent :", av), ("Suivant :", ap)) if q)
+    fin = [("Liens avec les autres domaines", liens_du_dossier(p) if p.get("liens") else "" if "liens" in p else liens_du_theme(p["slug"])),
+           ("Ce qui nuance ce tableau", p["nuance"]), ("Ce que les sources ne disent pas", p["inconnu"]), ("Ce qui se discute", p["debat"])]
     page(p["slug"], p["titre"], p["resume"], f"""
 <h1>{p['titre']}</h1>
 <p class="chapo">{p['resume']}</p>
-{tableau_reperes(p)}
+{tableau_reperes(p) if p['reperes'] else ''}
 {corps}
-<h2>Liens avec les autres domaines</h2>
-{liens_du_dossier(p) if 'liens' in p else liens_du_theme(p['slug'])}
-<h2>Ce qui nuance ce tableau</h2>
-{p['nuance']}
-<h2>Ce que les sources ne disent pas</h2>
-{p['inconnu']}
-<h2>Ce qui se discute</h2>
-{p['debat']}
+{''.join(f'<h2>{t}</h2>{x}' for t, x in fin if x)}
 <nav class="suite" aria-label="Domaines voisins">{suite}</nav>
 """, n)
+
+
+def compter_incidents(t):
+    """Remplace {{i:total}}, {{i:solide}}, {{i:solide+violence}}… par le nombre d'incidents correspondants."""
+    def nombre(m):
+        cles = [] if m[1] == "total" else m[1].split("+")
+        n = sum(all(c in (x["type"], x["attribution"], x["etat"]) for c in cles) for x in INCIDENTS)
+        return NOMBRES.get(n, str(n))
+    t = re.sub(r"\{\{i:([\w+]+)\}\}", nombre, t)
+    return re.sub(r"(?<=\. )(?:%s)(?= )" % "|".join(NOMBRES.values()), lambda m: m[0].capitalize(), t)
+
+
+def tableau_registre():
+    """Le registre des incidents, du plus récent au plus ancien, avec ses filtres."""
+    def choix(ident, nom, table):
+        options = "".join(f'<option value="{k}">{v[0] if isinstance(v, tuple) else v}</option>' for k, v in table.items())
+        return f'<label>{nom} <select id="{ident}"><option value="">Tous</option>{options}</select></label>'
+    lignes = "".join(
+        f'<tr id="{x["id"]}" data-type="{x["type"]}" data-attribution="{x["attribution"]}" data-etat="{x["etat"]}">'
+        f'<th scope="row"><a href="#{x["id"]}">{x["date"]}</a><span class="genre">{TYPES[x["type"]]}</span></th>'
+        f'<td>{x["fait"]}</td><td>{pastille(x["attribution"], ATTRIBUTION)}<span class="genre">{ETATS[x["etat"]]}</span>{x["base"]}</td><td>{x["suite"]}</td></tr>'
+        for x in sorted(INCIDENTS, key=lambda x: x["tri"], reverse=True))
+    return (f'<form class="filtres" hidden>{choix("f-etat", "État", ETATS)}{choix("f-type", "Type", TYPES)}{choix("f-attribution", "Attribution", ATTRIBUTION)}'
+            f'<output id="f-bilan" aria-live="polite"></output></form>'
+            '<div class="defile"><table class="registre"><thead><tr><th scope="col">Date</th><th scope="col">Ce qui s\'est passé</th>'
+            '<th scope="col">Attribution à un État étranger</th><th scope="col">Suite connue</th></tr></thead>'
+            f"<tbody>{lignes}</tbody></table></div>")
 
 
 def bloc_domaines():
@@ -287,7 +330,7 @@ def bloc_domaines():
 
 def bloc_dossier():
     return '<ul class="domaines">' + "".join(
-        f'<li><h3 class="titre-carte"><a href="{p["slug"]}.html">{p["nav"]}</a></h3><p>{p["carte"]}</p></li>' for p in DOSSIER) + "</ul>"
+        f'<li><h3 class="titre-carte"><a href="{p["slug"]}.html">{p["nav"]}</a></h3><p>{compter_incidents(p["carte"])}</p></li>' for p in DOSSIER) + "</ul>"
 
 
 def bloc_liens():
@@ -320,6 +363,7 @@ def main():
     tous = [x for p in THEMES + DOSSIER for x in re.findall(r"\[\[(.*?)\]\]", str(p))]
     tous += re.findall(r"\[\[(.*?)\]\]", ACCUEIL + SYSTEME + CRITIQUE + SCENARIOS + CORRESPONDANCE) + [x[4] for x in LIENS]
     tous += [x[3] for p in DOSSIER for x in p["liens"]]
+    tous += re.findall(r"\[\[(.*?)\]\]", str(INCIDENTS))
     tous += [x for g in graphiques.GRAPHIQUES.values() for x in re.findall(r"\[\[(.*?)\]\]", g())]
     cites = {i for x in tous for i in x.split()}
     if set(S) - cites:
@@ -351,6 +395,9 @@ def main():
     page("critique", "Autocritique", "Erreurs corrigées, biais des sources et limites de la méthode.",
          CRITIQUE.replace("{{composition}}", composition(cites)), Notes("critique"))
 
+    page("methode", "Méthode, glossaire et citation", "Échelles, critères, versions, glossaire et façon de citer le site.",
+         METHODE.replace("{{legende}}", legende(SOLIDITE)).replace("{{legende-statut}}", legende(STATUT)).replace("{{maj}}", MAJ)
+         .replace("{{legende-attribution}}", legende(ATTRIBUTION)).replace("{{legende-verdict}}", legende(VERDICT)), Notes("methode"))
     page("recherche", "Rechercher", "Recherche dans toutes les pages et les sources du site.", RECHERCHE)
 
     corps = ["<h1>Sources</h1>", typo(f'<p class="chapo">Les {len(cites)} références citées sur le site, classées par type. '
@@ -379,17 +426,26 @@ def main():
         for de, vers, texte, st, src in LIENS:
             for i in src.split():
                 w.writerow([f"{NOM[de]} vers {NOM[vers]}", "lien", texte, "", STATUT[st][0], *S[i][:3], S[i][3]])
+    with open(RACINE / "donnees/incidents.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["identifiant", "date_de_tri", "date", "type", "fait", "attribution", "etat_designe_ou_soupconne", "base_de_l_attribution", "suite_connue", "sources", "adresses"])
+        for x in sorted(INCIDENTS, key=lambda x: x["tri"]):
+            ids = list(dict.fromkeys(i for c in ("fait", "base", "suite") for g in re.findall(r"\[\[(.*?)\]\]", x[c]) for i in g.split()))
+            w.writerow([x["id"], x["tri"], x["date"], TYPES[x["type"]], nu(x["fait"]), ATTRIBUTION[x["attribution"]][0], ETATS[x["etat"]], nu(x["base"]), nu(x["suite"]),
+                        " | ".join(f"{S[i][1]}, {S[i][2]}" for i in ids), " ".join(S[i][3] for i in ids)])
+            index_recherche.append({"p": "registre.html", "t": "Registre des incidents", "a": x["id"], "s": typo(f'{x["date"]} : {nu(x["fait"]).split(". ")[0].rstrip(".")}'),
+                                    "x": typo(" ".join([TYPES[x["type"]] + ".", ETATS[x["etat"]] + "."] + [nu(x[c]) for c in ("fait", "base", "suite")]))})
     for i in sorted(cites):
         titre, editeur, date, *_ = S[i]
         index_recherche.append({"p": "sources.html", "t": "Sources", "a": f"s-{i}", "s": typo(titre), "x": f"{editeur}, {date}."})
     with open(RACINE / "donnees/recherche.json", "w", encoding="utf-8") as f:
         json.dump(index_recherche, f, ensure_ascii=False, separators=(",", ":"))
-    pages = [""] + [f"{s}.html" for s in [*NOM, *NOM_DOSSIER, "systeme", "scenarios", "correspondance", "critique", "sources"]]
+    pages = [""] + [f"{s}.html" for s in [*NOM, *NOM_DOSSIER, "systeme", "scenarios", "correspondance", "critique", "methode", "sources"]]
     (RACINE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{URL}{p}</loc><lastmod>{MAJ_ISO}</lastmod></url>\n" for p in pages) + "</urlset>\n", encoding="utf-8")
     (RACINE / ".nojekyll").touch()
-    print(f"{len(THEMES) + len(DOSSIER) + 7} pages, {len(cites)} sources")
+    print(f"{len(THEMES) + len(DOSSIER) + 8} pages, {len(cites)} sources")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,9 @@
 """Graphiques SVG et HTML produits à la construction. Les données sont lisibles aussi en tableau."""
 import html
 import math
+from collections import Counter
+
+from incidents import ETATS, INCIDENTS
 
 NB = "\u00a0"
 
@@ -208,10 +211,30 @@ def protection():
                   "Chiffres donnés par le ministre de l'Intérieur à la Chambre. [[protection-civile]]", "", "")
 
 
+def registre_etats():
+    n = Counter(x["etat"] for x in INCIDENTS)
+    ordre = sorted((k for k in ETATS if k != "aucun"), key=lambda k: (k in ("autre", "tu"), -n[k])) + ["aucun"]
+    return barres([(ETATS[k], n[k]) for k in ordre], "Incidents du registre selon l'État désigné ou soupçonné",
+                  "Être soupçonné n'est pas être coupable. « Autres États » réunit le Qatar, le Maroc et la Mauritanie, pour une même affaire, et la RD Congo pour l'autre.", "", "")
+
+
+def condamnations():
+    return barres([("Estonie", 19), ("Allemagne", 8), ("Macédoine du Nord", 8), ("Lituanie", 7), ("Lettonie", 6), ("Grèce", 3), ("Suède", 3), ("Belgique", 2)],
+                  "Personnes condamnées pour espionnage, de 2008 à 2024",
+                  "Douze autres pays, dont la France, les Pays-Bas et le Royaume-Uni, en comptent également une ou deux. Treize pays n'en ont aucune. [[foi]]", "", "")
+
+
+def prepares():
+    return barres([("Slovénie", 65), ("Belgique", 37), ("Union européenne", 37), ("Pays-Bas", 31)],
+                  "Habitants qui se sentent bien préparés à une catastrophe, 2024",
+                  "Sondage européen. La Slovénie obtient le score le plus élevé. [[prepares-ue]]", "", "", " %", 100)
+
+
 GRAPHIQUES = {f.__name__: f for f in (
     deficit, pisa, arope, emploi, prix_record, canicule, prisons, euroclear, cocaine, cyber, defense, patrimoine, effort,
     investissement, invalidite, entretien, norme_pfas,
-    signalements, gnl, filtrage, confiance, portefeuille, protection)}
+    signalements, gnl, filtrage, confiance, portefeuille, protection,
+    registre_etats, condamnations, prepares)}
 
 
 def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):

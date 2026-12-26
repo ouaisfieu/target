@@ -70,7 +70,7 @@ ACCUEIL = """
 
 <section>
 <h2>Dossier : la guerre hybride</h2>
-<p>La Belgique subit de vraies pressions étrangères, mais l'épisode le plus médiatisé n'a laissé aucune preuve matérielle. Six pages séparent ce qui est établi, soupçonné ou non prouvé.</p>
+<p>Un attentat déjoué, deux attaques attribuées à l'Iran, des menaces russes, des espions rarement jugés : la Belgique est réellement visée. Elle se fragilise aussi elle-même. Onze pages séparent les faits des soupçons, publient un <a href="registre.html">registre des incidents</a> et se terminent par un <a href="bilan.html">bilan</a> qui prend position.</p>
 {{dossier}}
 </section>
 
@@ -151,10 +151,10 @@ SYSTEME = """
 
 CRITIQUE = """
 <h1>Autocritique : ce que ce site peut mal voir</h1>
-<p class="chapo">Ce site part de quatre synthèses existantes, complétées par une recherche menée en décembre 2026 avec l'aide d'une intelligence artificielle. Les trois étapes peuvent introduire des erreurs. Voici celles que nous avons trouvées, et celles que nous ne pouvons pas exclure.</p>
+<p class="chapo">Ce site part de six synthèses existantes, complétées par une recherche menée en décembre 2026 avec l'aide d'une intelligence artificielle. Les trois étapes peuvent introduire des erreurs. Voici celles que nous avons trouvées, et celles que nous ne pouvons pas exclure.</p>
 
 <h2>Les erreurs corrigées dans les synthèses de départ</h2>
-<p>Les quatre documents, appelés ici A, B, C et D, sont solides sur l'ensemble et richement référencés. Les deux derniers portent sur la guerre hybride. La vérification a toutefois révélé des points à corriger.</p>
+<p>Les six documents, appelés ici de A à F, sont solides sur l'ensemble et richement référencés. Les quatre derniers portent sur la guerre hybride. La vérification a toutefois révélé des points à corriger.</p>
 <div class="defile"><table>
 <thead><tr><th scope="col">Affirmation</th><th scope="col">Ce que la vérification montre</th></tr></thead>
 <tbody>
@@ -171,6 +171,10 @@ CRITIQUE = """
 <tr><td>Un ancien élu aurait travaillé pour le renseignement chinois (C)</td><td>L'affaire a été classée sans suite en mars 2026 [[elu-chine]].</td></tr>
 <tr><td>L'île énergétique réunira 3,5 gigawatts et plusieurs liaisons internationales (C et D)</td><td>Le projet financé en raccorde 2,1, sans liaison internationale [[ile-bei ile-hvdc]].</td></tr>
 <tr><td>La Hongrie bloque le prêt européen de 90 milliards (C)</td><td>Le veto a été levé en avril 2026 [[hongrie]].</td></tr>
+<tr><td>Aucun acte violent récent attribué à un État en Belgique, et une menace iranienne située dans le passé (E)</td><td>L'OCAM attribue à l'Iran les attaques de Liège et d'Anvers de mars 2026 [[iran-ocam]]. F n'en parle pas non plus.</td></tr>
+<tr><td>Un plan national de défense encore en attente d'accord politique (F)</td><td>Il a été approuvé fin juin 2026 [[shield]].</td></tr>
+<tr><td>Trois « signaleurs de confiance » belges face aux plateformes (F)</td><td>Ils sont cinq en décembre 2026 [[dsa]].</td></tr>
+<tr><td>Le ministre des Finances doit désormais signer lui-même les refus de dégel chez Euroclear (F)</td><td>L'arrêt ne vaut que pour l'affaire jugée. Une loi de juillet 2026 a rouvert la question, encore débattue [[gel-guide]].</td></tr>
 </tbody></table></div>
 
 <p>Le tableau complet de ce qui a été repris, corrigé ou écarté se trouve à la page <a href="correspondance.html">Correspondance</a>.</p>
@@ -187,6 +191,15 @@ CRITIQUE = """
 <li>Nous citions Bruxelles et la Flandre pour les difficultés à chauffer son logement, sans la Wallonie, qui est pourtant au moins aussi touchée que Bruxelles [[privation]].</li>
 </ul>
 <p>Le travail sur la guerre hybride a révélé une autre erreur de notre part. Nous avions classé comme introuvable la mise en garde de l'OCDE sur une dette à 117 % du PIB. Elle est rapportée par la presse économique [[defense-bnb]], et le document de départ avait raison de la citer. Une recherche infructueuse ne prouve pas qu'un chiffre est faux.</p>
+<h2>Ce que la cinquième version a corrigé dans la quatrième</h2>
+<p>La première édition du dossier sur la guerre hybride contenait des erreurs et des omissions que nous avions publiées.</p>
+<ul>
+<li><strong>Une omission grave.</strong> Nous écrivions qu'aucun acte violent n'était clairement attribué à un État. Les attaques de mars 2026 contre la communauté juive, attribuées à l'Iran, manquaient entièrement [[iran-ocam]].</li>
+<li><strong>Une affaire dépassée.</strong> L'homme d'affaires russe d'Uccle était présenté comme simplement arrêté. Il avait été condamné en juin 2026 [[uccle-jugement]].</li>
+<li><strong>Un équilibre incomplet.</strong> Nous détaillions les critiques contre l'achat de matériel antidrone sans dire que la justice n'y avait trouvé aucune infraction pénale [[drones-parquet]].</li>
+<li><strong>Une dépendance minimisée.</strong> Nous donnions la part américaine du gaz européen, pas la part russe du gaz arrivé en Belgique [[gnl-continent gnl-rtbf]].</li>
+</ul>
+<p>Ces erreurs ont une cause commune. Nous étions partis des documents de départ et de leurs sujets, au lieu de chercher d'abord tous les actes recensés en Belgique. Le <a href="registre.html">registre</a> renverse cette méthode.</p>
 <p>Une source ouverte n'est pas une source infaillible. Elle permet seulement de vérifier que le chiffre y figure.</p>
 
 <h2>Ce que les synthèses ne voyaient pas</h2>
@@ -217,7 +230,7 @@ CRITIQUE = """
 
 <h2>Les limites de notre propre méthode</h2>
 <ul>
-<li><strong>Des enquêtes lues de seconde main.</strong> Nous n'avons pas pu ouvrir le site de la VRT ni celui de l'IISS. L'enquête sur les drones et le rapport sur les navires sont cités à travers d'autres médias.</li>
+<li><strong>Des enquêtes lues de seconde main.</strong> Nous n'avons pas pu ouvrir le site de la VRT ni celui de l'IISS. L'enquête sur les drones, le rapport sur les navires et l'étude suédoise sur les espions sont cités à travers d'autres publications.</li>
 <li><strong>Une lecture assistée.</strong> Les pages ont été lues par une intelligence artificielle, qui peut mal résumer un passage. Certaines l'ont été dans une copie enregistrée quelques jours plus tôt. Avant de citer un chiffre, ouvrez la source.</li>
 <li><strong>Des chiffres qui ne reposent que sur une synthèse.</strong> Certains passages disent « selon la synthèse A » ou « selon la synthèse B ». Le chiffre vient alors du document de départ, sans autre confirmation. Traitez-le comme une piste, pas comme une preuve.</li>
 <li><strong>Des documents inaccessibles.</strong> Nous n'avons pas pu lire le corps de l'enquête économique 2026 de l'OCDE, les rapports complets des agences de notation ni plusieurs pages de Statbel. Pour ces dernières, nous citons la presse ou un organisme public qui en reprend les chiffres. Quelques articles sont réservés aux abonnés, et seul leur début a été lu.</li>
@@ -228,8 +241,8 @@ CRITIQUE = """
 
 <h2>Le mot « vulnérabilité » n'est pas neutre</h2>
 <p>Il présente comme une faiblesse naturelle ce qui résulte parfois d'un choix. La surpopulation carcérale dépend de la politique pénale. Le déficit dépend d'arbitrages sur les impôts et les dépenses. Dire que « la Belgique est vulnérable » efface aussi une question : qui l'est, exactement ? Un ménage bruxellois mal logé et un détenteur de patrimoine financier ne vivent pas dans la même exposition.</p>
-<p>Le même mot peut enfin servir à justifier l'urgence, et l'urgence à éviter le débat. C'est pourquoi chaque page se termine par les options en présence plutôt que par une recommandation.</p>
+<p>Le même mot peut enfin servir à justifier l'urgence, et l'urgence à éviter le débat. C'est pourquoi les pages se terminent par les options en présence plutôt que par une recommandation. Une seule fait exception, le <a href="bilan.html">bilan</a> de la réponse aux menaces hybrides. Elle énonce des jugements, avec leurs critères et ce qui les ferait changer.</p>
 
 <h2>Comment contester ce site</h2>
-<p>Les affirmations chiffrées et leurs sources sont réunies dans un <a href="donnees/affirmations.csv" download>fichier CSV</a>. Une erreur peut être signalée sur <a href="https://github.com/ouaisfieu/target/issues">la page de suivi du dépôt</a>. L'indication la plus utile est l'affirmation visée et la source qui la contredit.</p>
+<p>La page <a href="methode.html">Méthode</a> explique nos échelles, nos critères et la façon de citer le site. Les affirmations chiffrées et leurs sources sont réunies dans un <a href="donnees/affirmations.csv" download>fichier CSV</a>, les incidents dans <a href="donnees/incidents.csv" download>un autre</a>. Une erreur peut être signalée sur <a href="https://github.com/ouaisfieu/target/issues">la page de suivi du dépôt</a>. L'indication la plus utile est l'affirmation visée et la source qui la contredit.</p>
 """

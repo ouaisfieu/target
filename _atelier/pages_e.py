@@ -72,8 +72,8 @@ SCENARIOS = """
 """
 
 CORRESPONDANCE = """
-<h1>Ce que deviennent les quatre documents de départ</h1>
-<p class="chapo">Ce site s'appuie sur quatre synthèses. A et B couvrent l'ensemble des vulnérabilités [[doc-a doc-b]], C et D la guerre hybride [[doc-c doc-d]]. Voici où se retrouve chaque chapitre, ce qui a été corrigé en chemin, et ce que nous avons laissé de côté volontairement.</p>
+<h1>Ce que deviennent les six documents de départ</h1>
+<p class="chapo">Ce site s'appuie sur six synthèses. A et B couvrent l'ensemble des vulnérabilités [[doc-a doc-b]], C, D, E et F la guerre hybride [[doc-c doc-d doc-e doc-f]]. Voici où se retrouve chaque chapitre, ce qui a été corrigé en chemin, et ce que nous avons laissé de côté volontairement.</p>
 
 <h2>Document A, « Anatomie d'un État sous tension »</h2>
 <div class="defile"><table class="large3">
@@ -163,6 +163,33 @@ CORRESPONDANCE = """
 <tr><th scope="row">7. Six priorités et cinq jalons</th><td><a href="scenarios.html">Scénarios et leviers</a></td><td>Repris dans les leviers et le calendrier.</td></tr>
 </tbody></table></div>
 
+<h2>Document E, « La Belgique dans la guerre hybride : une cible de choix à géométrie variable »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">Introduction : une exposition asymétrique</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Repris. La distinction entre exposition et sabotage confirmé structure le dossier. L'absence des attaques de 2026 est corrigée.</td></tr>
+<tr><th scope="row">Une cible structurelle</th><td><a href="guerre-hybride.html">Vue d'ensemble</a>, <a href="euroclear.html">Euroclear</a></td><td>Repris. Les bases militaires ne sont pas nommées.</td></tr>
+<tr><th scope="row">Espionnage, ingérence, répression transnationale</th><td><a href="registre.html">Registre</a>, <a href="espionnage.html">Espionnage et influence</a></td><td>Repris, sans les noms des agents. L'issue des affaires est ajoutée.</td></tr>
+<tr><th scope="row">Le « moment Euroclear »</th><td><a href="euroclear.html">Euroclear</a></td><td>Repris. La tribune politique citée est signalée comme telle dans le document, ce qui est juste.</td></tr>
+<tr><th scope="row">Drones, mer du Nord, flanc est</th><td><a href="drones.html">Drones et sabotage</a>, <a href="mer-du-nord.html">Mer du Nord et gaz</a>, <a href="comparaison.html">Comparaison</a></td><td>Repris. La comparaison porte sur les jugements plutôt que sur des listes d'incidents.</td></tr>
+<tr><th scope="row">Cyber et information</th><td><a href="numerique.html">Cyber et numérique</a>, <a href="information.html">Information et confiance</a></td><td>Repris en partie. La confiance dans la presse par Région est ajoutée.</td></tr>
+<tr><th scope="row">Réponse et angles morts</th><td><a href="riposte.html">La riposte</a>, <a href="bilan.html">Bilan</a></td><td>Repris.</td></tr>
+</tbody></table></div>
+
+<h2>Document F, « La Belgique face à la guerre hybride : état de préparation »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">Tableau des domaines de résilience</th><td><a href="bilan.html">Bilan</a></td><td>L'idée d'un état par domaine est reprise. Nos douze verdicts sont propres au site et diffèrent sur plusieurs points.</td></tr>
+<tr><th scope="row">Une cible sous pression croissante</th><td><a href="registre.html">Registre</a>, <a href="euroclear.html">Euroclear</a></td><td>Repris. Le montant de 185 milliards et la portée de l'arrêt du Conseil d'État sont corrigés.</td></tr>
+<tr><th scope="row">Stratégie, renseignement, droit</th><td><a href="riposte.html">La riposte</a>, <a href="espionnage.html">Espionnage et influence</a></td><td>Repris. Le plan national de défense est mis à jour.</td></tr>
+<tr><th scope="row">Capacités militaires, drones, marine</th><td><a href="securite.html">Sécurité</a>, <a href="drones.html">Drones et sabotage</a></td><td>Repris en partie. Les disponibilités de navires et d'équipages sont omises.</td></tr>
+<tr><th scope="row">Cybersécurité et entités critiques</th><td><a href="numerique.html">Cyber et numérique</a>, <a href="bilan.html">Bilan</a></td><td>Repris. Les chiffres d'entreprises qui vendent des services de sécurité sont écartés.</td></tr>
+<tr><th scope="row">Désinformation, protection civile, population</th><td><a href="information.html">Information et confiance</a>, <a href="services-vitaux.html">Services vitaux</a>, <a href="riposte.html">La riposte</a></td><td>Repris. Les plaintes contre les plateformes sont ajoutées à la page Information.</td></tr>
+<tr><th scope="row">Comparaison européenne et budget</th><td><a href="comparaison.html">Comparaison</a>, <a href="finances.html">Finances</a></td><td>Repris pour l'effort de défense de 2026.</td></tr>
+<tr><th scope="row">Six priorités</th><td><a href="bilan.html">Bilan</a>, <a href="scenarios.html">Scénarios et leviers</a></td><td>Reprises quand une source documente leur intérêt.</td></tr>
+</tbody></table></div>
+
 <h2>Ce que nous avons écarté, et pourquoi</h2>
 <p>Écarté ne veut pas dire faux. Cela signifie que nous n'avons pas trouvé de base suffisante pour l'affirmer, ou que la publication poserait un problème.</p>
 
@@ -177,7 +204,9 @@ CORRESPONDANCE = """
 <h3>Source trop faible pour le poids du chiffre</h3>
 <ul>
 <li>« Un policier sur trois témoin de comportements corrompus » et les pots-de-vin de 200 000 livres (C et D). Ces chiffres viennent d'une association canadienne qui résume d'autres sources.</li>
-<li>784 signalements cyber projetés pour 2026 (C). Le document prolonge neuf mois de données, alors que l'obligation de déclarer a changé.</li>
+<li>784 signalements cyber projetés pour 2026 (C et F). Le calcul prolonge neuf mois de données, alors que l'obligation de déclarer a changé.</li>
+<li>Des attaques hybrides russes multipliées par dix en Europe, de 3 à 34 entre 2022 et 2025 (F). Le chiffre vient d'un entretien, et d'autres recensements en comptent bien davantage. Tout dépend de ce que l'on compte.</li>
+<li>19 % de Belges prêts à se battre pour leur pays (F). Le sondage date de 2014, comme le document le précise lui-même.</li>
 <li>La hausse des failles recensées dans les avis industriels américains (C). Le lien avec la Belgique n'est pas établi.</li>
 <li>14,3 milliards de dollars de budget militaire en 2026 (D). Le site cité ajoute une hausse forfaitaire à un chiffre de 2025.</li>
 <li>L'absence d'« analyse de résilience » d'un centre de recherche en microélectronique (C). La mention semble venir d'un rapport de durabilité et ne dit rien de sa sécurité.</li>
@@ -201,7 +230,7 @@ CORRESPONDANCE = """
 <h3>Mesure trop imprécise pour comparer</h3>
 <ul>
 <li>L'écart de 4,43 milliards entre budget national et norme de l'OTAN (D). Il rapporte des dépenses de 2025 au PIB de 2026.</li>
-<li>Les 55 % de petites entreprises assurées contre les cyberattaques (C). L'enquête vient d'un assureur et porte sur 250 entreprises belges.</li>
+<li>Les 55 % de petites entreprises assurées contre les cyberattaques (C et F). L'enquête vient d'un assureur et porte sur 250 entreprises belges.</li>
 <li>Le classement des Régions selon le bonheur déclaré. Bruxelles y devance la Flandre d'un centième de point, ce qui ne permet pas de conclure.</li>
 <li>La matrice qui classe dix vulnérabilités. Elle donne un rang exact à des risques qui n'ont pas la même unité de mesure.</li>
 </ul>
@@ -210,14 +239,17 @@ CORRESPONDANCE = """
 <ul>
 <li>Les noms d'entreprises de défense menacées, les tracés de câbles, les dates de fermeture d'ouvrages et les usines qui reçoivent des filtres contaminés. L'information est parfois publique, mais la rassembler ici n'aide pas à comprendre.</li>
 <li>Les noms de personnes soupçonnées ou mises hors de cause, même quand la presse les publie. Nous décrivons l'affaire et son état.</li>
-<li>Les lacunes précises de protection des sites et de défense aérienne, évoquées par C et D.</li>
+<li>Les lacunes précises de protection des sites, de défense aérienne et de disponibilité des navires, évoquées par C, D et F.</li>
+<li>L'identité des agents russes expulsés et de l'entreprise qu'ils visaient (E).</li>
 <li>L'inventaire des équipements de l'armée et les motifs de refus de candidats, sans lien direct avec le sujet.</li>
-<li>Un site du même auteur que ce dépôt, cité comme source. S'y référer aurait créé une confirmation circulaire.</li>
+<li>Un site du même auteur que ce dépôt, cité comme source par A et par F. S'y référer aurait créé une confirmation circulaire.</li>
 </ul>
 
 <h2>Des écarts que nous n'avons pas tranchés</h2>
 <ul>
 <li><strong>Drones au-dessus de sites militaires.</strong> 130 signalements selon l'Intérieur [[chambre-drones]], environ 250 selon la Défense [[drones-42]].</li>
+<li><strong>Effectifs de la Protection civile avant 2019.</strong> 420 professionnels et 600 volontaires selon le ministre [[protection-civile]], 513 et 694 selon Wikipédia, cité par F. La baisse est du même ordre.</li>
+<li><strong>Date du premier refus d'un investissement étranger.</strong> Le 13 juillet 2026 selon les avocats de l'acheteur [[ide-liedekerke]], août selon F. La décision et sa publication sont sans doute confondues.</li>
 <li><strong>Budget de la fusion des polices.</strong> 65 millions d'euros selon le Brussels Governance Monitor [[fusion]], 55 millions selon le MR, cité par A.</li>
 <li><strong>Emplois perdus dans les faillites de 2025.</strong> 34 238 selon le Fonds de fermeture des entreprises [[faillites25]], 29 877 selon Statbel, cité par A.</li>
 <li><strong>Trafic du port d'Anvers-Bruges.</strong> Eurostat et le port publient des tonnages différents, car ils ne pèsent pas les conteneurs de la même façon [[europost port25]].</li>
@@ -236,6 +268,86 @@ CORRESPONDANCE = """
 <li>L'effet réel de la désinformation sur l'opinion belge.</li>
 <li>Une liste consolidée des engagements implicites de l'ensemble des pouvoirs publics.</li>
 </ul>
+"""
+
+METHODE = """
+<h1>Méthode, glossaire et citation</h1>
+<p class="chapo">Comment ce site choisit, vérifie et classe ses informations, ce qu'il refuse de publier, et comment le citer sans se tromper de version.</p>
+
+<h2>Comment une information entre sur le site</h2>
+<ol>
+<li>Elle vient d'un des six documents de départ ou d'une recherche ouverte.</li>
+<li>Nous ouvrons la source la plus proche de l'origine : rapport officiel, jugement, puis presse. Quand elle est inaccessible, nous citons un média qui la résume et nous le disons.</li>
+<li>Nous cherchons ce qui la contredit : un démenti, une date plus récente, une autre façon de compter.</li>
+<li>Nous lui attribuons un degré de solidité, d'attribution ou de verdict, selon les échelles ci-dessous.</li>
+<li>Si la base est trop faible, elle est écartée, et la page <a href="correspondance.html">Correspondance</a> explique pourquoi.</li>
+</ol>
+<p>La recherche et la rédaction sont assistées par une intelligence artificielle, qui peut mal lire une source. La page <a href="critique.html">Autocritique</a> tient la liste des erreurs déjà trouvées.</p>
+
+<h2>Quatre échelles</h2>
+<h3>Un chiffre est-il solide ?</h3>
+{{legende}}
+<h3>Un lien entre deux fragilités est-il démontré ?</h3>
+{{legende-statut}}
+<h3>Un acte est-il attribué à un État ?</h3>
+{{legende-attribution}}
+<h3>Une fonction est-elle remplie ?</h3>
+{{legende-verdict}}
+<p>Ces échelles ne s'additionnent pas. Un chiffre solide peut décrire un acte dont l'auteur reste inconnu.</p>
+
+<h2>Ce que nous ne publions pas</h2>
+<ul>
+<li>Les noms des personnes soupçonnées ou condamnées, et des entreprises menacées.</li>
+<li>L'emplacement des sites sensibles, les tracés de câbles et les lacunes précises de protection.</li>
+<li>Une probabilité ou un classement général quand aucune source ne permet de le calculer.</li>
+</ul>
+<p>Les sources citées donnent parfois ces détails. Les rassembler ici n'aiderait pas à comprendre.</p>
+
+<h2>Citer le site</h2>
+<p>Indiquez la page, la date de version et l'adresse, car le contenu change. Par exemple :</p>
+<p class="citation">Vulnérabilités belges, « Registre des incidents », version du {{maj}}, https://ouaisfieu.github.io/target/registre.html</p>
+<p>Chaque ligne du registre et chaque titre de section ont une adresse propre. Les versions précédentes restent consultables dans l'<a href="https://github.com/ouaisfieu/target/commits/main">historique du dépôt</a>. Pour un travail universitaire ou journalistique, citez la source d'origine : ce site aide à la trouver, il ne la remplace pas.</p>
+
+<h2>Réutiliser les données</h2>
+<ul>
+<li><a href="donnees/affirmations.csv" download>affirmations.csv</a> : les chiffres repères et les liens entre domaines, avec leur solidité et leur source.</li>
+<li><a href="donnees/incidents.csv" download>incidents.csv</a> : le registre des incidents, avec type, attribution, État désigné, suite et sources.</li>
+</ul>
+
+<h2>Versions</h2>
+<p>Les cinq premières versions datent toutes du 26 décembre 2026. Le site est donc jeune, et il n'a pas encore été relu par des spécialistes extérieurs.</p>
+<ol>
+<li>Neuf domaines de vulnérabilité.</li>
+<li>Dix-sept domaines, des scénarios et la correspondance avec les documents A et B.</li>
+<li>Vérification des 41 sources qui n'avaient pas été rouvertes, moteur de recherche.</li>
+<li>Dossier sur la guerre hybride, à partir des documents C et D.</li>
+<li>Documents E et F, registre des incidents, contradictions, services vitaux, comparaison, bilan et cette page. Correction des erreurs de la version 4.</li>
+</ol>
+
+<h2>Glossaire</h2>
+<dl class="glossaire">
+<dt>Agent jetable</dt><dd>Personne recrutée pour une seule mission, souvent en ligne et contre peu d'argent, sans lien visible avec un service étranger.</dd>
+<dt>ASTRID</dt><dd>Réseau radio de la police, des pompiers et des secours belges.</dd>
+<dt>Attribution</dt><dd>Fait de désigner l'auteur d'un acte. Elle peut être technique, judiciaire ou politique, et les trois ne coïncident pas toujours.</dd>
+<dt>BE-Alert</dt><dd>Système qui prévient la population par message en cas d'urgence.</dd>
+<dt>CCB</dt><dd>Centre pour la cybersécurité Belgique, l'autorité nationale en la matière.</dd>
+<dt>CER</dt><dd>Directive européenne sur la résilience physique des entités critiques, transposée en Belgique en décembre 2025.</dd>
+<dt>Comité R</dt><dd>Organe indépendant qui contrôle les services de renseignement pour le Parlement.</dd>
+<dt>DDoS</dt><dd>Attaque qui sature un site Internet de demandes pour le bloquer. Elle ne vole pas de données.</dd>
+<dt>Entrave</dt><dd>Action d'un service secret pour empêcher une menace, et plus seulement pour l'observer.</dd>
+<dt>Flotte fantôme</dt><dd>Navires âgés ou mal assurés, souvent sous faux pavillon, qui transportent du pétrole russe malgré les sanctions.</dd>
+<dt>GNL</dt><dd>Gaz naturel liquéfié, refroidi pour voyager par bateau.</dd>
+<dt>Guerre hybride</dt><dd>Actions hostiles menées sous le seuil de la guerre ouverte. Le mot est contesté, voir la <a href="guerre-hybride.html">Vue d'ensemble</a>.</dd>
+<dt>NIS2</dt><dd>Directive européenne sur la cybersécurité, en vigueur en Belgique depuis octobre 2024.</dd>
+<dt>OCAM</dt><dd>Organe de coordination pour l'analyse de la menace. Il fixe le niveau de menace, surtout pour le terrorisme et l'extrémisme.</dd>
+<dt>Répression transnationale</dt><dd>Surveillance, menaces ou violences d'un État contre ses opposants à l'étranger.</dd>
+<dt>SGRS</dt><dd>Renseignement militaire belge.</dd>
+<dt>Sûreté de l'État, ou VSSE</dt><dd>Renseignement civil belge.</dd>
+<dt>Zone économique exclusive</dt><dd>Zone maritime au-delà des eaux territoriales, où l'État exploite les ressources mais où les navires étrangers peuvent circuler.</dd>
+</dl>
+
+<h2>Signaler une erreur</h2>
+<p>Ouvrez un signalement sur <a href="https://github.com/ouaisfieu/target/issues">la page de suivi du dépôt</a>, avec l'affirmation visée et la source qui la contredit. Une correction confirmée est publiée et mentionnée dans l'<a href="critique.html">Autocritique</a>.</p>
 """
 
 RECHERCHE = """

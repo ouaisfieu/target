@@ -1,4 +1,4 @@
-// Infobulles des graphiques, mise en évidence des liens du schéma, fermeture du menu.
+// Infobulles des graphiques, mise en évidence des liens du schéma, filtres du registre, recherche, fermeture du menu.
 (() => {
   const bulle = document.createElement("div");
   bulle.className = "bulle";
@@ -42,6 +42,32 @@
       n.addEventListener("blur", eteindre);
     });
   });
+
+  // Registre des incidents : filtres par État, type et attribution, conservés dans l'adresse.
+  const filtres = document.querySelector(".filtres");
+  if (filtres) {
+    const choix = { etat: document.getElementById("f-etat"), type: document.getElementById("f-type"), attribution: document.getElementById("f-attribution") };
+    const lignes = [...document.querySelectorAll(".registre tbody tr")];
+    const compte = document.getElementById("f-bilan");
+    const filtrer = () => {
+      const actifs = Object.entries(choix).filter(([, s]) => s.value);
+      let n = 0;
+      lignes.forEach((l) => {
+        l.hidden = actifs.some(([k, s]) => l.dataset[k] !== s.value);
+        n += !l.hidden;
+      });
+      compte.textContent = `${n} incident${n > 1 ? "s" : ""} sur ${lignes.length}`;
+      const q = new URLSearchParams(actifs.map(([k, s]) => [k, s.value])).toString();
+      history.replaceState(null, "", location.pathname + (q ? `?${q}` : "") + location.hash);
+    };
+    const demande = new URLSearchParams(location.search);
+    Object.entries(choix).forEach(([k, s]) => {
+      if ([...s.options].some((o) => o.value === demande.get(k))) s.value = demande.get(k);
+      s.addEventListener("change", filtrer);
+    });
+    filtres.hidden = false;
+    filtrer();
+  }
 
   // Recherche interne : tous les mots doivent être présents, sans tenir compte des accents.
   const champ = document.getElementById("q");

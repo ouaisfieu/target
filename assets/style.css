@@ -68,15 +68,36 @@ td{font-variant-numeric:tabular-nums lining-nums}
 .etat::before{content:"";width:.62em;height:.62em;border-radius:50%;border:2px solid var(--bleu);flex:none}
 .etat.solide::before,.etat.etabli::before{background:var(--bleu)}
 .etat.discute::before,.etat.projete::before{background:linear-gradient(90deg,var(--bleu) 50%,transparent 50%)}
+.etat.attribue::before,.etat.progres::before{background:conic-gradient(var(--bleu) 75%,transparent 0)}
 .etat.fragile::before,.etat.hypothese::before{border-color:var(--carmin)}
 .legende{margin:1.2rem 0;display:grid;gap:.5rem}
 .legende div{display:grid;grid-template-columns:7rem 1fr;gap:.5rem}
 .legende dd{margin:0}
 .liens .etat{margin-right:.35em;color:var(--encre2)}
 
-.p-index,.p-systeme,.p-scenarios,.p-correspondance{--page:60rem}
+.p-index,.p-systeme,.p-scenarios,.p-correspondance,.p-registre{--page:60rem}
 .large3 th:first-child{width:27%}
 .large3 td{width:36%}
+.registre,.verdicts{font-size:.95rem}
+.registre th:first-child{width:17%}
+.registre td{width:27%}
+.registre tbody th a{color:inherit;text-decoration-color:var(--filet)}
+.registre tr:target{background:var(--lavis)}
+.genre{display:block;color:var(--encre2);font-size:.9rem;margin-top:.2rem}
+.filtres{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:baseline;margin:1.6rem 0 0}
+.filtres[hidden]{display:none}
+.filtres select{font:inherit;color:inherit;background:var(--fond);border:1px solid var(--encre2);border-radius:4px;padding:.35rem .5rem;max-width:100%}
+.filtres output{color:var(--encre2)}
+.verdicts th:first-child{width:22%}
+.verdicts td:nth-child(2){width:15%}
+.glossaire dt{font-weight:640;margin-top:.9rem}
+.glossaire dd{margin:0;max-width:var(--texte)}
+.citation{border-left:3px solid var(--filet);padding-left:1rem;overflow-wrap:anywhere}
+main>ol:not(#resultats){max-width:var(--texte)}
+.contre{border-left:3px solid var(--filet);padding-left:1rem;margin:1rem 0}
+.contre dt{font-weight:640;margin-top:.6rem}
+.contre dt:first-child{margin-top:0}
+.contre dd{margin:0}
 .domaines{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:0 2.2rem;margin:0}
 .domaines li{border-top:1px solid var(--filet);padding:.9rem 0 1.1rem;margin:0}
 .domaines h4,.domaines .titre-carte{font-size:1.06rem;line-height:1.35;font-weight:640;margin:0 0 .25rem}
@@ -174,18 +195,19 @@ mark{background:var(--lavis);color:inherit;font-weight:660}
   .groupe .domaines{grid-template-columns:1fr}
   .barre{position:relative}
   .themes details>ul{left:1.25rem;right:1.25rem;width:auto;column-gap:1.2rem}
-  .reperes,.reperes tbody,.reperes tr,.reperes th,.reperes td,.douze,.douze tbody,.douze tr,.douze th,.douze td,.large3,.large3 tbody,.large3 tr,.large3 th,.large3 td{display:block;border:0;padding:0}
-  .large3 th:first-child,.large3 td{width:auto}
-  .large3 tbody th{font-weight:650}
-  .large3 td{margin-top:.35rem}
-  .large3 td::before{content:attr(data-col);display:block;font-size:.88rem;color:var(--encre2)}
-  .reperes thead,.douze thead,.large3 thead{position:absolute;left:-99rem}
+  .reperes,.reperes tbody,.reperes tr,.reperes th,.reperes td,.douze,.douze tbody,.douze tr,.douze th,.douze td,.large3,.large3 tbody,.large3 tr,.large3 th,.large3 td,.registre,.registre tbody,.registre tr,.registre th,.registre td,.verdicts,.verdicts tbody,.verdicts tr,.verdicts th,.verdicts td{display:block;border:0;padding:0}
+  .large3 th:first-child,.large3 td,.registre th:first-child,.registre td,.verdicts th:first-child,.verdicts td:nth-child(n){width:auto}
+  .large3 tbody th,.registre tbody th,.verdicts tbody th{font-weight:650}
+  .large3 td,.registre td,.verdicts td{margin-top:.35rem}
+  .large3 td::before,.registre td::before,.verdicts td::before{content:attr(data-col);display:block;font-size:.88rem;color:var(--encre2)}
+  .reperes thead,.douze thead,.large3 thead,.registre thead,.verdicts thead{position:absolute;left:-99rem}
   .reperes caption{display:block}
-  .reperes tr,.douze tr,.large3 tr{border-top:1px solid var(--filet);padding:.7rem 0}
+  .registre tr[hidden]{display:none}
+  .reperes tr,.douze tr,.large3 tr,.registre tr,.verdicts tr{border-top:1px solid var(--filet);padding:.7rem 0}
   .b{grid-template-columns:1fr;gap:.15rem}
 }
 @media print{
-  .entete,.suite,.donnees,.retour{display:none}
+  .entete,.suite,.donnees,.retour,.filtres{display:none}
   body{font-size:10.5pt}main{max-width:none;padding:0}
   .notes a[href^=http]::after{content:" <" attr(href) ">";font-size:.85em}
   figure,tr{break-inside:avoid}h2,h3{break-after:avoid}

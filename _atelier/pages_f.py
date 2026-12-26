@@ -1,6 +1,6 @@
-"""Dossier « guerre hybride » : six pages. Syntaxe : voir pages_a.py.
+"""Dossier « guerre hybride », première partie : six pages. La suite est dans pages_g.py. Syntaxe : voir pages_a.py.
 
-En plus : {{a:solide}}, {{a:discute}} et {{a:fragile}} affichent le degré d'attribution à un État étranger,
+En plus : {{a:solide}}, {{a:attribue}}, {{a:discute}} et {{a:fragile}} affichent le degré d'attribution à un État étranger,
 et la clé « liens » remplace les liens du schéma général.
 """
 
@@ -8,10 +8,11 @@ PAGES = []
 
 PAGES.append(dict(
  slug="guerre-hybride", nav="Vue d'ensemble", titre="Guerre hybride : trier les faits, les soupçons et les récits",
- resume="La Belgique subit des pressions réelles : menaces russes, espionnage, navires sous faux pavillon. Mais l'épisode le plus médiatisé, celui des drones de 2025, n'a produit aucune preuve matérielle. Ce dossier sépare ce qui est établi de ce qui est supposé.",
- carte="Dix épisodes de 2025 et 2026, avec ce que l'on sait de leurs auteurs.",
+ resume="La Belgique subit des pressions réelles : attaques attribuées à l'Iran, menaces russes, espionnage chinois. Mais l'épisode le plus médiatisé, celui des drones de 2025, n'a produit aucune preuve matérielle. Ce dossier sépare ce qui est établi de ce qui est supposé, puis juge la réponse belge.",
+ carte="Qui agit contre la Belgique, sur quelles preuves, et pourquoi le mot « hybride » pose problème.",
  reperes=[
-  ("Signalements de drones, septembre 2025 à janvier 2026", "558, un nombre que le ministre juge surestimé [[chambre-drones bruzz]]", "discute"),
+  ("Attaques violentes attribuées à un État par le directeur de l'OCAM en 2026", "2, à Liège et à Anvers, sans blessé [[iran-ocam]]", "discute"),
+  ("Personnes condamnées pour espionnage, de 2008 à 2024", "2 [[foi]]", "solide"),
   ("Preuve matérielle de drones hostiles", "aucune rendue publique [[drones-42 pano-bt]]", "solide"),
   ("Part des acteurs étatiques dans les menaces signalées à l'OCAM en 2025", "2 % de 157 signalements [[ocam-rapport]]", "discute"),
   ("Belges qui voient dans l'invasion de l'Ukraine une menace pour leur pays", "72 % [[eurobarometre]]", "solide"),
@@ -23,24 +24,20 @@ PAGES.append(dict(
 <p>La critique vient également des juristes. Michael Schmitt et Ryan Goodman demandent d'abandonner le mot pour les sabotages violents. Quand un État en est l'auteur, écrivent-ils, il s'agit d'un recours à la force interdit par la Charte des Nations unies. Le terme « hybride » en masquerait la gravité [[justsecurity]].</p>
 <p>Les deux objections vont dans des sens opposés. La première craint que le mot justifie une réponse militaire à des problèmes civils. La seconde craint qu'il excuse l'inaction. Nous gardons l'expression parce que les institutions l'utilisent, et nous précisons à chaque fois l'acte dont il s'agit.</p>
 
-<h2>Dix épisodes, et ce que l'on sait de leurs auteurs</h2>
-<p>Le tableau pose une seule question : l'acte est-il attribué à un État étranger, et sur quelle base ?</p>
+<h2>Qui fait quoi ?</h2>
+<p>Nous avons recensé {{i:total}} incidents depuis 2013 dans un <a href="registre.html">registre</a> qui indique, pour chacun, le degré de preuve et la suite judiciaire. Voici ce qu'il en ressort, État par État.</p>
 {{legende-attribution}}
 <div class="defile"><table class="large3">
-<thead><tr><th scope="col">Date</th><th scope="col">Ce qui s'est passé</th><th scope="col">Attribution à un État étranger</th></tr></thead>
+<thead><tr><th scope="col">État</th><th scope="col">Établi ou attribué par une autorité</th><th scope="col">Soupçonné ou non prouvé</th></tr></thead>
 <tbody>
-<tr><th scope="row">Automne 2025</th><td>Le renseignement extérieur russe menace publiquement la Belgique à propos d'Euroclear [[vsse]].</td><td>{{a:solide}} Les déclarations sont publiques.</td></tr>
-<tr><th scope="row">8 octobre 2025</th><td>Un sous-marin russe traverse la zone économique belge sous surveillance de la marine [[sous-marin]].</td><td>{{a:solide}} La présence est russe. Traverser cette zone n'est pas un acte interdit.</td></tr>
-<tr><th scope="row">Automne 2025</th><td>Des signalements de drones interrompent plusieurs fois le trafic à Bruxelles et à Liège [[bruzz]].</td><td>{{a:fragile}} Aucun drone récupéré, aucun pilote arrêté [[drones-42]].</td></tr>
-<tr><th scope="row">1er mars 2026</th><td>Les marines belge et française arraisonnent un pétrolier sous sanctions [[ethera-bt]].</td><td>{{a:discute}} Le faux pavillon est constaté. Le lien avec la flotte fantôme russe est affirmé par les autorités.</td></tr>
-<tr><th scope="row">Mai 2026</th><td>Un tribunal de Moscou condamne Euroclear à plus de 18 000 milliards de roubles [[bankinglaw]].</td><td>{{a:solide}} C'est une décision de justice russe, à la demande de la Banque centrale.</td></tr>
-<tr><th scope="row">29 mai 2026</th><td>Un homme de 46 ans est arrêté, soupçonné d'avoir transmis des secrets d'État à la Russie [[agent-anvers]].</td><td>{{a:discute}} La procédure était en cours à la dernière date connue.</td></tr>
-<tr><th scope="row">Août à novembre 2026</th><td>Trois incendies touchent des entreprises liées à la défense près de Liège [[incendies-aa]].</td><td>{{a:fragile}} Un groupe anarchiste les revendique, sans que ce soit vérifié [[incendies-bt]].</td></tr>
-<tr><th scope="row">9 novembre 2026</th><td>Des dizaines d'avions perdent le signal GPS au-dessus des Pays-Bas [[gps-dh]].</td><td>{{a:discute}} Six navires russes étaient dans la zone. Le contrôle aérien belge n'a enregistré aucun cas ce jour-là.</td></tr>
-<tr><th scope="row">Décembre 2026</th><td>Une série de vols de données touche le fisc, bpost et de nombreuses entreprises [[fmcyber spf-fin]].</td><td>{{a:fragile}} Aucun État n'a été mis en cause publiquement dans les sources lues.</td></tr>
-<tr><th scope="row">24 décembre 2026</th><td>Les services avertissent l'industrie de défense d'un risque d'incendie ou de drones. Rien ne se produit ce jour-là [[alerte-crimesite]].</td><td>{{a:discute}} Le ministre vise la Russie, sans exclure l'extrême gauche ni d'autres acteurs.</td></tr>
+<tr><th scope="row">Iran</th><td>Un attentat déjoué en 2018, jugé en Belgique [[assadi]]. Une explosion devant une synagogue de Liège et l'incendie d'une voiture à Anvers en mars 2026, selon le directeur de l'OCAM [[iran-ocam]].</td><td>Le rôle exact des sept personnes arrêtées en juin 2026 [[synagogue-arrets]].</td></tr>
+<tr><th scope="row">Russie</th><td>Des menaces publiques à propos d'Euroclear [[vsse]], une condamnation d'Euroclear à Moscou [[bankinglaw]], un réseau d'influence au Parlement européen [[voice]] et un pétrolier sous faux pavillon [[ethera-bt]].</td><td>Les drones de 2025 [[drones-42]], les pannes de GPS [[gps-dh]], l'agent présumé d'Anvers [[agent-anvers]] et l'alerte de Noël 2026 [[alerte-crimesite]].</td></tr>
+<tr><th scope="row">Chine</th><td>Le piratage de l'Intérieur et de la Défense, attribué par le gouvernement en 2022 [[chine-2022]]. Des contacts et des paiements avec un ancien élu, sans infraction prouvée [[elu-chine]].</td><td>Le piratage des courriels de la Sûreté [[surete-piratee]] et la plateforme d'Alibaba à Liège [[cainiao]].</td></tr>
+<tr><th scope="row">Rwanda et RD Congo</th><td>Un logiciel espion contre un journaliste belge, très probablement à l'initiative du Rwanda [[pegasus-rwanda]].</td><td>Le commanditaire d'une agression contre un opposant congolais, que le juge qualifie de politique [[tirlemont]].</td></tr>
+<tr><th scope="row">Des alliés</th><td>Aucune attribution officielle.</td><td>Le renseignement britannique, désigné par un rapport confidentiel du parquet pour le piratage de Belgacom [[belgacom]].</td></tr>
 </tbody></table></div>
-<p>Trois épisodes sur dix sont clairement attribués, et aucun des trois n'est un acte violent. Les actes physiques restent soupçonnés ou non prouvés. Cela n'innocente personne. Un service étranger prudent chercherait précisément à produire ce doute.</p>
+<p>Les actes violents les mieux attribués désignent donc l'Iran. Aucun acte violent commis en Belgique n'est aujourd'hui attribué officiellement à la Russie. Cela n'innocente personne : un service étranger prudent chercherait précisément à produire le doute.</p>
+<p>Le gouvernement belge désigne rarement un État. Selon les Affaires étrangères, sa seule attribution publique d'une menace hybride reste une cyberattaque reliée à la Chine en 2022 [[drones-150]].</p>
 
 <h2>Les enchaînements, maillon par maillon</h2>
 <p>Les documents C et D décrivent un système où chaque faiblesse alimente les autres [[doc-c doc-d]]. Nous avons testé leurs principaux enchaînements.</p>
@@ -56,7 +53,7 @@ PAGES.append(dict(
 
 <h2>Le risque de se tromper de cible</h2>
 <p>Pour l'Institut Egmont, une attaque hybride cherche moins à détruire qu'à distraire. Une réaction excessive peut donc servir l'adversaire [[egmont-drones]]. Yannick Quéau, du GRIP, juge que la Belgique n'est pas prête, mais aussi que la défense militaire ne protège ni de la désinformation ni de l'ingérence [[grip-prete]].</p>
-<p>Ce dossier compte cinq autres pages : <a href="drones.html">Drones et sabotage</a>, <a href="mer-du-nord.html">Mer du Nord et gaz</a>, <a href="espionnage.html">Espionnage et influence</a>, <a href="information.html">Information et confiance</a> et <a href="riposte.html">La riposte</a>. Les <a href="euroclear.html">avoirs russes</a>, la <a href="numerique.html">cybersécurité</a> et le <a href="securite.html">budget de la défense</a> ont déjà leur page.</p>
+<p>Une <a href="contradictions.html">page</a> examine ce que la Belgique s'inflige à elle-même, une <a href="comparaison.html">autre</a> la compare à ses voisins, et le <a href="bilan.html">bilan</a> prend position. Les <a href="euroclear.html">avoirs russes</a>, la <a href="numerique.html">cybersécurité</a> et le <a href="securite.html">budget de la défense</a> ont déjà leur page.</p>
 """,
  liens=[
   ("euroclear", "Les avoirs russes placent la Belgique au centre d'un conflit qui la dépasse.", "etabli", "vsse"),
@@ -65,7 +62,7 @@ PAGES.append(dict(
  ],
  nuance="""<p>L'absence de preuve publique n'est pas une preuve d'absence. Les services détiennent des éléments qu'ils ne publient pas, et d'autres pays européens ont établi des sabotages. L'Allemagne a officiellement attribué à la Russie une tentative d'attaque par drone à Leipzig [[egmont-hybride]].</p>
 <p>À l'inverse, le faible poids des acteurs étatiques dans les signalements de l'OCAM ne mesure pas l'espionnage. Cet organe suit surtout l'extrémisme et le terrorisme [[ocam-rapport]].</p>""",
- inconnu="""<p>Aucun bilan public ne recense les actes hostiles d'État en Belgique avec leur degré de preuve. Le tableau ci-dessus est notre construction, à partir de sources ouvertes. Une enquête judiciaire peut le démentir demain.</p>""",
+ inconnu="""<p>Aucun bilan officiel ne recense les actes hostiles d'État en Belgique avec leur degré de preuve. Le registre est notre construction, à partir de sources ouvertes. Une enquête judiciaire peut le démentir demain. La base sur laquelle les attaques de mars 2026 sont attribuées à l'Iran n'a pas été rendue publique en Belgique.</p>""",
  debat="""<p>Faut-il nommer la Russie avant d'avoir des preuves ? Le faire tôt montre de la fermeté et prépare l'opinion. Se tromper en public abîme la crédibilité dont l'État aura besoin le jour où la preuve existera. L'épisode des drones illustre ce second risque.</p>""",
 ))
 
@@ -90,7 +87,9 @@ PAGES.append(dict(
 
 <h2>L'hélicoptère et le marché public</h2>
 <p>En avril 2026, l'émission Pano de la VRT a conclu qu'aucune preuve n'établissait la présence de drones hostiles. Elle a aussi révélé que le ministre de la Défense avait transmis à un journal la vidéo d'un « énorme drone » au-dessus de Zaventem. Il s'agissait d'un hélicoptère de la police [[pano-dw pano-bt]].</p>
+<p>Des documents internes, révélés en juillet 2026, montrent que son ministère avait reçu un premier avertissement le 6 novembre 2025 et un rapport définitif le 12. Devant le Parlement, il avait daté sa découverte du 19 [[video-bt]]. Les avis internes se contredisaient toutefois : le contrôle aérien avait d'abord exclu un hélicoptère [[video-dronewatch]].</p>
 <p>L'enquête conteste également les achats : pas d'appel d'offres classique, avis négatif de l'Inspection des finances et prix jugés trop élevés. Le ministère répond que la procédure était légale, que les prix ont été contrôlés et que le matériel comparé n'était pas le même. Il maintient qu'un lien russe est « l'hypothèse la plus plausible », sans preuve formelle [[pano-bt]].</p>
+<p>La justice a depuis examiné ces achats. En septembre 2026, le parquet de Bruxelles a classé le volet des marchés publics et demandé un non-lieu pour un soupçon de délit d'initié. Il ne relève aucune infraction pénale, mais n'exclut pas des manquements de procédure et ne se prononce pas sur l'utilité de l'achat [[drones-parquet]]. Le service d'audit fédéral a refusé deux fois d'examiner le dossier. La Cour des comptes devait rendre son rapport définitif en décembre 2026 [[drones-audit]]. Nous ne l'avons pas trouvé.</p>
 <p>Les documents C et D ne mentionnent ni l'enquête, ni la vidéo, ni les 42 cas retenus [[doc-c doc-d]]. C'est leur lacune la plus importante.</p>
 
 <h2>Trois lectures du même automne</h2>
@@ -105,8 +104,10 @@ PAGES.append(dict(
 
 <h2>Le sabotage : une menace moins visible, plus documentée</h2>
 <p>Entre août et novembre 2026, trois incendies ont touché des entreprises liées à la défense en province de Liège. Pour le premier, le parquet a relevé trois départs de feu distincts. Un groupe se présentant comme anarchiste a revendiqué les trois [[incendies-bt]]. Le ministre de la Défense l'a accusé publiquement [[incendies-aa]]. Une entreprise conteste pourtant la date avancée et dit n'avoir aucune preuve d'un acte volontaire. L'authenticité de la revendication n'est pas établie [[incendies-bt]].</p>
+<p>La menace a aussi un visage public. En avril 2026, Moscou a publié les noms et adresses d'entreprises européennes qui soutiennent l'Ukraine, en les présentant comme des cibles militaires légitimes. L'institut américain CSIS, qui le rapporte, constate une hausse de 16 % des sabotages en Europe sur un an. Il ne cite pas la Belgique [[csis]].</p>
 <p>Le 23 décembre, les services ont averti le secteur d'une attaque possible la veille de Noël. Un service étranger allié avait intercepté un message en ligne, sans cible nommée. L'OCAM a relevé le niveau de menace du secteur de 2 à 3 sur 4, et rien ne s'est produit ce jour-là [[alerte-crimesite]]. Le document D écrit que le sabotage redouté « s'est concrétisé » [[doc-d]]. Les sources décrivent une alerte, pas un acte.</p>
-<p>Le même ministre a donc désigné un groupe d'extrême gauche en novembre et surtout la Russie en décembre. Les deux pistes peuvent être vraies, pour des faits différents. Elles rappellent qu'un incendie dans une usine d'armement n'a pas qu'un seul suspect possible.</p>
+<p>Les attaques physiques les plus graves de 2026 n'ont pas visé l'industrie. En mars, un engin a explosé devant une synagogue de Liège et une voiture a brûlé dans le quartier juif d'Anvers. Le directeur de l'OCAM les attribue à l'Iran [[iran-ocam]]. Selon des responsables cités par la presse britannique, le réseau payait des délinquants locaux, dont certains ignoraient peut-être pour qui ils agissaient [[iran-itv]]. C'est la méthode que l'on redoute de la Russie, employée par un autre État.</p>
+<p>Dans le dossier des entreprises, le même ministre a donc désigné un groupe d'extrême gauche en novembre et surtout la Russie en décembre. Les deux pistes peuvent être vraies, pour des faits différents. Elles rappellent qu'un incendie dans une usine d'armement n'a pas qu'un seul suspect possible.</p>
 
 <h2>Qui peut neutraliser un drone ?</h2>
 <p>En novembre 2025, la Belgique a reçu l'aide de l'Allemagne, de la France et du Royaume-Uni [[egmont-drones]]. Cette solidarité a fonctionné. Elle montre aussi que le pays ne pouvait pas surveiller seul tous ses sites à la fois. S'y ajoute une limite voulue par le droit : la force est strictement encadrée au-dessus des zones habitées, rappelle le document D [[doc-d]].</p>
@@ -119,13 +120,13 @@ PAGES.append(dict(
   ("securite", "Protéger des usines privées mobiliserait des policiers ou des militaires.", "hypothese", "sabotage-bt"),
  ],
  nuance="""<p>Une fausse alerte peut avoir de vrais effets : des passagers bloqués, des patrouilles déplacées, une confiance entamée. Suspendre les vols en cas de doute reste une décision de sécurité défendable. Le reproche porte sur la communication et les achats, moins sur la prudence.</p>""",
- inconnu="""<p>Le parquet fédéral n'avait pas publié de conclusion sur les drones dans les sources consultées. Nous n'avons pas pu ouvrir l'enquête de la VRT elle-même, ni le rapport de l'IISS. Nous les citons à travers la presse, dont deux sites spécialisés dans les drones.</p>""",
- debat="""<p>Fallait-il acheter vite, avec un risque de surpayer, ou attendre des preuves au risque d'être pris au dépourvu ? Le Parlement a ouvert ce débat en avril 2026, et une partie de l'opposition réclame un contrôle indépendant des achats militaires [[pano-dw]].</p>""",
+ inconnu="""<p>En septembre 2026, le parquet fédéral traitait 26 dossiers liés aux drones, sans conclusion publique. Environ 150 signalements jugés crédibles ont été enregistrés depuis le début de l'année, avec une méthode de comptage différente de celle de 2025 [[drones-150]]. Nous n'avons pas pu ouvrir l'enquête de la VRT elle-même, ni le rapport de l'IISS. Nous les citons à travers la presse, dont deux sites spécialisés dans les drones.</p>""",
+ debat="""<p>Fallait-il acheter vite, avec un risque de surpayer, ou attendre des preuves au risque d'être pris au dépourvu ? Le Parlement a ouvert ce débat en avril 2026, et la majorité a fini par confier un audit à la Cour des comptes [[drones-audit]].</p>""",
 ))
 
 PAGES.append(dict(
  slug="mer-du-nord", nav="Mer du Nord et gaz", titre="Mer du Nord : une surveillance réelle, une île réduite, un gaz qui change de drapeau",
- resume="La Belgique a saisi un pétrolier sous faux pavillon et suit les navires russes. Dans le même temps, elle remplace le gaz russe par du gaz surtout américain. La dépendance se déplace plus qu'elle ne disparaît.",
+ resume="La Belgique a saisi un pétrolier sous faux pavillon et suit les navires russes. Elle a aussi importé du gaz liquéfié russe jusqu'à la veille de son interdiction. L'Union le remplace par du gaz surtout américain : la dépendance se déplace plus qu'elle ne disparaît.",
  carte="Un pétrolier saisi, et 69 % du gaz liquéfié européen fourni par les États-Unis.",
  reperes=[
   ("Infractions relevées sur le pétrolier saisi", "45, surtout de faux certificats [[ethera-bt]]", "solide"),
@@ -133,6 +134,7 @@ PAGES.append(dict(
   ("Éolien raccordable à l'île Princesse Élisabeth", "2,1 des 3,5 gigawatts prévus [[ile-hvdc ile-bei]]", "solide"),
   ("Électricité importée, 1er janvier au 7 décembre 2026", "31,5 térawattheures, +37 % en un an [[bx1-import]]", "solide"),
   ("Part des États-Unis dans le GNL importé par l'Union", "69,2 % au troisième trimestre 2026 [[gnl-energynews]]", "solide"),
+  ("Part de la Russie dans le GNL arrivé à Zeebrugge sur six mois, été 2026", "49 % [[gnl-rtbf]]", "solide"),
   ("Fin des contrats de GNL russe à long terme", "1er janvier 2027 [[gnl-bt]]", "solide"),
  ],
  corps="""
@@ -142,7 +144,7 @@ PAGES.append(dict(
 <p>Les documents C et D n'évoquent pas cette saisie. Elle est pourtant l'action belge la plus nette contre la flotte fantôme. Un chercheur britannique constatait en mars que les saisies de navires n'avaient entraîné aucune représaille. Moscou parle de piraterie et menace d'en exercer [[ethera-bt]].</p>
 
 <h2>Surveiller n'est pas constater une attaque</h2>
-<p>La Sûreté signalait dans son rapport 2024 de plus en plus de mouvements suspects de navires, parfois sur des routes illégales [[vsse24]]. En juin 2024, la presse attribuait aux services belges le chiffre de près de 200 navires civils russes ayant espionné la mer du Nord [[navires-200]]. L'article complet est payant et nous n'avons pas pu lire la méthode.</p>
+<p>La Sûreté signalait dans son rapport 2024 de plus en plus de mouvements suspects de navires, parfois sur des routes illégales [[vsse24]]. En juin 2024, la presse attribuait aux services belges le chiffre de près de 200 navires civils russes ayant espionné la mer du Nord [[navires-200]]. L'article complet est payant et nous n'avons pas pu lire la méthode. Le document E ajoute, d'après la même enquête, 945 actions suspectes, sans période précise ni part belge [[doc-e]].</p>
 <p>Le sous-marin russe suivi le 8 octobre 2025 se trouvait dans la zone économique exclusive, qui s'étend bien au-delà des eaux territoriales [[sous-marin]]. Le droit de la mer y autorise le passage. Parler d'une incursion serait inexact.</p>
 <p>Aucune source lue ne signale de sabotage confirmé contre un câble ou une conduite belge. Nous ne publions ni tracés ni points d'arrivée à terre.</p>
 
@@ -157,6 +159,7 @@ PAGES.append(dict(
 <h2>Du gaz russe au gaz américain</h2>
 {{graphique:gnl}}
 <p>Le dernier méthanier russe était attendu à Zeebrugge le 24 décembre 2026. L'interdiction européenne s'applique dès le 1er janvier 2027 aux contrats de longue durée, dont celui signé par Fluxys en 2015 [[gnl-bt]].</p>
+<p>La Belgique n'a pas anticipé cette date. En juillet 2026, tout le gaz liquéfié qu'elle importait venait de Russie [[gnl-continent]]. Sur six mois, la part russe à Zeebrugge atteignait 49 %, devant les États-Unis à 36 %. Le GNL ne représentait toutefois que 7,1 % de l'énergie primaire du pays en 2025, et une partie repart vers les voisins [[gnl-rtbf]]. La page <a href="contradictions.html">Contradictions belges</a> discute ce choix.</p>
 <p>Le vide se remplit surtout de gaz américain. L'arrêt des livraisons du Qatar, dû à la guerre au Moyen-Orient, accentue le mouvement [[gnl-bt]]. L'ambassadeur des États-Unis demande un appel d'offres public pour les capacités libérées. Il accuse aussi le groupe russe Novatek de vouloir contourner les sanctions, une affirmation qui ne repose que sur sa parole [[gnl-energynews]]. L'ambassadeur démarche lui-même des groupes pétroliers américains pour une offre commune. Son avertissement est donc aussi un argument de vente.</p>
 <p>Une dépendance envers un allié n'a pas les mêmes risques qu'une dépendance envers un adversaire. Elle reste une dépendance, avec un prix et un pouvoir de pression.</p>
 """,
@@ -172,9 +175,10 @@ PAGES.append(dict(
 
 PAGES.append(dict(
  slug="espionnage", nav="Espionnage et influence", titre="Espionnage : beaucoup d'affaires, peu de condamnations",
- resume="Bruxelles attire les espions parce qu'elle héberge l'Union européenne et l'OTAN. Depuis 2024, la loi permet de mieux les poursuivre. Mais les grandes affaires avancent lentement, et plusieurs se terminent sans procès.",
- carte="Sept dossiers connus, et aucune condamnation définitive trouvée dans les sources lues.",
+ resume="Bruxelles attire les espions parce qu'elle héberge l'Union européenne et l'OTAN. Depuis 2024, la loi permet de mieux les poursuivre. Mais les condamnations restent rares : deux personnes en dix-sept ans, selon une étude suédoise.",
+ carte="Deux condamnations pour espionnage en dix-sept ans, et huit dossiers dont nous avons cherché l'issue.",
  reperes=[
+  ("Personnes condamnées pour espionnage en Belgique, de 2008 à 2024", "2, sur 70 en Europe [[foi]]", "solide"),
   ("Visas diplomatiques russes refusés", "plus de la moitié certains mois de 2025 [[vsse]]", "solide"),
   ("Investissements étrangers notifiés", "191 de juillet 2025 à juin 2026, contre 100 un an plus tôt [[ide-pwc ide-cc]]", "solide"),
   ("Investissements interdits depuis 2023", "un seul, en juillet 2026 [[ide-liedekerke]]", "solide"),
@@ -196,10 +200,11 @@ PAGES.append(dict(
 <tr><th scope="row">Huawei au Parlement européen</th><td>Corruption d'élus par des lobbyistes.</td><td>Huit inculpés en avril 2025 [[huawei-rtbf]]. En juin 2026, le Parlement a refusé de lever l'immunité de quatre députés, ce qui freine l'enquête [[huawei-tnw]].</td></tr>
 <tr><th scope="row">Une technologie de puces électroniques</th><td>Transfert vers la Chine de savoir-faire d'une usine flamande en faillite.</td><td>Un suspect détenu depuis mai 2026. Il conteste les faits, et son avocat affirme que l'espionnage n'est plus retenu contre lui [[puces]].</td></tr>
 <tr><th scope="row">Un « agent jetable » à Anvers</th><td>Transmission de secrets d'État à la Russie.</td><td>Détention confirmée en juin 2026, avec un appel en cours [[agent-anvers]].</td></tr>
-<tr><th scope="row">Un homme d'affaires russe à Uccle</th><td>Des médias le présentent comme un agent militaire, ce qu'il nie.</td><td>Arrêté en février 2026. Selon la presse, l'enquête porte sur la contrebande vers la Russie, pas sur l'espionnage [[uccle]].</td></tr>
+<tr><th scope="row">Un homme d'affaires russe à Uccle</th><td>Des médias le présentent comme un agent militaire, ce qu'il nie.</td><td>Condamné en juin 2026 à cinq ans de prison pour avoir exporté illégalement plus de 400 tonnes de marchandises vers la Russie. Il n'a pas été jugé pour espionnage. Son avocat juge la peine excessive, et un éventuel appel n'est pas connu [[uccle-jugement]].</td></tr>
+<tr><th scope="row">Une stagiaire de l'OTAN à Mons</th><td>Espionnage au profit d'un pays tiers, que les autorités ne nomment pas [[otan-stagiaire]].</td><td>Arrêtée en juillet 2026, placée sous surveillance électronique fin novembre [[otan-suite]].</td></tr>
 <tr><th scope="row">La plateforme logistique d'Alibaba à Liège</th><td>Accès possible de l'État chinois à des données de transport.</td><td>Surveillance révélée en 2023, démentie par l'entreprise [[cainiao]]. Aucun bilan public trouvé depuis.</td></tr>
 </tbody></table></div>
-<p>Deux explications s'opposent. Soit la preuve est difficile à réunir, soit la réputation de « nid d'espions » dépasse les faits jugeables. Les sources ne permettent pas de trancher.</p>
+<p>Deux explications s'opposent. Soit la preuve est difficile à réunir, soit la réputation de « nid d'espions » dépasse les faits jugeables. L'agence de recherche de la défense suédoise penche pour la première. Avec deux condamnés entre 2008 et 2024, elle juge très peu probable que le chiffre belge reflète la réalité [[foi]]. La page <a href="comparaison.html">Comparaison</a> détaille ces chiffres.</p>
 
 <h2>Des exécutants ordinaires</h2>
 <p>La Sûreté décrit des recrues occasionnelles, limitées début 2026 à des actes de faible portée. Elle craignait une escalade [[vsse]]. L'arrestation d'Anvers est postérieure à ce rapport.</p>
@@ -220,7 +225,7 @@ PAGES.append(dict(
   ("criminalite", "Des services recrutent des personnes au passé criminel.", "etabli", "egmont-drones"),
  ],
  nuance="""<p>La Sûreté rappelle elle-même que la tentation est grande de tout attribuer à la Russie [[vsse]]. La Chine intéresse moins les médias, mais la Sûreté la suit de près. Elle compte environ 130 diplomates chinois en Belgique, en précisant que tous ne sont pas des espions [[vsse]]. Tous les contacts avec un diplomate ou une entreprise de ces pays ne sont pas suspects.</p>""",
- inconnu="""<p>Le nombre de personnes poursuivies pour espionnage ou ingérence depuis 2024 n'apparaît dans aucune source lue. La justice ne publie pas toujours les classements sans suite. Notre tableau peut donc oublier des affaires, y compris des condamnations.</p>""",
+ inconnu="""<p>Le nombre de personnes poursuivies pour espionnage ou ingérence depuis 2024 n'apparaît dans aucune source lue. L'étude suédoise s'arrête à cette date. La justice ne publie pas toujours les classements sans suite. Notre tableau peut donc oublier des affaires, y compris des condamnations.</p>""",
  debat="""<p>Comment protéger la recherche sans soupçonner les chercheurs selon leur nationalité ? Des contrôles par technologie visent le risque plus précisément que des contrôles par origine. Ils demandent des spécialistes que les universités n'ont pas toujours.</p>""",
 ))
 
@@ -243,12 +248,17 @@ PAGES.append(dict(
 <h2>La confiance recule partout</h2>
 {{graphique:confiance}}
 <p>En un an, la radio, la télévision, la presse écrite, Internet et les réseaux sociaux ont tous perdu en crédibilité [[eurobarometre]]. La baisse touche autant les médias professionnels que les plateformes. Rien ne permet de l'attribuer à une opération étrangère.</p>
+<p>La confiance n'est pas égale partout. En 2024, 51 % des Flamands faisaient confiance à la presse, contre 35 % des Wallons [[edmo-be]].</p>
 <p>Un recul général pose un problème différent d'un mensonge précis. Quand plus personne n'est cru, une mise en garde officielle perd aussi de sa force.</p>
 
 <h2>Le jour où l'erreur est venue de l'État</h2>
-<p>Pendant la vague de drones, une vidéo présentée comme celle d'un énorme drone a circulé dans la presse. Elle montrait un hélicoptère de la police, et le ministre de la Défense a reconnu l'avoir transmise [[pano-dw]]. Il a depuis qualifié l'épisode de particulièrement pénible [[drones-42]].</p>
+<p>Pendant la vague de drones, une vidéo présentée comme celle d'un énorme drone a circulé dans la presse. Elle montrait un hélicoptère de la police, et le ministre de la Défense a reconnu l'avoir transmise [[pano-dw]]. Selon des documents internes, son ministère avait été averti dès le 6 novembre 2025, avant la correction publique du 19 [[video-bt]]. Il a depuis qualifié l'épisode de particulièrement pénible [[drones-42]].</p>
 <p>L'Institut Egmont avait prévenu dès novembre 2025. Des récits accusaient le gouvernement d'avoir organisé les incidents. Reconnaître l'incertitude limiterait mieux ces rumeurs que des déclarations contradictoires [[egmont-drones]].</p>
 <p>Nous en tirons une règle simple : une autorité devrait toujours dire ce qu'elle sait, ce qu'elle suppose et ce qu'elle ignore. Ce site essaie de s'y tenir.</p>
+
+<h2>Face aux plateformes, un guichet qui transmet</h2>
+<p>Le règlement européen sur les services numériques permet de se plaindre d'une plateforme. En 2025, le régulateur belge a reçu 65 plaintes recevables et en a transmis 62 à d'autres pays, dont 50 à l'Irlande, où beaucoup de ces entreprises ont leur siège. Cinq organismes belges ont le statut de « signaleur de confiance ». Aucun n'est spécialisé dans l'ingérence étrangère [[dsa]].</p>
+<p>Le droit belge ne vise pas en tant que tel le partage individuel de fausses informations [[edmo-be]]. Ce n'est pas forcément un défaut : une telle interdiction menacerait vite la liberté d'expression.</p>
 
 <h2>Peu d'argent militaire, et c'est peut-être normal</h2>
 {{graphique:portefeuille}}
@@ -282,7 +292,8 @@ PAGES.append(dict(
 <tr><th scope="row">Avril 2024</th><td>L'espionnage et l'ingérence deviennent punissables en temps de paix [[vsse24]].</td><td>Aboutir à des jugements, voir <a href="espionnage.html">Espionnage</a>.</td></tr>
 <tr><th scope="row">Octobre 2024</th><td>La loi NIS2 sur la cybersécurité entre en vigueur [[doc-d]].</td><td>La plupart des entités fédérales risquent de manquer l'échéance d'avril 2027 [[nis2]].</td></tr>
 <tr><th scope="row">Décembre 2025</th><td>Une loi impose des analyses de risque et des plans aux entités critiques [[cer-loi]].</td><td>Appliquer les mesures dix mois après la désignation. Le nombre d'entités n'est pas publié [[cer-strategie]].</td></tr>
-<tr><th scope="row">Juillet 2026</th><td>Le gouvernement publie une stratégie nationale de sécurité révisée [[sns]].</td><td>Fixer les indicateurs promis pour l'évaluer.</td></tr>
+<tr><th scope="row">Juin 2026</th><td>L'État fédéral, les Régions et les Communautés approuvent un premier plan national de défense, sans équivalent depuis la guerre froide [[shield]].</td><td>Le tester. Ni le budget ni le calendrier ne sont connus [[shield]].</td></tr>
+<tr><th scope="row">Juillet 2026</th><td>Le gouvernement publie une stratégie nationale de sécurité révisée [[sns]].</td><td>Fixer les indicateurs, promis « quand c'est possible » et sans date [[sns-texte]].</td></tr>
 <tr><th scope="row">Novembre 2026</th><td>Un projet de loi élargit l'usage des brouilleurs de drones [[loi-brouilleurs]].</td><td>Le faire voter pendant les affaires courantes.</td></tr>
 </tbody></table></div>
 <p>Le schéma se répète : le texte arrive à temps ou presque, l'exécution suit plus tard. Ce constat, commun aux documents C et D [[doc-c doc-d]], est le mieux étayé de leur analyse.</p>
@@ -291,6 +302,10 @@ PAGES.append(dict(
 <p>Un avant-projet de loi donnerait aux services de renseignement une mission nouvelle : entraver une menace, et plus seulement l'observer. La Sûreté y voit une petite révolution et assure qu'il ne s'agit pas d'un blanc-seing [[vsse]].</p>
 <p>Leur organe de contrôle est plus sévère. Dans son avis du 3 juin 2026, le Comité permanent R juge le terme « entrave » « bien trop vague ». Il estime le régime en partie incompatible avec le principe de proportionnalité. Il demande que la décision revienne à une autre instance que celle qui l'exécute, et un débat démocratique approfondi [[comite-r]].</p>
 <p>Le document D signale l'existence de cet avis en précisant que son contenu n'était pas accessible [[doc-d]]. Il est public. Nous n'avons pas trouvé de vote sur ce texte avant la chute du gouvernement.</p>
+
+<h2>Un contrôle qui fonctionne, des services qui se parlent mal</h2>
+<p>Le Comité R publie des rapports sans complaisance. En 2025, il a interdit l'utilisation de données collectées illégalement dans 12 cas, sur 3 135 méthodes de surveillance particulières [[comite-r-2025]].</p>
+<p>Son enquête la plus sévère porte sur un journaliste congolais agressé à Tirlemont en août 2025. La Sûreté détenait assez d'éléments pour alerter la police et la victime, et ne l'a pas fait. Le renseignement militaire n'avait ni base de données centrale ni documentaliste permanent [[tirlemont-r]]. Une autre enquête relève que l'OCAM n'a pas de critères pour évaluer les menaces contre des opposants étrangers [[opposants-ocam]]. En 2021 déjà, le Comité parlait d'erreurs graves à tous les niveaux dans l'affaire d'un militaire radicalisé [[conings]].</p>
 
 <h2>La Protection civile, angle mort de la réforme</h2>
 {{graphique:protection}}
@@ -311,6 +326,6 @@ PAGES.append(dict(
   ("infrastructures", "Les ponts et les ports utiles aux civils serviraient aussi aux renforts alliés.", "hypothese", "hns-flows"),
  ],
  nuance="""<p>Beaucoup de ces mesures servent quelle que soit la cause. Un plan de crise, un stock d'eau ou un pont solide aident face à une crue, une panne ou un sabotage. C'est un argument pour investir dans la résilience civile, même si la menace étrangère était surestimée.</p>""",
- inconnu="""<p>Nous n'avons repris que les principaux points de l'avis du Comité R. Le texte complet de la stratégie de sécurité n'a pas été consulté, seulement sa présentation officielle. Le calcul des 3,44 % vient de sources anonymes citées par la presse [[defense-344]].</p>""",
+ inconnu="""<p>Nous n'avons repris que les principaux points de l'avis du Comité R. Le plan national de défense de juin 2026 n'est pas public, à notre connaissance. Le calcul des 3,44 % vient de sources anonymes citées par la presse [[defense-344]].</p>""",
  debat="""<p>Jusqu'où aller au nom de la sécurité ? Un État qui agit en secret sans contrôle fort affaiblit ce qu'il veut protéger. Un État qui ne peut pas agir laisse le terrain à d'autres. Le Comité R ne refuse pas l'entrave : il demande qu'elle reste exceptionnelle, définie et contrôlée [[comite-r]].</p>""",
 ))
