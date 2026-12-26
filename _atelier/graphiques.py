@@ -170,9 +170,48 @@ def norme_pfas():
                   "La valeur flamande porte sur le PFOS seul, l'européenne sur quatre PFAS réunis. [[daardaar]]", "", "")
 
 
+def signalements():
+    return barres([("Signalements reçus", 558), ("Dont zones militaires, selon la Défense", 250), ("Jugés très probables par l'armée", 42),
+                   ("Preuves matérielles publiées", 0)],
+                  "Du signalement à la preuve, septembre 2025 à janvier 2026",
+                  "Le total est une estimation, avec des doublons. L'Intérieur compte 130 signalements sur des zones militaires, et non 250. [[chambre-drones drones-42]]", "", "")
+
+
+def gnl():
+    return barres([("États-Unis", 69.2), ("Russie", 11.5), ("Qatar", 0.3), ("Autres pays", 19.0)],
+                  "Origine du gaz liquéfié importé par l'Union européenne, en %",
+                  "Troisième trimestre 2026. La part des autres pays est obtenue par différence. [[gnl-energynews]]", "", "", f"{NB}%")
+
+
+def filtrage():
+    return barres([("2023-2024", 68), ("2024-2025", 100), ("2025-2026", 191)],
+                  "Investissements étrangers notifiés à la Belgique",
+                  "Années de juillet à juin. Aucun refus sur ces trois périodes, le premier date de juillet 2026. [[ide-cc ide-pwc]]", "", "")
+
+
+def confiance():
+    return barres([("Internet", 12), ("Réseaux sociaux", 11), ("Télévision", 8), ("Radio", 7), ("Presse écrite", 5)],
+                  "Recul de la confiance des Belges en un an, en points",
+                  "Enquête d'octobre 2025 auprès de 1 013 personnes. La radio reste le média le plus cru, à 72 %. [[eurobarometre]]", "", "")
+
+
+def portefeuille():
+    return barres([("Numérisation et communications", 1615), ("Espace", 617), ("Drones", 504), ("Cyber et cryptographie", 490),
+                   ("Renseignement", 291), ("Influence et information", 11)],
+                  "Investissements militaires prévus de 2026 à 2034, en millions d'euros",
+                  "Un seul volet des achats de la Défense, sans les avions, navires et blindés. [[ici]]", "", "")
+
+
+def protection():
+    return barres([("Volontaires, avant 2019", 600), ("Volontaires, 2026", 123), ("Professionnels, avant 2019", 420), ("Professionnels, prévus en 2027", 197)],
+                  "Effectifs de la Protection civile",
+                  "Chiffres donnés par le ministre de l'Intérieur à la Chambre. [[protection-civile]]", "", "")
+
+
 GRAPHIQUES = {f.__name__: f for f in (
     deficit, pisa, arope, emploi, prix_record, canicule, prisons, euroclear, cocaine, cyber, defense, patrimoine, effort,
-    investissement, invalidite, entretien, norme_pfas)}
+    investissement, invalidite, entretien, norme_pfas,
+    signalements, gnl, filtrage, confiance, portefeuille, protection)}
 
 
 def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):

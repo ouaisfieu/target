@@ -10,7 +10,7 @@ SCENARIOS = """
 <p><strong>Signes à surveiller.</strong> Des douzièmes provisoires reconduits, un nouvel abaissement de note, une lettre d'intention nucléaire qui expire sans accord.</p>
 
 <h2>Le choc composé</h2>
-<p>Plusieurs chocs se rencontrent : une crue comparable à 2021 ou une canicule, une flambée de l'énergie, une attaque informatique, un revers judiciaire autour d'Euroclear. Chacun serait gérable seul. Ensemble, ils demanderaient au même moment de l'argent, du personnel et des décisions.</p>
+<p>Plusieurs chocs se rencontrent : une crue comparable à 2021 ou une canicule, une flambée de l'énergie, une attaque informatique, une alerte de sabotage, un revers judiciaire autour d'Euroclear. Chacun serait gérable seul. Ensemble, ils demanderaient au même moment de l'argent, du personnel et des décisions.</p>
 <p>Une version réduite a déjà eu lieu. Le 24 juin 2026, la chaleur, l'absence de vent et l'arrêt de réacteurs ont produit un record de prix de l'électricité [[kpler]]. L'été a causé 2 935 décès supplémentaires [[chaleur-en]]. La question utile est moins « quelle catastrophe ? » que « combien de services comptent sur la même réserve ? ».</p>
 <p><strong>Signes à surveiller.</strong> Des assureurs qui restreignent leur couverture, une hausse des taux belges sans hausse chez les voisins, plusieurs plans d'urgence activés en même temps.</p>
 
@@ -23,21 +23,25 @@ SCENARIOS = """
 <div class="defile"><table class="large3">
 <thead><tr><th scope="col">Date</th><th scope="col">Échéance</th><th scope="col">Ce qu'elle révélera</th></tr></thead>
 <tbody>
+<tr><th scope="row">1er janvier 2027</th><td>Fin des contrats de GNL russe à long terme [[gnl-bt]]</td><td>Qui reprend les capacités de Zeebrugge, et à quelles conditions.</td></tr>
 <tr><th scope="row">12 janvier 2027</th><td>Fin des frais de changement de fournisseur cloud dans l'Union [[iweps]]</td><td>Si des administrations peuvent réellement changer de prestataire.</td></tr>
 <tr><th scope="row">Printemps 2027</th><td>Nouvel examen budgétaire européen [[doc-a]]</td><td>Si la procédure pour déficit excessif reste suspendue.</td></tr>
 <tr><th scope="row">18 avril 2027</th><td>Contrôle de conformité NIS2 [[nis2]]</td><td>Le niveau réel de préparation des entités fédérales.</td></tr>
 <tr><th scope="row">30 juin 2027</th><td>Fin de la lettre d'intention avec Engie [[nuc-moustique]]</td><td>Qui assume les réacteurs et leurs déchets.</td></tr>
 <tr><th scope="row">31 décembre 2027</th><td>Fin annoncée des libérations anticipées temporaires [[vasilescu]]</td><td>Si le nouveau Code pénal a réduit le nombre de détenus.</td></tr>
+<tr><th scope="row">Courant 2027</th><td>Premiers plans des entités critiques, dix mois après leur désignation [[cer-strategie]]</td><td>Si la loi change les pratiques, à condition qu'un bilan soit publié.</td></tr>
 <tr><th scope="row">Courant 2027</th><td>Plan fédéral d'adaptation au climat 2027-2031 [[be-adapt]]</td><td>Si l'étude sur les risques débouche sur des moyens.</td></tr>
 <tr><th scope="row">1er janvier 2028</th><td>Date limite pour la police bruxelloise unique [[fusion]]</td><td>Si le financement a suivi la réforme.</td></tr>
 <tr><th scope="row">2028</th><td>Fin des arrêts prolongés de Doel 4 et Tihange 3 [[elia-crm]]</td><td>La marge électrique une fois les travaux terminés.</td></tr>
+<tr><th scope="row">Sans date</th><td>Vote sur les nouveaux pouvoirs des services de renseignement [[comite-r]]</td><td>Si le texte suit les réserves de l'organe de contrôle.</td></tr>
+<tr><th scope="row">Sans date</th><td>Arrêt de la Cour de justice sur les délais de déblocage chez Euroclear [[gel-guide]]</td><td>La solidité de la gestion belge du gel.</td></tr>
 <tr><th scope="row">2029</th><td>Équilibre budgétaire promis par Bruxelles, conteneurs dans les prisons [[dpr-bxl conteneurs]]</td><td>L'écart entre promesse et exécution.</td></tr>
 <tr><th scope="row">2030</th><td>Déficit fédéral sous 3 % du PIB, selon l'accord du gouvernement sortant [[accord]]</td><td>Si l'objectif survit au changement de majorité.</td></tr>
 <tr><th scope="row">2035</th><td>Fin de la prolongation nucléaire et cible de l'OTAN [[bronsgroen otan-bt]]</td><td>Deux factures qui tombent la même année.</td></tr>
 </tbody></table></div>
 
 <h2>Les leviers, et qui les tient</h2>
-<p>Les deux documents proposent des remèdes. Nous avons gardé ceux qu'une source permet d'appuyer, en séparant ce qui est documenté de ce qui relève du choix politique.</p>
+<p>Les documents de départ proposent des remèdes. Nous avons gardé ceux qu'une source permet d'appuyer, en séparant ce qui est documenté de ce qui relève du choix politique.</p>
 <div class="defile"><table class="large3">
 <thead><tr><th scope="col">Levier</th><th scope="col">Qui décide</th><th scope="col">Ce que l'on sait de son effet</th></tr></thead>
 <tbody>
@@ -51,6 +55,11 @@ SCENARIOS = """
 <tr><th scope="row">Peines de substitution à la prison</th><td>Fédéral, Communautés, juges</td><td>Le conseil de surveillance pénitentiaire juge que la surpopulation résulte de choix [[ccsp]].</td></tr>
 <tr><th scope="row">Accompagnement des exclus du chômage</th><td>Régions, CPAS</td><td>Le retour à l'emploi restait limité à environ un exclu sur dix au premier trimestre 2026 [[chomage-libre]].</td></tr>
 <tr><th scope="row">Financement stable de la cybersécurité</th><td>Fédéral</td><td>La Cour des comptes désigne l'incertitude budgétaire comme un frein [[nis2]].</td></tr>
+<tr><th scope="row">Règles communes de communication en cas de menace</th><td>Centre de crise, ministres, services</td><td>Reconnaître l'incertitude limite les rumeurs, selon l'Institut Egmont [[egmont-drones]]. L'effet n'est pas mesuré.</td></tr>
+<tr><th scope="row">Contrôle préalable des actions d'entrave</th><td>Parlement</td><td>Le Comité R demande que la décision et l'exécution soient séparées [[comite-r]].</td></tr>
+<tr><th scope="row">Protection civile plus présente sur le terrain</th><td>Fédéral, zones de secours</td><td>Le ministre veut réévaluer les implantations [[protection-civile]]. Utile face aux crues comme aux sabotages.</td></tr>
+<tr><th scope="row">Attribution transparente des capacités gazières libérées</th><td>Fluxys, régulateur, fédéral</td><td>Fluxys ouvre une consultation au 1er janvier 2027 [[gnl-energynews]].</td></tr>
+<tr><th scope="row">Tableau officiel entre budget de défense et norme de l'OTAN</th><td>Fédéral</td><td>Il ne changerait pas la dépense, mais rendrait le débat vérifiable. Le document D le propose [[doc-d]].</td></tr>
 </tbody></table></div>
 
 <h2>Par où commencer ?</h2>
@@ -63,8 +72,8 @@ SCENARIOS = """
 """
 
 CORRESPONDANCE = """
-<h1>Ce que deviennent les deux documents de départ</h1>
-<p class="chapo">Ce site s'appuie sur deux synthèses, A et B [[doc-a doc-b]]. Voici où se retrouve chaque chapitre, ce qui a été corrigé en chemin, et ce que nous avons laissé de côté volontairement.</p>
+<h1>Ce que deviennent les quatre documents de départ</h1>
+<p class="chapo">Ce site s'appuie sur quatre synthèses. A et B couvrent l'ensemble des vulnérabilités [[doc-a doc-b]], C et D la guerre hybride [[doc-c doc-d]]. Voici où se retrouve chaque chapitre, ce qui a été corrigé en chemin, et ce que nous avons laissé de côté volontairement.</p>
 
 <h2>Document A, « Anatomie d'un État sous tension »</h2>
 <div class="defile"><table class="large3">
@@ -114,6 +123,46 @@ CORRESPONDANCE = """
 <tr><th scope="row">14. Scénarios, leviers, zones d'ombre</th><td><a href="scenarios.html">Scénarios et leviers</a></td><td>Repris comme récits, sans probabilité.</td></tr>
 </tbody></table></div>
 
+<h2>Document C, « Analyse systémique des vulnérabilités belges »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">Introduction et réserves de méthode</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Repris. Les réserves sur l'attribution deviennent le fil du dossier.</td></tr>
+<tr><th scope="row">Le paradoxe de la plaque tournante</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Les enchaînements sont testés un par un. Le tableau des six axes est réparti entre les pages.</td></tr>
+<tr><th scope="row">Euroclear et l'arme du contentieux</th><td><a href="euroclear.html">Euroclear</a></td><td>Repris. Le montant et le blocage hongrois sont corrigés.</td></tr>
+<tr><th scope="row">Mer du Nord et île énergétique</th><td><a href="mer-du-nord.html">Mer du Nord et gaz</a>, <a href="energie.html">Énergie</a></td><td>Repris. L'île est décrite dans sa version réduite.</td></tr>
+<tr><th scope="row">Drones et brouillage GPS</th><td><a href="drones.html">Drones et sabotage</a>, <a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Repris et largement complété par les démentis de 2026.</td></tr>
+<tr><th scope="row">Ports, mobilité militaire et corruption</th><td><a href="criminalite.html">Narcotrafic et police</a>, <a href="infrastructures.html">Port, rail et ponts</a>, <a href="riposte.html">La riposte</a></td><td>Repris. Les témoignages de seconde main sont écartés.</td></tr>
+<tr><th scope="row">Cyberattaques et sous-traitants</th><td><a href="numerique.html">Cyber et numérique</a></td><td>Repris sous l'angle des fournisseurs. La projection annuelle est écartée.</td></tr>
+<tr><th scope="row">5G et cloud</th><td><a href="numerique.html">Cyber et numérique</a></td><td>Repris. Le bilan du retrait reste introuvable.</td></tr>
+<tr><th scope="row">Filtrage des investissements</th><td><a href="espionnage.html">Espionnage et influence</a></td><td>Repris et mis à jour avec la troisième année.</td></tr>
+<tr><th scope="row">Espionnage et ingérence politique</th><td><a href="espionnage.html">Espionnage et influence</a></td><td>Repris. L'issue des affaires est ajoutée.</td></tr>
+<tr><th scope="row">Domaine cognitif</th><td><a href="information.html">Information et confiance</a></td><td>Repris, avec des données d'opinion et l'épisode de l'hélicoptère.</td></tr>
+<tr><th scope="row">Vision stratégique et portefeuille militaire</th><td><a href="securite.html">Sécurité</a>, <a href="information.html">Information et confiance</a></td><td>Repris. La liste détaillée des équipements est omise.</td></tr>
+<tr><th scope="row">Débat juridique sur le mot « hybride »</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Repris et confronté à la critique inverse, celle du GRIP.</td></tr>
+<tr><th scope="row">Angles morts</th><td><a href="riposte.html">La riposte</a>, <a href="espionnage.html">Espionnage et influence</a></td><td>Un seul est en partie comblé : un sondage mesure la préparation des ménages.</td></tr>
+<tr><th scope="row">Cinq leviers</th><td><a href="scenarios.html">Scénarios et leviers</a></td><td>Repris quand une source documente leur intérêt.</td></tr>
+</tbody></table></div>
+
+<h2>Document D, « Analyse critique d'un État-carrefour sous pression »</h2>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Chapitre</th><th scope="col">Page</th><th scope="col">Traitement</th></tr></thead>
+<tbody>
+<tr><th scope="row">Introduction et limites des sources</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Repris.</td></tr>
+<tr><th scope="row">1. Taxonomie des asymétries</th><td><a href="guerre-hybride.html">Vue d'ensemble</a></td><td>Remplacée par un tableau d'épisodes avec degré d'attribution.</td></tr>
+<tr><th scope="row">2. Drones, sabotage, attribution</th><td><a href="drones.html">Drones et sabotage</a></td><td>Repris. L'alerte de décembre n'est pas présentée comme un sabotage réalisé.</td></tr>
+<tr><th scope="row">3. Le paradoxe Euroclear</th><td><a href="euroclear.html">Euroclear</a></td><td>Repris. La décision du Conseil d'État est ajoutée.</td></tr>
+<tr><th scope="row">4. Mer du Nord, île, nucléaire, GNL</th><td><a href="mer-du-nord.html">Mer du Nord et gaz</a>, <a href="energie.html">Énergie</a></td><td>Repris. Le lien entre importations record et menace hybride est contesté.</td></tr>
+<tr><th scope="row">5. Anvers, crime organisé</th><td><a href="criminalite.html">Narcotrafic et police</a></td><td>Repris en partie. Les scans sont mis à jour : 72 500 en 2025.</td></tr>
+<tr><th scope="row">5. Espionnage à Bruxelles et à Liège</th><td><a href="espionnage.html">Espionnage et influence</a></td><td>Repris, avec le dernier état connu de chaque dossier.</td></tr>
+<tr><th scope="row">5. Filtrage des investissements</th><td><a href="espionnage.html">Espionnage et influence</a></td><td>Repris.</td></tr>
+<tr><th scope="row">6. NIS2</th><td><a href="numerique.html">Cyber et numérique</a></td><td>Repris. Le délai jusqu'en 2028 est signalé comme non confirmé.</td></tr>
+<tr><th scope="row">6. Droit pénal et renseignement</th><td><a href="riposte.html">La riposte</a></td><td>Repris. Le contenu de l'avis du Comité R, annoncé comme inaccessible, est ajouté.</td></tr>
+<tr><th scope="row">6. Budget militaire</th><td><a href="securite.html">Sécurité</a>, <a href="finances.html">Finances</a></td><td>Repris. Le calcul d'écart de 4,43 milliards est écarté.</td></tr>
+<tr><th scope="row">6. Protection civile</th><td><a href="riposte.html">La riposte</a></td><td>Repris, avec les chiffres donnés à la Chambre au lieu de Wikipédia.</td></tr>
+<tr><th scope="row">7. Six priorités et cinq jalons</th><td><a href="scenarios.html">Scénarios et leviers</a></td><td>Repris dans les leviers et le calendrier.</td></tr>
+</tbody></table></div>
+
 <h2>Ce que nous avons écarté, et pourquoi</h2>
 <p>Écarté ne veut pas dire faux. Cela signifie que nous n'avons pas trouvé de base suffisante pour l'affirmer, ou que la publication poserait un problème.</p>
 
@@ -127,6 +176,11 @@ CORRESPONDANCE = """
 
 <h3>Source trop faible pour le poids du chiffre</h3>
 <ul>
+<li>« Un policier sur trois témoin de comportements corrompus » et les pots-de-vin de 200 000 livres (C et D). Ces chiffres viennent d'une association canadienne qui résume d'autres sources.</li>
+<li>784 signalements cyber projetés pour 2026 (C). Le document prolonge neuf mois de données, alors que l'obligation de déclarer a changé.</li>
+<li>La hausse des failles recensées dans les avis industriels américains (C). Le lien avec la Belgique n'est pas établi.</li>
+<li>14,3 milliards de dollars de budget militaire en 2026 (D). Le site cité ajoute une hausse forfaitaire à un chiffre de 2025.</li>
+<li>L'absence d'« analyse de résilience » d'un centre de recherche en microélectronique (C). La mention semble venir d'un rapport de durabilité et ne dit rien de sa sécurité.</li>
 <li>Un handicap salarial de 12 à 13 %, tiré d'un mémoire universitaire, sans lien avec une mesure publiée. Le Conseil central de l'économie publie une mesure officielle [[cce]].</li>
 <li>De 2 700 à 40 000 personnes touchées chaque année par les inondations selon le réchauffement. Le chiffre vient d'une étude de 2015 citée par un site tiers.</li>
 <li>Un coût des PFAS de 2,85 milliards d'euros par an en Flandre, l'arsenic chez les Wallons et les microplastiques dans les légumes. Le document A n'y accédait qu'à travers une revue de presse et appelait lui-même à les valider.</li>
@@ -136,7 +190,6 @@ CORRESPONDANCE = """
 
 <h3>Chiffre introuvable dans une page que nous pouvions ouvrir</h3>
 <ul>
-<li>Une dette publique à 117 % du PIB en 2030, attribuée à l'OCDE.</li>
 <li>Les 565 sites contenant des substances radioactives. Nous citons à la place le coût des trois passifs repris par l'État [[passifs]].</li>
 <li>La part de 5 % des exportations belges qui irait directement aux États-Unis.</li>
 <li>La part d'adultes en formation, fixée à 34,9 %.</li>
@@ -147,6 +200,8 @@ CORRESPONDANCE = """
 
 <h3>Mesure trop imprécise pour comparer</h3>
 <ul>
+<li>L'écart de 4,43 milliards entre budget national et norme de l'OTAN (D). Il rapporte des dépenses de 2025 au PIB de 2026.</li>
+<li>Les 55 % de petites entreprises assurées contre les cyberattaques (C). L'enquête vient d'un assureur et porte sur 250 entreprises belges.</li>
 <li>Le classement des Régions selon le bonheur déclaré. Bruxelles y devance la Flandre d'un centième de point, ce qui ne permet pas de conclure.</li>
 <li>La matrice qui classe dix vulnérabilités. Elle donne un rang exact à des risques qui n'ont pas la même unité de mesure.</li>
 </ul>
@@ -154,12 +209,15 @@ CORRESPONDANCE = """
 <h3>Publication inopportune</h3>
 <ul>
 <li>Les noms d'entreprises de défense menacées, les tracés de câbles, les dates de fermeture d'ouvrages et les usines qui reçoivent des filtres contaminés. L'information est parfois publique, mais la rassembler ici n'aide pas à comprendre.</li>
+<li>Les noms de personnes soupçonnées ou mises hors de cause, même quand la presse les publie. Nous décrivons l'affaire et son état.</li>
+<li>Les lacunes précises de protection des sites et de défense aérienne, évoquées par C et D.</li>
 <li>L'inventaire des équipements de l'armée et les motifs de refus de candidats, sans lien direct avec le sujet.</li>
 <li>Un site du même auteur que ce dépôt, cité comme source. S'y référer aurait créé une confirmation circulaire.</li>
 </ul>
 
 <h2>Des écarts que nous n'avons pas tranchés</h2>
 <ul>
+<li><strong>Drones au-dessus de sites militaires.</strong> 130 signalements selon l'Intérieur [[chambre-drones]], environ 250 selon la Défense [[drones-42]].</li>
 <li><strong>Budget de la fusion des polices.</strong> 65 millions d'euros selon le Brussels Governance Monitor [[fusion]], 55 millions selon le MR, cité par A.</li>
 <li><strong>Emplois perdus dans les faillites de 2025.</strong> 34 238 selon le Fonds de fermeture des entreprises [[faillites25]], 29 877 selon Statbel, cité par A.</li>
 <li><strong>Trafic du port d'Anvers-Bruges.</strong> Eurostat et le port publient des tonnages différents, car ils ne pèsent pas les conteneurs de la même façon [[europost port25]].</li>
@@ -167,12 +225,15 @@ CORRESPONDANCE = """
 </ul>
 
 <h2>Les lacunes que tout le monde constate</h2>
-<p>Les deux documents terminent par une liste d'informations manquantes. La recherche en a comblé quelques-unes, comme les scores PISA par Communauté [[pisa-ulg]] et des estimations de transferts entre Régions [[bnb-regions]]. D'autres restent ouvertes.</p>
+<p>Les documents terminent par une liste d'informations manquantes. La recherche en a comblé quelques-unes, comme les scores PISA par Communauté [[pisa-ulg]] et des estimations de transferts entre Régions [[bnb-regions]]. D'autres restent ouvertes.</p>
 <ul>
 <li>Le coût total de l'île énergétique et des passifs nucléaires.</li>
 <li>Un inventaire national des ponts et des sites Seveso.</li>
 <li>La durée globale de l'arriéré judiciaire.</li>
 <li>La ventilation détaillée des nouvelles dépenses de défense.</li>
+<li>Le bilan du retrait des équipements 5G jugés à risque.</li>
+<li>Le nombre d'entités critiques désignées et de poursuites pour espionnage.</li>
+<li>L'effet réel de la désinformation sur l'opinion belge.</li>
 <li>Une liste consolidée des engagements implicites de l'ensemble des pouvoirs publics.</li>
 </ul>
 """

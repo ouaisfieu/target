@@ -57,7 +57,7 @@ PAGES.append(dict(
 <p>Fitch a abaissé la note belge en juin 2025, en jugeant la position budgétaire du pays structurellement affaiblie [[fitch25]]. Moody's a invoqué la qualité des institutions pour abaisser la note en avril 2026 [[moodys]]. Ces avis viennent d'agences privées. Ils expriment une confiance autant qu'ils mesurent un fait.</p>
 
 <h2>Les transferts entre Régions : un chiffre par méthode</h2>
-<p>Les deux synthèses de départ de ce site affirment qu'aucune estimation n'est disponible. Il en existe au moins deux. La Banque nationale évalue la contribution annuelle moyenne de la Flandre à 4,2 milliards d'euros et celle de Bruxelles à environ 3 milliards, sur la période 2010-2021 [[bnb-regions]]. Willem Sas et Tom Truyts arrivent à 8,5 milliards pour la Flandre et 2,9 milliards pour Bruxelles autour de 2023 [[sas-truyts]].</p>
+<p>Les deux synthèses générales de départ affirment qu'aucune estimation n'est disponible. Il en existe au moins deux. La Banque nationale évalue la contribution annuelle moyenne de la Flandre à 4,2 milliards d'euros et celle de Bruxelles à environ 3 milliards, sur la période 2010-2021 [[bnb-regions]]. Willem Sas et Tom Truyts arrivent à 8,5 milliards pour la Flandre et 2,9 milliards pour Bruxelles autour de 2023 [[sas-truyts]].</p>
 <p>Les périodes et les conventions diffèrent. Citer un seul de ces montants sans sa méthode revient souvent à choisir un camp.</p>
 """,
  nuance="""<p>Les crises gouvernementales longues ne sont pas nouvelles : la formation de 2010-2011 a duré 541 jours [[reuters]], et les 239 jours de 2024-2025 n'arrivent qu'au troisième rang fédéral [[crisp]]. Un responsable belge cité par Reuters assure qu'un gouvernement en affaires courantes maintient les positions déjà prises au niveau européen [[reuters]]. Le risque se situe surtout dans l'accumulation des reports.</p>""",
@@ -89,6 +89,8 @@ PAGES.append(dict(
 {{graphique:deficit}}
 <p>La Banque nationale (décembre 2026) prévoit une baisse temporaire à 4,7 % en 2026, puis une remontée à 6,4 % en 2029 [[bnb-proj]]. La Commission (novembre) voit 5,2 % en 2026 et 5,7 % en 2028 [[ce-prev]]. Le Bureau du Plan (février) tablait sur 4,9 % en 2026 et 6,3 % en 2031 [[bfp-budget]].</p>
 <p>Les trois suivent une logique de politique inchangée : elles n'intègrent que les mesures décidées ou assez détaillées. Ce sont des avertissements, pas des prédictions. La Banque nationale précise qu'avec l'effort de 10 milliards en discussion, le déficit se stabiliserait autour de 5 % en 2029 [[bnb-proj]]. Son gouverneur évoque un ajustement d'environ 25 milliards sur cinq ans pour revenir à 3 % [[libre-gouv]].</p>
+
+<p>L'OCDE avertit que la dette pourrait atteindre 117 % du PIB d'ici 2030 si la hausse des dépenses militaires et du vieillissement n'est pas compensée [[defense-bnb]]. Nous citons ce chiffre à travers la presse économique, sans avoir pu ouvrir l'étude.</p>
 
 <h2>L'effet boule de neige</h2>
 <p>Quand le taux moyen payé sur la dette dépasse la croissance du PIB en valeur, la dette augmente toute seule en proportion du PIB. La Belgique s'en approche sans disposer d'un excédent pour compenser. En 2025, son déficit hors intérêts était déjà proche de 2,9 % du PIB, selon notre calcul [[icn]].</p>
@@ -152,8 +154,17 @@ PAGES.append(dict(
 <h2>Le coût politique du refus</h2>
 <p>En bloquant le prêt en décembre 2025, la Belgique s'est protégée et exposée à la fois. Trois auteurs publiés par l'European Policy Centre proposent depuis de transférer tout le compte russe vers un dépositaire contrôlé par l'Union, avec une indemnité éventuelle pour la Belgique [[epc]]. Le pays perdrait un risque, et avec lui un moyen de peser dans la négociation.</p>
 
+<h2>Un an après le compromis</h2>
+<p>Le prêt européen de 90 milliards a été débloqué en avril 2026, quand la Hongrie a levé son veto [[hongrie]]. Le document C le présente encore comme bloqué [[doc-c]]. L'argent ne vient pas des avoirs russes, ce qui repousse la question sans la fermer.</p>
+<p>Un autre point faible est belge. En septembre 2026, le Conseil d'État a mis en doute le pouvoir de l'administrateur général de la Trésorerie d'accorder des dérogations au gel. Une loi du 15 juillet avait tenté de confirmer ce pouvoir, avec un effet discuté. L'affaire C-499/26, pendante devant la Cour de justice de l'Union, porte sur les délais de déblocage chez Euroclear [[gel-guide]]. Les avoirs de particuliers et d'entreprises y sont plus concernés que ceux de la banque centrale.</p>
+
+<h2>Un aimant pour les actes hostiles ?</h2>
+<p>La Sûreté a relevé à l'automne 2025 des menaces publiques du renseignement russe à propos d'Euroclear [[vsse]]. L'OCAM y voit un élément central de la pression russe : cyberattaques, désinformation et intimidation [[ocam-rapport]]. Aucune source publique ne rattache pourtant un acte physique précis à ce dossier. Les <a href="drones.html">drones de 2025</a> sont l'exemple le plus cité et le moins prouvé.</p>
+<p>Deux lectures s'opposent. Pour la Belgique, saisir les avoirs l'aurait exposée davantage. Pour l'institut britannique IISS, cité par le document D, montrer sa crainte de l'escalade l'encourage [[doc-d]]. Rien ne permet de vérifier l'une ou l'autre après coup.</p>
+<p>Le scénario d'effondrement mérite aussi une réserve. En droit belge, la faillite suppose à la fois un arrêt durable des paiements et une perte de crédit, selon une note citée par le document C [[doc-c]]. Une condamnation à Moscou, non reconnue en Europe, n'y suffit pas.</p>
+
 <h2>Attention au chiffre de 185 milliards</h2>
-<p>L'une des deux synthèses de départ retient 185 milliards, l'autre 202. Le premier montant circulait en 2025. Le second est celui publié par Euroclear pour fin juin 2026 et porte sur l'ensemble des avoirs russes sanctionnés [[euroclear]]. Nous retenons le second.</p>
+<p>Les documents de départ varient entre 185 et 202 milliards. Le premier montant circulait en 2025. Le second est celui publié par Euroclear pour fin juin 2026 et porte sur l'ensemble des avoirs russes sanctionnés [[euroclear]]. Nous retenons le second.</p>
 """,
  nuance="""<p>Fitch a confirmé la note AA d'Euroclear, avec perspective stable, et le ratio de fonds propres durs avoisine 55 % [[euroclear]]. En dehors de la Russie, l'activité progresse, avec plus de 45 000 milliards d'euros de titres en conservation [[euroclear]].</p>""",
  inconnu="""<p>Aucune source consultée ne chiffre la probabilité d'une perte pour l'État belge. Le contenu exact d'éventuelles garanties européennes n'est pas public. Les données financières viennent d'Euroclear, partie au litige.</p>""",
@@ -161,30 +172,28 @@ PAGES.append(dict(
 ))
 
 PAGES.append(dict(
- slug="securite", nav="Sécurité", titre="Menaces hybrides : entre alerte et brouillard",
- resume="Bruxelles héberge l'OTAN et l'Union européenne, ce qui en fait une cible d'espionnage documentée. Le sabotage, lui, reste surtout une menace annoncée. L'effort de défense augmente vite, mais se mesure mal et n'est pas financé dans la durée.",
+ slug="securite", nav="Sécurité", titre="Défense : un effort réel, difficile à mesurer",
+ resume="Les dépenses militaires augmentent vite, mais leur poids va de 1,4 % à 3,4 % du PIB selon la méthode. Leur financement n'est pas assuré dans la durée. Les menaces hybrides ont désormais leur propre dossier.",
  carte="Dépenses militaires à 2 % du PIB selon l'OTAN, 1,4 % selon l'Europe. L'objectif de 2035 est de 3,5 %.",
  reperes=[
   ("Dépenses militaires 2025, norme OTAN", "2,0 % du PIB [[sipri otan-bt]]", "solide"),
   ("Dépenses militaires 2025, comptes européens", "1,4 % du PIB [[ouvalargent]]", "discute"),
   ("Hausse réelle des dépenses en 2025", "environ 59 % [[sipri]]", "solide"),
+  ("Dépenses de défense en 2025, comptes nationaux", "8,68 milliards d'euros, +9,2 % en un an [[defense-bnb]]", "solide"),
   ("Militaires d'active", "environ 27 000, pour un objectif de 34 500 en 2035 [[mil]]", "solide"),
   ("Engagements OTAN pour 2035", "3,5 % du PIB pour la défense et 1,5 % pour la sécurité au sens large [[otan-bt vrt-def]]", "solide"),
  ],
  corps="""
-<h2>Ce que disent les services de renseignement</h2>
-<p>La Sûreté de l'État décrit une menace hybride russe en hausse depuis 2022 et le recours à des exécutants occasionnels, pour l'instant sur des tâches mineures. Elle précisait en janvier 2026 que la Belgique avait été épargnée par les sabotages physiques graves [[vsse]].</p>
-<p>Sur les drones de l'automne 2025, sa prudence mérite d'être soulignée. Beaucoup de signalements étaient de fausses alertes, et le lien des cas réels avec une campagne russe était encore à l'enquête [[vsse]]. L'une des synthèses de départ présente ce lien comme rapporté par des sources de défense : il est rapporté [[doc-b]], il n'est pas établi.</p>
-<p>Le 24 décembre 2026, l'OCAM a relevé temporairement le niveau de menace pour certains sites industriels du secteur militaire. Des sources anonymes citées par la presse désignent la Russie, ce que les autorités n'ont pas confirmé [[sgrs]].</p>
-<p>La menace terroriste persiste sous une forme plus diffuse. En 2025, environ un tiers des dossiers de projets d'attentat impliquaient des mineurs [[vsse]].</p>
+<h2>Une menace réelle, des preuves inégales</h2>
+<p>La Sûreté de l'État décrit une menace hybride russe en hausse depuis 2022 [[vsse]]. L'alerte de décembre 2026 a porté à 3 sur 4 le niveau de menace du secteur de la défense, et le ministre pointe la Russie sans exclure d'autres auteurs [[alerte-crimesite]]. Le <a href="guerre-hybride.html">dossier Guerre hybride</a> examine ces épisodes un par un : drones, incendies, espionnage, désinformation.</p>
+<p>Les acteurs étatiques ne sont pas la seule menace. L'extrémisme islamiste représentait 39 % des signalements traités par l'OCAM en 2025, l'extrême droite 13 % et les acteurs étatiques 2 % [[ocam-rapport]]. En 2025, environ un tiers des dossiers de projets d'attentat impliquaient des mineurs [[vsse]].</p>
+<p>Le niveau général de la menace reste à 3 sur 4 [[ocam-rapport]]. Dans le même temps, les signalements traités reculent : 332 en 2023, 213 en 2024 et 157 en 2025 [[ocam]]. Les deux constats ne se contredisent pas : le niveau décrit une possibilité, les signalements une fréquence.</p>
 
-<h2>La Chine, les diasporas et les autres dossiers</h2>
-<p>L'attention portée à la Russie en masque d'autres. La Chine dispose d'environ 130 diplomates en Belgique, dont tous ne sont pas des espions, précise la Sûreté. Elle s'intéresse à l'innovation et à la décision européenne [[vsse]]. Des États autoritaires surveillent ou intimident aussi des opposants réfugiés en Belgique. Cette répression touche des personnes précises et reçoit peu d'écho.</p>
-<p>L'OCAM maintient le niveau général de la menace à 3 sur 4, selon la synthèse A [[doc-a]]. Dans le même temps, les signalements traités reculent : 332 en 2023, 213 en 2024 et 157 en 2025 [[ocam]]. Les deux constats ne se contredisent pas : le niveau décrit une possibilité, les signalements une fréquence.</p>
-
-<h2>Défense : deux chiffres exacts pour une même année</h2>
+<h2>Trois façons de compter le même effort</h2>
 <p>La Belgique est à 2,0 % du PIB selon l'OTAN et à 1,4 % selon les comptes européens. L'écart vient surtout du calendrier : l'Europe compte le matériel à la livraison, l'OTAN au paiement [[ouvalargent]]. Le gouvernement prévoit de rester à 2 % jusqu'en 2029 [[vrt-def]].</p>
 {{graphique:defense}}
+<p>Un troisième chiffre circule depuis avril 2026 : 3,44 % du PIB. Il ajoute 1,43 point de dépenses de « résilience », et le gouvernement en conclurait qu'aucun effort supplémentaire n'est nécessaire [[defense-344]]. L'information vient de sources anonymes, et la liste de ces dépenses n'est pas publiée.</p>
+<p>En euros, la Banque nationale recense 8,68 milliards en 2025, contre 7,95 milliards en 2024 [[defense-bnb]]. Le document D rapporte ce montant au PIB de 2026 et en déduit un écart de 4,4 milliards avec la norme de l'OTAN [[doc-d]]. Le calcul mélange deux années. Il montre tout de même un vrai manque : aucun tableau officiel ne permet de passer d'une méthode à l'autre.</p>
 <p>L'objectif allié pour 2035 est de 3,5 % en dépenses militaires strictes. Il faudrait environ 1,5 point de PIB supplémentaire [[otan-bt]], soit près de 10 milliards d'euros par an au PIB de 2025, selon notre calcul.</p>
 
 <h2>Des hommes et des femmes avant du matériel</h2>
