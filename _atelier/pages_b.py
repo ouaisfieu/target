@@ -21,14 +21,14 @@ PAGES.append(dict(
 <p>Une erreur circule sur ce dossier. L'accompagnement de la prolongation par des consultants a coûté 16,5 millions d'euros [[consultance]]. L'une des synthèses de départ écrit 165 millions, soit dix fois trop.</p>
 
 <h2>Cinq réacteurs arrêtés, deux qui s'absentent l'été</h2>
-<p>Cinq des sept réacteurs belges ont fermé entre 2022 et 2025. La Chambre a abrogé en mai 2025 la loi de sortie du nucléaire, mais aucune nouvelle centrale n'est décidée [[bronsgroen]]. Doel 4 et Tihange 3, prolongés jusqu'en 2035, sont à l'arrêt d'avril à octobre pendant trois années de travaux, de 2026 à 2028 [[elia-crm]].</p>
+<p>Cinq des sept réacteurs belges ont fermé entre 2022 et 2025. La Chambre a abrogé en mai 2025 la loi de sortie du nucléaire, mais aucune nouvelle centrale n'est décidée [[bronsgroen]]. Doel 4 et Tihange 3, prolongés jusqu'en 2035, sont à l'arrêt d'avril à octobre pendant trois années de travaux, de 2026 à 2028. Elia juge que cela ne menace pas l'approvisionnement [[elia-crm]].</p>
 {{graphique:prix_record}}
 <p>L'effet s'est vu le 24 juin 2026. Le prix de gros a atteint 1 038 euros par mégawattheure pour un quart d'heure en soirée, un record. Une vague de chaleur, un vent très faible en Europe et l'absence de 2,3 gigawatts nucléaires se sont combinés [[kpler]]. Un tel pic touche surtout les acheteurs exposés au marché. Il révèle que la marge se resserre aussi en été.</p>
 <p>À d'autres heures, le problème est inverse. En 2025, le prix est passé sous zéro pendant 519 heures, faute de pouvoir absorber la production solaire [[elia-data]]. Le système manque moins d'énergie que de souplesse : stockage, réseau et consommation déplaçable.</p>
 
 <h2>Les déchets, une décision toujours reportée</h2>
-<p>L'État a retenu en 2022 le principe d'un stockage en profondeur pour les déchets les plus dangereux. Le lieu n'est pas choisi. Les 587 communes sont invitées à dire si elles sont intéressées. L'Ondraf évoque une autorisation vers 2050, sans calendrier ferme [[ondraf]]. L'Ondraf recense aussi 565 sites contenant des substances radioactives à assainir ou à démanteler un jour, bien au-delà des centrales [[ondraf-sites]].</p>
-<p>Dans l'accord avec Engie, l'État reprend la responsabilité des déchets [[bronsgroen]]. L'institut Itinera critique une négociation menée sous pression du calendrier, où l'État hériterait de passifs difficiles à évaluer [[itinera]]. Le montant qu'Engie devrait verser pour le démantèlement restait ouvert à l'automne, entre 8 et 11 milliards d'euros [[bronsgroen]].</p>
+<p>L'État a retenu en 2022 le principe d'un stockage en profondeur pour les déchets les plus dangereux. Le lieu n'est pas choisi. Les 587 communes sont invitées à dire si elles sont intéressées. L'Ondraf évoque une autorisation vers 2050, sans calendrier ferme [[ondraf]]. La facture dépasse les centrales. L'État s'est engagé à payer l'assainissement de trois anciens sites de recherche et de traitement. Il y avait déjà consacré 1,9 milliard d'euros, et l'estimation des coûts restants atteignait 6,4 milliards [[passifs]].</p>
+<p>Dans l'accord avec Engie, l'État reprend la responsabilité des déchets [[bronsgroen]]. L'économiste Eric De Keuleneer approuve le principe d'un rachat, mais veut qu'Engie garde la charge du démantèlement et des déchets [[keuleneer]]. Le montant qu'Engie devrait verser pour le démantèlement restait ouvert à l'automne, entre 8 et 11 milliards d'euros [[bronsgroen]].</p>
 
 <h2>Le prix de l'électricité dépend de l'adresse</h2>
 <p>Le tarif de référence pour la recharge d'une voiture à domicile dépasse de 17 % en Wallonie et de 15 % à Bruxelles celui de la Flandre [[creg-recharge]]. Les ménages bruxellois ont aussi moins de choix, avec 6 fournisseurs actifs fin septembre 2025, contre 12 en Wallonie et 22 en Flandre [[creg-scan]]. Les coûts de réseau, les taxes et les obligations sociales varient selon les Régions. Ces dernières protègent aussi des ménages, ce que le nombre de fournisseurs ne montre pas.</p>
@@ -74,7 +74,7 @@ PAGES.append(dict(
 <p>La Belgique figure parmi les 25 pays au stress hydrique extrême recensés par le World Resources Institute, avec environ 80 % des ressources disponibles utilisées chaque année [[eau]]. L'indicateur inclut l'eau prélevée par l'industrie et souvent restituée. Il ne signifie pas que les robinets vont se tarir, mais que la marge en cas de sécheresse est faible.</p>
 
 <h2>S'adapter : le diagnostic avance plus vite que l'action</h2>
-<p>Une étude fédérale de septembre 2026 propose des mesures pour dix risques prioritaires. Elle cite les conditions de travail par forte chaleur, la santé mentale après une catastrophe et des tests de résistance pour les infrastructures de transport. Elle n'engage pas le gouvernement [[be-adapt]].</p>
+<p>Une étude commandée par l'administration fédérale examine dix risques, dont six en détail. Parmi eux figurent l'assurance des maisons en zone inondable, la chaleur, les infrastructures énergétiques, la santé mentale et la continuité des soins. Elle n'engage pas le gouvernement. Elle doit nourrir un plan fédéral d'adaptation 2027-2031, attendu dans le courant de 2027 [[be-adapt]].</p>
 <p>La chaleur illustre le décalage. Le risque était décrit fin 2025 [[bcra]] et s'est réalisé à l'été 2026 [[chaleur-en]]. Nous n'avons pas trouvé de bilan public de ce qui avait été préparé entre les deux.</p>
 
 """,
@@ -99,7 +99,6 @@ PAGES.append(dict(
 <h2>Une moyenne rassurante, une géographie qui l'est moins</h2>
 {{graphique:arope}}
 <p>La baisse nationale depuis 2019 est statistiquement significative. Celle entre 2024 et 2025 ne l'est pas [[silc]]. Les personnes peu diplômées ne voient pas leur situation s'améliorer, avec 41,9 % de personnes exposées [[silc-belga]].</p>
-<p>Les chiffres de 2025, repris de nos synthèses de départ sans avoir pu rouvrir la page de Statbel, vont dans le même sens : 33,6 % à Bruxelles, 20,0 % en Wallonie et 11,4 % en Flandre [[statbel-arope]].</p>
 <p>Ces enquêtes portent sur les revenus de l'année précédente. L'effet de la réforme du chômage de 2026 n'y apparaît pas encore.</p>
 
 <h2>Bruxelles : pauvre, chère et riche à la fois</h2>
@@ -108,7 +107,7 @@ PAGES.append(dict(
 <p>Plus de 50 000 personnes vivraient à Bruxelles sans titre de séjour [[vivalis]]. Elles échappent à la plupart des enquêtes et n'ont accès qu'à une aide limitée.</p>
 
 <h2>Ce que la pauvreté empêche</h2>
-<p>Un seuil de revenu dit peu de la vie quotidienne. Une dépense imprévue est hors de portée pour 40,7 % des Bruxellois, 31,6 % des Wallons et 13,6 % des Flamands [[silc]]. Près d'un Bruxellois sur dix ne peut pas chauffer correctement son logement, contre 1,4 % des Flamands [[privation]]. Ces ménages reçoivent de plein fouet une hausse des prix du gaz.</p>
+<p>Un seuil de revenu dit peu de la vie quotidienne. Une dépense imprévue est hors de portée pour 40,7 % des Bruxellois, 31,6 % des Wallons et 13,6 % des Flamands [[silc]]. En 2023, près de 11 % des ménages wallons et 10 % des bruxellois disaient avoir du mal à chauffer leur logement, contre 2,3 % en Flandre [[privation]]. Ces ménages reçoivent de plein fouet une hausse des prix du gaz.</p>
 <p>Le travail protège sans suffire toujours, et le revenu d'intégration reste inférieur au seuil de pauvreté. L'écart entre les deux était d'environ 200 euros par mois pour une personne seule, selon la synthèse A, qui compare des années différentes [[doc-a]].</p>
 
 """,

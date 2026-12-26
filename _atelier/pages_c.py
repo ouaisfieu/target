@@ -165,6 +165,16 @@ CRITIQUE = """
 <h2>Notre première version était trop légère</h2>
 <p>La première édition de ce site comptait neuf domaines. Elle laissait de côté des chapitres entiers des deux documents sans le dire : la richesse des ménages, les faillites, les déchets nucléaires, les pollutions industrielles, la dépendance numérique ou les scénarios. L'auteur de la demande l'a relevé. Un site qui affiche sa rigueur doit aussi signaler ses trous, et cette édition corrige les deux défauts.</p>
 
+<h2>Ce que la seconde vérification a changé</h2>
+<p>L'édition précédente citait 41 sources reprises des deux documents sans que nous ayons pu les rouvrir. Elles ont toutes été réexaminées. Chaque chiffre a été confirmé dans une page ouverte, remplacé par une donnée équivalente ou retiré. Ce travail a révélé des erreurs que nous avions publiées.</p>
+<ul>
+<li>Le déficit de l'entité fédérale devait passer sous 3 % en 2030, et non en 2029.</li>
+<li>Nous présentions Vooruit comme opposé à l'achat de onze F-35. Le parti n'avait pas tranché, et l'opposition venait du CD&amp;V [[f35]].</li>
+<li>L'écart d'emploi entre la Belgique et l'Union pour les immigrés non européens est de 7,5 points selon l'étude ouverte, et non de près de 14 [[immigres]]. Les deux chiffres ne portent pas sur la même population.</li>
+<li>Nous citions Bruxelles et la Flandre pour les difficultés à chauffer son logement, sans la Wallonie, qui est pourtant au moins aussi touchée que Bruxelles [[privation]].</li>
+</ul>
+<p>Une source ouverte n'est pas une source infaillible. Elle permet seulement de vérifier que le chiffre y figure.</p>
+
 <h2>Ce que les deux synthèses ne voyaient pas</h2>
 <ul>
 <li>La surmortalité de l'été 2026 [[chaleur-en]].</li>
@@ -186,8 +196,8 @@ CRITIQUE = """
 <h2>Les limites de notre propre méthode</h2>
 <ul>
 <li><strong>Une lecture assistée.</strong> Les pages ont été lues par une intelligence artificielle, qui peut mal résumer un passage. Certaines l'ont été dans une copie enregistrée quelques jours plus tôt. Avant de citer un chiffre, ouvrez la source.</li>
-<li><strong>Des sources reprises sans être rouvertes.</strong> Une partie des références vient des deux documents de départ, et leur site refusait notre lecture ou ne répondait pas. Elles sont marquées dans les notes. Nous n'avons pas pu confirmer ces chiffres nous-mêmes.</li>
-<li><strong>Des documents inaccessibles.</strong> Nous n'avons pas pu lire le corps de l'enquête économique 2026 de l'OCDE, les rapports complets des agences de notation ni plusieurs tableaux de Statbel.</li>
+<li><strong>Des chiffres qui ne reposent que sur une synthèse.</strong> Certains passages disent « selon la synthèse A » ou « selon la synthèse B ». Le chiffre vient alors du document de départ, sans autre confirmation. Traitez-le comme une piste, pas comme une preuve.</li>
+<li><strong>Des documents inaccessibles.</strong> Nous n'avons pas pu lire le corps de l'enquête économique 2026 de l'OCDE, les rapports complets des agences de notation ni plusieurs pages de Statbel. Pour ces dernières, nous citons la presse ou un organisme public qui en reprend les chiffres. Quelques articles sont réservés aux abonnés, et seul leur début a été lu.</li>
 <li><strong>Un tri subjectif.</strong> Les dix-sept domaines viennent en grande partie des synthèses de départ. La démographie, l'agriculture, la biodiversité, la mobilité, les violences faites aux femmes ou les discriminations mériteraient leur propre page. Le logement n'est traité qu'à travers la pauvreté.</li>
 <li><strong>Un biais francophone.</strong> La plupart des sources sont en français ou en anglais. Des analyses en néerlandais nous échappent, ce qui compte dans un pays où les diagnostics diffèrent selon la langue.</li>
 <li><strong>Une photographie datée.</strong> Une partie des données de décembre 2026 sera révisée. La crise politique évolue chaque semaine.</li>

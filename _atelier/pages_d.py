@@ -44,16 +44,16 @@ PAGES.append(dict(
   ("Taux d'emploi au 3e trimestre 2026", "73 %, pour un objectif de 80 % en 2029 [[emploi-t3]]", "solide"),
   ("Flandre, Wallonie, Bruxelles", "77,2 %, 68,1 % et 65,2 % [[emploi-t3]]", "solide"),
   ("Emploi selon le diplôme, 2e trimestre 2026", "85,4 % pour le supérieur, 46,4 % pour les peu diplômés [[statbel-t2]]", "solide"),
-  ("Ressortissants de pays hors Union", "51,6 % en emploi, contre 65,2 % dans l'Union [[ce-semestre]]", "solide"),
+  ("Immigrés nés hors de l'Union", "58,5 % en emploi en 2025, contre 66 % dans l'Union [[immigres]]", "discute"),
   ("Chômage des 15-24 ans", "22,1 % au 3e trimestre 2026 [[emploi-t3]]", "discute"),
   ("Projection pour 2031", "75,2 % [[bfp-budget]]", "discute"),
  ],
  corps="""
 <h2>Trois lignes de fracture</h2>
 {{graphique:emploi}}
-<p><strong>Le diplôme.</strong> Trente-neuf points séparent les diplômés du supérieur des personnes peu diplômées. Le chômage touche 15,5 % des secondes et 3,7 % des premiers [[statbel-t2]].</p>
+<p><strong>Le diplôme.</strong> Trente-neuf points séparent les diplômés du supérieur des personnes peu diplômées [[statbel-t2]]. Au troisième trimestre, même les diplômés sont touchés : leur taux de chômage passe de 3,7 % à 4,3 % [[emploi-t3]].</p>
 <p><strong>La Région.</strong> Douze points séparent la Flandre de Bruxelles [[emploi-t3]]. Bruxelles concentre à la fois beaucoup d'emplois et beaucoup de chômeurs, car une partie des postes est occupée par des navetteurs.</p>
-<p><strong>L'origine.</strong> Le taux d'emploi des ressortissants de pays hors Union est inférieur de près de 14 points à la moyenne européenne [[ce-semestre]]. Le diplôme, la langue, la reconnaissance des titres et la discrimination jouent. Les sources consultées ne départagent pas ces causes.</p>
+<p><strong>L'origine.</strong> En 2025, 58,5 % des immigrés venus de pays hors Union avaient un emploi, contre 66 % en moyenne européenne [[immigres]]. L'écart est encore plus fort si l'on compte par nationalité, selon la synthèse B [[doc-b]]. Le diplôme, la langue, la reconnaissance des titres et la discrimination jouent. Les sources consultées ne départagent pas ces causes.</p>
 
 <h2>Des emplois vacants et des chômeurs en même temps</h2>
 <p>La santé, la construction, l'informatique et l'ingénierie manquent de personnel. La pénurie et le chômage ne s'annulent pas, car ils ne concernent ni les mêmes métiers ni les mêmes lieux.</p>
@@ -121,12 +121,12 @@ PAGES.append(dict(
   ("Évolution en lecture depuis 2018", "-36 points en Flandre, -15 en Fédération [[pisa-ulg]]", "solide"),
   ("Écart entre élèves favorisés et défavorisés", "92 points en Flandre, 78 en Fédération [[pisa-ulg]]", "solide"),
   ("Mathématiques et sciences en Fédération", "467 et 482, moyenne OCDE 463 et 482 [[pisa-csc]]", "solide"),
-  ("Élèves au niveau minimal en mathématiques", "72 % en Belgique, 65 % dans l'OCDE [[pisa-ocde]]", "solide"),
+  ("Recul en Fédération depuis 2018", "28 points en mathématiques, 15 en lecture, 3 en sciences [[glatigny]]", "solide"),
  ],
  corps="""
 <h2>Ce que montre PISA 2025</h2>
 {{graphique:pisa}}
-<p>Le débat francophone insiste sur la Fédération Wallonie-Bruxelles. En lecture, son score a perdu 15 points entre 2018 et 2025, contre 36 pour la Flandre. Les deux systèmes sont désormais presque à égalité [[pisa-ulg]]. En sciences, la Flandre garde une avance de 14 points [[doc-a]].</p>
+<p>Le débat francophone insiste sur la Fédération Wallonie-Bruxelles. En lecture, son score a perdu 15 points entre 2018 et 2025, contre 36 pour la Flandre. Les deux systèmes sont désormais presque à égalité [[pisa-ulg]]. En sciences, la Flandre garde une avance de 14 points, avec 496 contre 482 [[pisa-cahier]].</p>
 <p>La Fédération se situe à la moyenne de l'OCDE en sciences et légèrement au-dessus en lecture et en mathématiques. Par rapport à 2022, elle recule en lecture et en mathématiques, et progresse un peu en sciences [[pisa-csc]].</p>
 
 <h2>Le même résultat, trois récits</h2>
@@ -138,11 +138,11 @@ PAGES.append(dict(
 <p>Cette inégalité a une suite sur le marché du travail, où le taux d'emploi varie de 39 points selon le diplôme [[statbel-t2]]. La page <a href="emploi.html">Emploi</a> développe ce point.</p>
 
 <h2>Climat de classe et motivation</h2>
-<p>Selon les synthèses de départ, 26 % des élèves belges jugent que l'école a été une perte de temps, contre 24 % dans l'OCDE [[pisa-ocde]]. En Fédération Wallonie-Bruxelles, les enseignants consacreraient 21 minutes sur 100 à la discipline, contre 9 en Estonie [[pisa-mr]]. Cette seconde donnée vient de l'enquête TALIS, citée par un parti qui a choisi le point de comparaison le plus défavorable.</p>
+<p>En Fédération Wallonie-Bruxelles, 27,6 % des élèves jugent que l'école a été une perte de temps, contre 23,9 % dans l'OCDE [[pisa-cahier]]. Les enseignants y consacreraient 21 minutes sur 100 à la discipline, contre 9 en Estonie [[pisa-mr]]. Cette seconde donnée vient de l'enquête TALIS, citée par un parti qui a choisi le point de comparaison le plus défavorable.</p>
 """,
- nuance="""<p>En mathématiques, 72 % des élèves belges atteignent le niveau minimal, contre 65 % en moyenne dans l'OCDE, et 10 % sont très performants, contre 8 % [[pisa-ocde]]. Le recul n'est pas propre à la Belgique : les moyennes de l'OCDE baissent aussi.</p>""",
+ nuance="""<p>En sciences, la Fédération Wallonie-Bruxelles obtient exactement la moyenne de l'OCDE, et la Flandre la dépasse nettement [[pisa-cahier]]. Le recul n'est pas propre à la Belgique : les moyennes de l'OCDE baissent aussi.</p>""",
  inconnu="""<p>PISA repose en Fédération Wallonie-Bruxelles sur 2 819 élèves de 98 écoles [[pisa-ulg]]. Un écart de quelques points n'a pas de sens. L'enquête ne mesure ni les métiers techniques, ni la seconde langue nationale, ni la pénurie d'enseignants, que nous n'avons pas pu documenter avec une source commune aux deux Communautés.</p>""",
- debat="""<p>Côté francophone, les réformes portent sur un test diagnostique en quatrième primaire, un seuil de réussite relevé de 50 à 60 % et l'interdiction du smartphone récréatif [[glatigny]]. Relever une exigence peut tirer le niveau vers le haut, ou augmenter les redoublements. Les sources lues ne permettent pas de trancher.</p>""",
+ debat="""<p>Côté francophone, les réformes portent sur un test diagnostique en quatrième primaire, un seuil de réussite relevé à 60 % et une heure de mathématiques en plus en première secondaire [[glatigny]]. Relever une exigence peut tirer le niveau vers le haut, ou augmenter les redoublements. Les sources lues ne permettent pas de trancher.</p>""",
 ))
 
 PAGES.append(dict(
@@ -273,7 +273,7 @@ PAGES.append(dict(
 
 <h2>NIS2 : la règle est là, les moyens moins</h2>
 <p>La Cour des comptes juge la plupart des entités fédérales mal préparées à l'échéance du 18 avril 2027. Toutes n'ont pas de feuille de route formelle, le financement pluriannuel est incertain et les spécialistes manquent [[nis2]].</p>
-<p>Les petites entreprises sont dans la même situation. Moins d'un quart d'entre elles auraient une politique de cybersécurité formelle, contre 61 % des grandes [[shinka]]. Or une grande organisation bien protégée reste exposée par ses fournisseurs.</p>
+<p>Les entreprises ont aussi des retards simples à combler. Sur 250 sociétés interrogées en juillet 2025, neuf sur dix avaient un antivirus, mais moins de la moitié utilisait la double authentification [[ccb-enquete]]. Or une grande organisation bien protégée reste exposée par ses fournisseurs.</p>
 
 <h2>Une dépendance que la panne rend visible</h2>
 <p>Les 12 et 13 novembre 2026, les services Microsoft 365 ont été interrompus pendant environ 24 heures pour des clients de plusieurs pays. L'IWEPS y voit un signe de la vulnérabilité des entreprises et des États face à des services surtout américains [[iweps]]. L'incident venait d'un défaut technique, pas d'une attaque.</p>
@@ -281,7 +281,7 @@ PAGES.append(dict(
 <p>La question est aussi juridique. Un centre de données situé à Bruxelles mais exploité par une société américaine reste soumis au droit américain. Proximus, retenu en 2026 pour le cloud des institutions européennes, atteint le niveau 2 sur l'échelle européenne de souveraineté, soit le minimum exigé. Son offre repose en partie sur Google Cloud [[cloud]].</p>
 
 <h2>Sous la mer du Nord</h2>
-<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. Nous ne détaillons ni tracés ni points d'atterrissement.</p>
+<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Depuis avril 2024, un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. Nous ne détaillons ni tracés ni points d'atterrissement.</p>
 """,
  nuance="""<p>Les attaques par déni de service sont restées stables en 2025, avec 63 cas [[ccb]]. Le règlement européen sur les données limite depuis septembre 2025 les frais de changement de fournisseur, et les interdira à partir du 12 janvier 2027 [[iweps]]. La dépendance peut donc diminuer, à condition que des solutions de rechange existent.</p>""",
  inconnu="""<p>Les incidents non signalés sont par définition inconnus. Beaucoup de chiffres sur la cybersécurité viennent d'entreprises qui vendent de la protection. Nous avons écarté leurs projections. L'inventaire des logiciels et contrats dont dépend l'État fédéral n'est pas public.</p>""",

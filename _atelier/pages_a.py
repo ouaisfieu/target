@@ -41,7 +41,7 @@ PAGES.append(dict(
 <li>L'effort budgétaire de 10 milliards n'est pas compris dans les projections de la Banque nationale, faute de décision [[bnb-proj]].</li>
 <li>La reprise des activités nucléaires d'Engie par l'État est suspendue. Les parties prolongent leur lettre d'intention jusqu'au 30 juin 2027 [[nuc-moustique]].</li>
 <li>La norme de financement de la future police bruxelloise unique ne peut pas être adoptée [[fusion]].</li>
-<li>L'achat de onze avions F-35 supplémentaires, contesté par Vooruit et le CD&amp;V, reste en suspens [[businessam]].</li>
+<li>L'achat de onze avions F-35 supplémentaires, pour près de 4 milliards d'euros selon le président du CD&amp;V, reste en suspens. Celui-ci demande une lecture stricte des affaires courantes [[f35]].</li>
 <li>Le financement pluriannuel de la cybersécurité fédérale reste flou, selon la Cour des comptes [[nis2]].</li>
 </ul>
 
@@ -186,7 +186,6 @@ PAGES.append(dict(
 <p>La Belgique est à 2,0 % du PIB selon l'OTAN et à 1,4 % selon les comptes européens. L'écart vient surtout du calendrier : l'Europe compte le matériel à la livraison, l'OTAN au paiement [[ouvalargent]]. Le gouvernement prévoit de rester à 2 % jusqu'en 2029 [[vrt-def]].</p>
 {{graphique:defense}}
 <p>L'objectif allié pour 2035 est de 3,5 % en dépenses militaires strictes. Il faudrait environ 1,5 point de PIB supplémentaire [[otan-bt]], soit près de 10 milliards d'euros par an au PIB de 2025, selon notre calcul.</p>
-<p>L'OCDE, citée par la presse, avertit que le vieillissement et la défense porteraient ensemble la dette à 117 % du PIB en 2030 sans discipline budgétaire [[businessam]].</p>
 
 <h2>Des hommes et des femmes avant du matériel</h2>
 <p>La Défense a reçu plus de 16 000 candidatures et engagé 2 993 militaires en un an, au-delà de son objectif. Elle vise 34 500 militaires, 12 800 réservistes et 8 500 civils en 2035, contre environ 27 000, 3 257 et 3 500 aujourd'hui [[mil]]. Le recrutement s'améliore. La capacité à garder ces recrues pendant dix ans reste à démontrer.</p>
@@ -232,7 +231,7 @@ PAGES.append(dict(
 <p>Depuis juin 2026, l'indexation est plafonnée au-delà de 4 000 euros bruts [[bnb-proj]]. Cette mesure limite le coût pour les employeurs et réduit la protection des salaires moyens et élevés.</p>
 
 <h2>Une économie ouverte dans un commerce qui se ferme</h2>
-<p>Seuls 5 % environ des exportations belges partent directement vers les États-Unis, mais la Belgique subit les droits de douane par ses voisins, dont elle fournit les usines [[sp25]]. La Commission européenne relève aussi peu d'entreprises à forte croissance, 0,25 % contre 0,79 % dans l'Union [[ce-pays]]. Le pays invente beaucoup et fait grandir peu.</p>
+<p>Les droits de douane américains pèsent sur les exportations belges, mais n'expliquent pas tout leur recul. Selon la Banque nationale, les taux de change et la conjoncture ont davantage compté, et la pharmacie a été en partie exemptée [[tarifs-us]]. La Commission européenne relève aussi peu d'entreprises à forte croissance, 0,25 % contre 0,79 % dans l'Union [[ce-pays]]. Le pays invente beaucoup et fait grandir peu.</p>
 
 <h2>Le handicap salarial, une bataille de formules</h2>
 <p>Le Conseil central de l'économie estime que le coût salarial belge aura progressé de 1,0 à 1,1 % de moins que chez les voisins depuis 1996. Les syndicats parlent de près de 5 %. La fédération patronale FEB évoque un handicap d'environ 10 % en niveau en 2024 [[cce]]. L'un mesure une évolution, l'autre un niveau : les deux peuvent être exacts, et servent des conclusions opposées.</p>

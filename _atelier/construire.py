@@ -288,8 +288,10 @@ def composition(ids):
         lignes.append((nom, c))
     lignes.sort(key=lambda x: -x[1])
     repris = sum(S[i][5] != "lu" for i in ids)
-    return (f"<p>Le site cite {total} références. {total - repris} ont été ouvertes pendant la recherche, "
-            f"{repris} sont reprises des synthèses de départ sans avoir pu être rouvertes.</p>"
+    lecture = ("Toutes ont été ouvertes pendant la recherche, au moins pour la partie citée." if not repris else
+               f"{total - repris} ont été ouvertes pendant la recherche, {repris} sont reprises des synthèses "
+               "de départ sans avoir pu être rouvertes.")
+    return (f"<p>Le site cite {total} références. {lecture}</p>"
             + graphiques.barres(lignes, "Nombre de références par type de source", "", "Type de source", "Références"))
 
 

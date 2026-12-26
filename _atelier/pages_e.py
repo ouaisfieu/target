@@ -28,6 +28,7 @@ SCENARIOS = """
 <tr><th scope="row">18 avril 2027</th><td>Contrôle de conformité NIS2 [[nis2]]</td><td>Le niveau réel de préparation des entités fédérales.</td></tr>
 <tr><th scope="row">30 juin 2027</th><td>Fin de la lettre d'intention avec Engie [[nuc-moustique]]</td><td>Qui assume les réacteurs et leurs déchets.</td></tr>
 <tr><th scope="row">31 décembre 2027</th><td>Fin annoncée des libérations anticipées temporaires [[vasilescu]]</td><td>Si le nouveau Code pénal a réduit le nombre de détenus.</td></tr>
+<tr><th scope="row">Courant 2027</th><td>Plan fédéral d'adaptation au climat 2027-2031 [[be-adapt]]</td><td>Si l'étude sur les risques débouche sur des moyens.</td></tr>
 <tr><th scope="row">1er janvier 2028</th><td>Date limite pour la police bruxelloise unique [[fusion]]</td><td>Si le financement a suivi la réforme.</td></tr>
 <tr><th scope="row">2028</th><td>Fin des arrêts prolongés de Doel 4 et Tihange 3 [[elia-crm]]</td><td>La marge électrique une fois les travaux terminés.</td></tr>
 <tr><th scope="row">2029</th><td>Équilibre budgétaire promis par Bruxelles, conteneurs dans les prisons [[dpr-bxl conteneurs]]</td><td>L'écart entre promesse et exécution.</td></tr>
@@ -133,6 +134,17 @@ CORRESPONDANCE = """
 <li>Les achats d'or des banques centrales, présentés comme un effet du gel des avoirs russes. Le lien vient d'un site d'opinion et n'est pas démontré.</li>
 </ul>
 
+<h3>Chiffre introuvable dans une page que nous pouvions ouvrir</h3>
+<ul>
+<li>Une dette publique à 117 % du PIB en 2030, attribuée à l'OCDE.</li>
+<li>Les 565 sites contenant des substances radioactives. Nous citons à la place le coût des trois passifs repris par l'État [[passifs]].</li>
+<li>La part de 5 % des exportations belges qui irait directement aux États-Unis.</li>
+<li>La part d'adultes en formation, fixée à 34,9 %.</li>
+<li>La part des petites entreprises protégées, comparée à celle des grandes. Une enquête du Centre pour la cybersécurité la remplace [[ccb-enquete]].</li>
+<li>Le risque de pauvreté par Région en 2025. Nous gardons les données de 2024, confirmées.</li>
+<li>Le chômage selon le diplôme et la part d'élèves au niveau minimal en mathématiques.</li>
+</ul>
+
 <h3>Mesure trop imprécise pour comparer</h3>
 <ul>
 <li>Le classement des Régions selon le bonheur déclaré. Bruxelles y devance la Flandre d'un centième de point, ce qui ne permet pas de conclure.</li>
@@ -149,6 +161,7 @@ CORRESPONDANCE = """
 <h2>Des écarts que nous n'avons pas tranchés</h2>
 <ul>
 <li><strong>Budget de la fusion des polices.</strong> 65 millions d'euros selon le Brussels Governance Monitor [[fusion]], 55 millions selon le MR, cité par A.</li>
+<li><strong>Emplois perdus dans les faillites de 2025.</strong> 34 238 selon le Fonds de fermeture des entreprises [[faillites25]], 29 877 selon Statbel, cité par A.</li>
 <li><strong>Trafic du port d'Anvers-Bruges.</strong> Eurostat et le port publient des tonnages différents, car ils ne pèsent pas les conteneurs de la même façon [[europost port25]].</li>
 <li><strong>Demandes de logement social à Bruxelles.</strong> 55 572 ou 62 234 ménages selon la date et la source [[vivalis doc-b]].</li>
 </ul>
