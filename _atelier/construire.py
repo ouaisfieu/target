@@ -17,12 +17,22 @@ sys.path.insert(0, str(ICI))
 import graphiques
 import pages_a
 import pages_b
-from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, SYSTEME
+import pages_d
+from pages_c import ACCUEIL, CRITIQUE, LIENS, NOEUDS, POLE, SYSTEME
+from pages_e import CORRESPONDANCE, SCENARIOS
 from sources import S
 
 SITE = "Vulnérabilités belges"
 MAJ = "26 décembre 2026"
-THEMES = pages_a.PAGES + pages_b.PAGES
+GROUPES = [
+    ("État", ["gouvernance", "finances", "justice", "criminalite"]),
+    ("Économie", ["economie", "emploi", "epargne", "euroclear"]),
+    ("Société", ["social", "sante", "ecole"]),
+    ("Territoire", ["energie", "infrastructures", "climat", "pollutions"]),
+    ("Sécurité", ["securite", "numerique"]),
+]
+PAR_SLUG = {p["slug"]: p for p in pages_a.PAGES + pages_b.PAGES + pages_d.PAGES}
+THEMES = [PAR_SLUG[s] for _, slugs in GROUPES for s in slugs]
 SOLIDITE = {
     "solide": ("Solide", "Publié par l'organisme qui mesure, ou relayé sans contestation connue."),
     "discute": ("Discuté", "Des méthodes rivales donnent un autre résultat, ou la mesure demande une réserve."),
@@ -42,6 +52,9 @@ NATURE = {
     "citoyen": "Initiative citoyenne ou privée",
 }
 NOM = {p["slug"]: p["nav"] for p in THEMES}
+NOMBRES = {2: "deux", 3: "trois", 4: "quatre", 5: "cinq", 6: "six", 7: "sept", 8: "huit", 9: "neuf", 10: "dix", 11: "onze",
+           12: "douze", 13: "treize", 14: "quatorze", 15: "quinze", 16: "seize", 19: "dix-neuf", 20: "vingt", 21: "vingt et un",
+           22: "vingt-deux"}
 utilisees = {}
 
 
@@ -100,7 +113,7 @@ def reference(ident):
     t = html.escape(titre)
     if url:
         t = f'<a href="{html.escape(url, quote=True)}" rel="external">{t}</a>'
-    r = "" if lecture == "lu" else " Citée par une synthèse de départ, page non rouverte."
+    r = "" if lecture == "lu" else " <span class='repris'>Reprise d'une synthèse de départ, page non rouverte.</span>"
     return typo(f'{t}. {html.escape(editeur)}, {html.escape(date)}. <span class="nature">{NATURE[nature]}.{r}</span>')
 
 
@@ -117,17 +130,28 @@ def menu(actif):
     def lien(slug, nom):
         a = ' aria-current="page"' if slug == actif else ""
         return f'<li><a href="{slug}.html"{a}>{nom}</a></li>'
-    themes = "".join(lien(p["slug"], p["nav"]) for p in THEMES)
+    themes = "".join(f'<li><span>{nom}</span><ul>{"".join(lien(s, NOM[s]) for s in slugs)}</ul></li>' for nom, slugs in GROUPES)
     ouvert = " class=\"actif\"" if actif in NOM else ""
     return f"""<header class="entete"><a class="evitement" href="#contenu">Aller au contenu</a>
 <div class="barre"><a class="marque" href="index.html">{SITE}</a>
 <nav aria-label="Principale"><ul>
 <li class="themes"><details><summary{ouvert}>Domaines</summary><ul>{themes}</ul></details></li>
-{lien("systeme", "Interactions")}{lien("critique", "Autocritique")}{lien("sources", "Sources")}
+{lien("systeme", "Interactions")}{lien("scenarios", "Scénarios")}{lien("critique", "Autocritique")}{lien("sources", "Sources")}
 </ul></nav></div></header>"""
 
 
+def etiqueter(m):
+    """Reporte l'en-tête de colonne sur chaque cellule, pour l'affichage empilé sur téléphone."""
+    noms = re.findall(r'<th scope="col">(.*?)</th>', m[0])
+
+    def ligne(l):
+        k = iter(noms[1:])
+        return re.sub("<td>", lambda _: f'<td data-col="{html.escape(typo(next(k)), quote=True)}">', l[0])
+    return re.sub(r"<tr><th scope=\"row\">.*?</tr>", ligne, m[0], flags=re.S)
+
+
 def page(slug, titre, description, corps, notes=None):
+    corps = re.sub(r'<table class="large3">.*?</table>', etiqueter, corps, flags=re.S)
     corps = typo(notes.appliquer(corps)) if notes else corps
     corps = re.sub(r"<h2>(.*?)</h2>", ancre, corps)
     if notes:
@@ -148,10 +172,10 @@ def page(slug, titre, description, corps, notes=None):
 </head>
 <body>
 {menu(slug)}
-<main id="contenu" class="p-{slug if slug in ('index', 'systeme', 'sources') else 'texte'}">
+<main id="contenu" class="p-{slug if slug in ('index', 'systeme', 'sources', 'scenarios', 'correspondance') else 'texte'}">
 {corps}
 </main>
-<footer class="pied"><p>Mis à jour le {MAJ}. Rédigé avec l'aide d'une intelligence artificielle, à vérifier avant toute citation : <a href="critique.html">limites et méthode</a>.</p>
+<footer class="pied"><p>Mis à jour le {MAJ}. Rédigé avec l'aide d'une intelligence artificielle, à vérifier avant toute citation : <a href="critique.html">limites et méthode</a>, <a href="correspondance.html">éléments écartés</a>.</p>
 <p><a href="donnees/affirmations.csv" download>Données (CSV)</a> · <a href="https://github.com/ouaisfieu/target">Code et corrections</a></p></footer>
 </body>
 </html>
@@ -205,8 +229,21 @@ def construire_theme(i, p):
 
 
 def bloc_domaines():
-    return '<ul class="domaines">' + "".join(
-        f'<li><h3><a href="{p["slug"]}.html">{p["nav"]}</a></h3><p>{p["carte"]}</p></li>' for p in THEMES) + "</ul>"
+    def carte(p):
+        return f'<li><h4><a href="{p["slug"]}.html">{p["nav"]}</a></h4><p>{p["carte"]}</p></li>'
+    return "".join(f'<div class="groupe"><h3>{nom}</h3><ul class="domaines">{"".join(carte(PAR_SLUG[s]) for s in slugs)}</ul></div>'
+                   for nom, slugs in GROUPES)
+
+
+def liens_du_schema():
+    """Regroupe les liens entre pages en liens entre pôles et garde le statut le plus solide."""
+    ordre, garde = list(STATUT), {}
+    for de, vers, texte, st, src in LIENS:
+        a, b = POLE.get(de, de), POLE.get(vers, vers)
+        if a != b:
+            textes, ancien = garde.get((a, b), ([], st))
+            garde[a, b] = (textes + [texte], min(ancien, st, key=ordre.index))
+    return [(a, b, " ".join(t), st, "") for (a, b), (t, st) in garde.items()]
 
 
 def bloc_liens():
@@ -235,29 +272,40 @@ def composition(ids):
 
 def main():
     tous = [x for p in THEMES for x in re.findall(r"\[\[(.*?)\]\]", str(p))]
-    tous += re.findall(r"\[\[(.*?)\]\]", ACCUEIL + SYSTEME + CRITIQUE) + [x[4] for x in LIENS]
+    tous += re.findall(r"\[\[(.*?)\]\]", ACCUEIL + SYSTEME + CRITIQUE + SCENARIOS + CORRESPONDANCE) + [x[4] for x in LIENS]
     tous += [x for g in graphiques.GRAPHIQUES.values() for x in re.findall(r"\[\[(.*?)\]\]", g())]
     cites = {i for x in tous for i in x.split()}
     if set(S) - cites:
         print("Sources non citées :", ", ".join(sorted(set(S) - cites)))
 
     compte = {k: sum(x[3] == k for x in LIENS) for k in STATUT}
-    assert len(LIENS) == 12 and compte == {"etabli": 6, "projete": 3, "hypothese": 3}, compte
+    seuls = set(NOM) - {s for x in LIENS for s in x[:2]}
+    if seuls:
+        raise SystemExit(f"Domaines sans aucun lien : {seuls}")
 
-    schema = graphiques.schema(NOEUDS, LIENS, STATUT, NOM)
+    def compter(t):
+        for cle, n in {"nliens": len(LIENS), **{f"n{k}": v for k, v in compte.items()}}.items():
+            t = t.replace("{{%s}}" % cle, NOMBRES.get(n, str(n)))
+        return re.sub(r"(?<=\. )[a-z]+(?= reposent)", lambda m: m[0].capitalize(), t)
+
+    schema = graphiques.schema(NOEUDS, liens_du_schema(), STATUT, NOM)
     for i, p in enumerate(THEMES):
         construire_theme(i, p)
-    page("index", SITE, "Neuf fragilités de la Belgique, leurs liens et la solidité des preuves.",
-         ACCUEIL.replace("{{schema}}", schema).replace("{{domaines}}", bloc_domaines())
+    page("index", SITE, "Dix-sept fragilités de la Belgique, leurs liens et la solidité des preuves.",
+         compter(ACCUEIL).replace("{{schema}}", schema).replace("{{domaines}}", bloc_domaines())
          .replace("{{legende}}", legende(SOLIDITE)), Notes("index"))
-    page("systeme", "Comment les fragilités se répondent", "Douze liens entre fragilités, avec le statut de chaque preuve.",
-         SYSTEME.replace("{{schema}}", schema).replace("{{liens}}", bloc_liens()), Notes("systeme"))
+    page("systeme", "Comment les fragilités se répondent", "Les liens entre fragilités, avec le statut de chaque preuve.",
+         compter(SYSTEME).replace("{{schema}}", schema).replace("{{liens}}", bloc_liens()), Notes("systeme"))
+    page("scenarios", "Scénarios et leviers", "Trois trajectoires d'ici 2035, les échéances à surveiller et les leviers disponibles.",
+         SCENARIOS, Notes("scenarios"))
+    page("correspondance", "Correspondance", "Ce que deviennent les chapitres des documents de départ, et ce qui a été écarté.",
+         CORRESPONDANCE, Notes("correspondance"))
     page("critique", "Autocritique", "Erreurs corrigées, biais des sources et limites de la méthode.",
          CRITIQUE.replace("{{composition}}", composition(cites)), Notes("critique"))
 
     corps = ["<h1>Sources</h1>", typo(f'<p class="chapo">Les {len(cites)} références citées sur le site, classées par type. '
              "Le type indique qui parle, pas qui a raison.</p>")]
-    noms = {**NOM, "index": "Accueil", "systeme": "Interactions", "critique": "Autocritique"}
+    noms = {**NOM, "index": "Accueil", "systeme": "Interactions", "scenarios": "Scénarios", "correspondance": "Correspondance", "critique": "Autocritique"}
     for k, nom in NATURE.items():
         ids = sorted((i for i in cites if S[i][4] == k), key=lambda i: S[i][1].lower())
         corps.append(f"<h2>{nom} ({len(ids)})</h2><ul class=\"biblio\">")
@@ -282,7 +330,7 @@ def main():
             for i in src.split():
                 w.writerow([f"{NOM[de]} vers {NOM[vers]}", "lien", texte, "", STATUT[st][0], *S[i][:3], S[i][3]])
     (RACINE / ".nojekyll").touch()
-    print(f"{len(THEMES) + 4} pages, {len(cites)} sources")
+    print(f"{len(THEMES) + 6} pages, {len(cites)} sources")
 
 
 if __name__ == "__main__":

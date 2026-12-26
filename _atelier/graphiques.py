@@ -83,7 +83,13 @@ def arope():
                   "Enquête SILC 2024, sur les revenus de 2023. [[bx1-arope]]", "Région", "%", f"{NB}%", 45)
 
 
-GRAPHIQUES = {"deficit": deficit, "pisa": pisa, "arope": arope}
+def emploi():
+    return barres([("Diplômés du supérieur", 85.4), ("Diplôme moyen", 67.0), ("Peu diplômés", 46.4)],
+                  "Taux d'emploi des 20-64 ans selon le diplôme, en %",
+                  "Deuxième trimestre 2026, enquête sur les forces de travail. [[statbel-t2]]", "Diplôme", "%", f"{NB}%", 100)
+
+
+GRAPHIQUES = {"deficit": deficit, "pisa": pisa, "arope": arope, "emploi": emploi}
 
 
 def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):
@@ -92,17 +98,21 @@ def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):
     # aucune étiquette ne sort du cadre
     pos = {i: (min(max(x, dim[i][0] / 2 + 2), L - dim[i][0] / 2 - 2), y) for i, (x, y) in pos.items()}
 
-    def bord(a, b, marge):
+    def bord(a, b, marge, ecart=0):
+        """Point où le trait de a vers b, décalé de « ecart » vers la droite, sort de l'étiquette a."""
         (x1, y1), (x2, y2) = pos[a], pos[b]
         dx, dy = x2 - x1, y2 - y1
         l = math.hypot(dx, dy)
+        ox, oy = -dy / l * ecart, dx / l * ecart
         w, h = dim[a][0] / 2, dim[a][1] / 2
-        k = min(w / abs(dx) if dx else 9e9, h / abs(dy) if dy else 9e9)
-        return x1 + dx * k + dx / l * marge, y1 + dy * k + dy / l * marge
+        k = min((math.copysign(w, dx) - ox) / dx if dx else 9e9, (math.copysign(h, dy) - oy) / dy if dy else 9e9)
+        return x1 + ox + dx * k + dx / l * marge, y1 + oy + dy * k + dy / l * marge
     o = [f'<defs><marker id="f{cl}" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto">'
          '<path d="M0 0L8 4L0 8z"/></marker></defs>']
+    paires = {(l[0], l[1]) for l in liens}
     for de, vers, texte, st, _ in liens:
-        a, b = bord(de, vers, 2), bord(vers, de, 4)
+        e = 7 if (vers, de) in paires else 0  # deux flèches opposées : on les écarte
+        a, b = bord(de, vers, 2, e), bord(vers, de, 4, -e)
         o.append(f'<g class="arc {st}" data-de="{de}" data-vers="{vers}" data-tip="{html.escape(texte, quote=True)}">'
                  f'<path class="cible" d="M{a[0]:.1f} {a[1]:.1f}L{b[0]:.1f} {b[1]:.1f}"/>'
                  f'<path class="trace" marker-end="url(#f{cl})" d="M{a[0]:.1f} {a[1]:.1f}L{b[0]:.1f} {b[1]:.1f}"/></g>')
@@ -118,7 +128,7 @@ def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):
 def schema(noeuds, liens, statut, noms):
     leg = "".join(f'<li><svg viewBox="0 0 34 10" aria-hidden="true"><g class="arc {k}"><path class="trace" d="M1 5H33"/></g></svg>{v[0]}</li>'
                   for k, v in statut.items())
-    etroit = [(i, {"social": "Social"}.get(i, n).replace("Climat, eau", "Climat"), x, y) for i, n, x, y in noeuds]
+    etroit = [(i, {"social": "Social, santé"}.get(i, n).replace("Climat, eau", "Climat"), x, y) for i, n, x, y in noeuds]
     return (f'<figure class="schema">{_trace(noeuds, liens, noms, 760, 440, 17, 60, 24, "large")}'
             f'{_trace(etroit, liens, noms, 358, 430, 14, 40, 20, "etroit")}'
             f'<figcaption><ul class="cles">{leg}</ul><span>Une flèche se lit « aggrave ». Le choix des liens est le nôtre.</span></figcaption></figure>')

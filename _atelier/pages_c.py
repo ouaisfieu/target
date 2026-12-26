@@ -7,33 +7,46 @@ NOEUDS = [
  ("securite", "Sécurité", .96, .48),
  ("justice", "Justice", .84, .76),
  ("finances", "Finances", .50, .50),
- ("social", "Social, santé", .50, .93),
+ ("social", "Social, santé, école", .50, .93),
  ("climat", "Climat, eau", .16, .76),
  ("economie", "Économie", .04, .48),
  ("energie", "Énergie", .16, .20),
 ]
+
+# Le schéma regroupe les pages : chaque page ajoutée renvoie à l'un des neuf pôles
+POLE = {"emploi": "economie", "epargne": "finances", "sante": "social", "ecole": "social", "infrastructures": "economie",
+        "pollutions": "climat", "numerique": "securite", "criminalite": "justice"}
 
 # (de, vers, mécanisme, statut, sources)
 # statut : etabli | projete | hypothese
 LIENS = [
  ("gouvernance", "finances", "L'effort budgétaire de 10 milliards d'euros reste sans décision.", "etabli", "bnb-proj rtbf-crise"),
  ("gouvernance", "energie", "Les discussions avec Engie sont suspendues jusqu'au prochain gouvernement.", "etabli", "nuc-moustique"),
+ ("gouvernance", "criminalite", "La norme de financement de la police bruxelloise unique attend un gouvernement de plein exercice.", "etabli", "fusion"),
  ("energie", "economie", "Le prix de l'énergie passe dans l'indice, puis dans les salaires.", "etabli", "bnb-proj"),
- ("economie", "social", "39,3 % des exclus du chômage obtiennent un revenu d'intégration au CPAS.", "etabli", "chomage-libre"),
- ("climat", "social", "La chaleur provoque une forte surmortalité, liée aussi au logement et au niveau social.", "etabli", "chaleur-en chaleur-libre"),
+ ("emploi", "social", "39,3 % des exclus du chômage obtiennent un revenu d'intégration au CPAS.", "etabli", "chomage-libre"),
+ ("ecole", "emploi", "Le taux d'emploi passe de 46,4 % à 85,4 % selon le niveau de diplôme.", "etabli", "statbel-t2"),
+ ("climat", "sante", "La chaleur provoque une forte surmortalité, liée aussi au logement et au niveau social.", "etabli", "chaleur-en chaleur-libre"),
+ ("climat", "energie", "La chaleur et un vent faible ont contribué au record de prix du 24 juin 2026.", "etabli", "kpler"),
+ ("infrastructures", "economie", "Un pont effondré et des travaux ont interrompu la navigation pendant 232 jours en 2025.", "etabli", "port-bxl"),
+ ("numerique", "sante", "Des hôpitaux figurent parmi les victimes de fuites de données en 2026.", "etabli", "fuites"),
  ("justice", "finances", "Les astreintes impayées s'accumulent, pour environ 300 millions d'euros estimés.", "etabli", "astreintes"),
  ("securite", "finances", "L'objectif allié de 2035 demande environ 1,5 point de PIB supplémentaire.", "projete", "otan-bt"),
- ("social", "finances", "Le vieillissement coûte de 1,5 à 4,7 points de PIB d'ici 2070, selon la méthode.", "projete", "cev ce-pays"),
+ ("sante", "finances", "Le vieillissement coûte de 1,5 à 4,7 points de PIB d'ici 2070, selon la méthode.", "projete", "cev ce-pays"),
  ("climat", "finances", "Sans adaptation, le climat alourdirait la dette publique d'ici la fin du siècle.", "projete", "bcra"),
+ ("climat", "epargne", "Des logements devenus inassurables perdraient de la valeur et fragiliseraient les ménages endettés.", "hypothese", "cerac-eco"),
+ ("pollutions", "sante", "Les PFAS sont mesurés dans le sang des riverains, mais leur effet sur chacun reste à démontrer.", "hypothese", "daardaar"),
  ("euroclear", "securite", "Le rôle d'Euroclear attirerait des actions hybrides russes.", "hypothese", "vsse"),
  ("euroclear", "finances", "Une perte juridique pourrait retomber sur l'État belge.", "hypothese", "bankinglaw"),
- ("justice", "gouvernance", "L'inexécution des jugements et le narcotrafic affaibliraient la confiance dans l'État.", "hypothese", "etat-droit narco"),
+ ("criminalite", "justice", "La répression du trafic de drogue contribuerait à remplir les prisons.", "hypothese", "doc-a"),
+ ("justice", "gouvernance", "L'inexécution des jugements affaiblirait la confiance dans l'État.", "hypothese", "etat-droit"),
+ ("criminalite", "gouvernance", "La corruption liée au trafic menacerait des administrations.", "hypothese", "narco"),
 ]
 
 ACCUEIL = """
 <section class="ouverture">
 <h1>Ce qui fragilise la Belgique, et ce qu'on en sait vraiment</h1>
-<p class="chapo">Neuf domaines donnent des signes de fragilité. Leur point commun est moins la gravité de chacun que la lenteur des décisions qui y répondent. Ce site les décrit, source ses chiffres et signale ce qui reste discuté.</p>
+<p class="chapo">Dix-sept domaines donnent des signes de fragilité. Leur point commun est moins la gravité de chacun que la lenteur des décisions qui y répondent. Ce site les décrit, source ses chiffres et signale ce qui reste discuté.</p>
 <p class="date">État des connaissances au 26 décembre 2026.</p>
 </section>
 
@@ -43,11 +56,11 @@ ACCUEIL = """
 <h2>Trois constats</h2>
 <p><strong>Le budget est au croisement de presque tout.</strong> La défense, le vieillissement, le climat et la justice y envoient leur facture. La dette atteint 108,1 % du PIB [[icn]] et le gouvernement est tombé sur la répartition de l'effort [[rtbf-crise]].</p>
 <p><strong>Le risque le plus meurtrier n'était pas le mieux classé.</strong> L'été 2026 a causé 2 935 décès supplémentaires [[chaleur-en]]. L'évaluation nationale des risques jugeait pourtant les vagues de chaleur probables, mais d'impact comparativement faible [[bnra]].</p>
-<p><strong>L'effet domino est plausible, mais non mesuré.</strong> Nous avons relié ces fragilités par douze mécanismes. Six reposent sur des faits constatés, trois sur des projections, trois restent des hypothèses. <a href="systeme.html">Le détail de chaque lien est ici</a>.</p>
+<p><strong>L'effet domino est plausible, mais non mesuré.</strong> Nous avons relié ces fragilités par {{nliens}} mécanismes. {{netabli}} reposent sur des faits constatés, {{nprojete}} sur des projections et {{nhypothese}} restent des hypothèses. La page <a href="systeme.html">Interactions</a> détaille chaque lien.</p>
 </section>
 
 <section>
-<h2>Les neuf domaines</h2>
+<h2>Les dix-sept domaines</h2>
 {{domaines}}
 </section>
 
@@ -65,6 +78,11 @@ ACCUEIL = """
 </section>
 
 <section>
+<h2>Et ensuite ?</h2>
+<p>La page <a href="scenarios.html">Scénarios et leviers</a> décrit trois trajectoires possibles d'ici 2035, les dates à surveiller et les décisions qui changeraient le cours des choses. La page <a href="correspondance.html">Correspondance</a> indique, chapitre par chapitre, ce que deviennent ici les deux documents de départ. Elle liste aussi ce que nous avons écarté, et pourquoi.</p>
+</section>
+
+<section>
 <h2>Comment lire ce site</h2>
 {{legende}}
 <p>Chaque chiffre renvoie à une note en bas de page, qui précise la nature de la source. La <a href="critique.html">page d'autocritique</a> explique les erreurs corrigées, les biais des sources et les limites de la méthode. La <a href="sources.html">bibliographie</a> regroupe toutes les références.</p>
@@ -73,11 +91,13 @@ ACCUEIL = """
 
 SYSTEME = """
 <h1>Comment les fragilités se répondent</h1>
-<p class="chapo">Une vulnérabilité devient systémique quand elle en aggrave une autre. Nous avons retenu douze liens et vérifié pour chacun ce que les sources établissent. Aucune étude trouvée ne mesure l'ensemble.</p>
+<p class="chapo">Une vulnérabilité devient systémique quand elle en aggrave une autre. Nous avons retenu {{nliens}} liens et vérifié pour chacun ce que les sources établissent. Aucune étude trouvée ne mesure l'ensemble.</p>
 
 {{schema}}
 
-<h2>Les douze liens, un par un</h2>
+<p>Le schéma regroupe les dix-sept domaines en neuf pôles pour rester lisible. Le tableau qui suit donne tous les liens.</p>
+
+<h2>Les liens, un par un</h2>
 {{liens}}
 
 <h2>Trois enchaînements à suivre</h2>
@@ -88,9 +108,23 @@ SYSTEME = """
 <h3>La chaleur</h3>
 <p>Une vague de chaleur frappe d'abord les personnes âgées, isolées ou mal logées. Elle sollicite des hôpitaux dont la marge est presque nulle [[maha]]. Le premier maillon est mesuré. Nous n'avons pas trouvé de données sur l'effet de l'été 2026 sur les hôpitaux.</p>
 
+<h2>Les dix boucles des documents de départ, maillon par maillon</h2>
+<p>Les deux synthèses décrivent chacune cinq boucles, où chaque problème finirait par aggraver le premier [[doc-a doc-b]]. Trois se recoupent, ce qui en laisse sept. Une boucle n'est démontrée que si tous ses maillons le sont. Aucune ne l'est entièrement.</p>
+<div class="defile"><table class="large3">
+<thead><tr><th scope="col">Boucle</th><th scope="col">Ce qui est établi</th><th scope="col">Le maillon qui manque</th></tr></thead>
+<tbody>
+<tr><th scope="row">Crise politique, budget, marchés (A et B)</th><td>L'effort budgétaire est reporté [[rtbf-crise]]. Moody's a cité les institutions en abaissant la note [[moodys]].</td><td>Le retour vers l'instabilité politique. Les agences n'ont pas encore réagi à la démission.</td></tr>
+<tr><th scope="row">Énergie, salaires, industrie (A et B)</th><td>Le prix de l'énergie passe dans l'indexation [[bnb-proj]]. La chimie perd des emplois [[chimie-bt]].</td><td>La part de l'énergie dans ces pertes, et leur effet sur les recettes publiques. Le port cite aussi les grèves et le commerce mondial [[port25]].</td></tr>
+<tr><th scope="row">Euroclear, actes hybrides, cybersécurité (A et B)</th><td>La Russie poursuit Euroclear en justice [[euroclear]]. Le retard des administrations est documenté [[nis2]].</td><td>Aucune source publique ne prouve qu'un acte précis vise la Belgique à cause d'Euroclear. Le retard cyber a surtout des causes internes.</td></tr>
+<tr><th scope="row">Réformes sociales, CPAS, tensions communautaires (A)</th><td>Une partie des exclus du chômage arrive au CPAS [[chomage-libre]].</td><td>L'effet sur les tensions entre Régions, affirmé sans mesure.</td></tr>
+<tr><th scope="row">Narcotrafic, prisons, armée (A)</th><td>Les prisons débordent et des militaires patrouillent à Bruxelles [[vasilescu bgm-secu]].</td><td>Le Conseil de l'Europe attribue la surpopulation aux courtes peines, aux mandats d'arrêt et aux internements, sans isoler le trafic de drogue [[vasilescu]].</td></tr>
+<tr><th scope="row">Climat, assurance, finances régionales (B)</th><td>En 2021, les assureurs ont payé au-delà du plafond légal et les Régions remboursent [[assuralia-22]].</td><td>Le retrait des réassureurs est une projection. Il n'est pas observé en Belgique.</td></tr>
+<tr><th scope="row">École, emploi, pauvreté à Bruxelles (B)</th><td>Le diplôme pèse fortement sur l'emploi [[statbel-t2]].</td><td>Le recul scolaire est le plus fort en Flandre, là où l'emploi est le plus élevé [[pisa-ulg emploi-t3]]. Les élèves testés en 2025 ne travaillent pas encore.</td></tr>
+</tbody></table></div>
+
 <h2>Constaté, en cours ou possible</h2>
 <p>Ce classement est notre jugement, pas celui d'une institution. Il repose sur une question simple : le dommage a-t-il déjà eu lieu ?</p>
-<div class="defile"><table>
+<div class="defile"><table class="large3">
 <thead><tr><th scope="col">Stade</th><th scope="col">Fragilités</th><th scope="col">Pourquoi</th></tr></thead>
 <tbody>
 <tr><th scope="row">Dommage déjà constaté</th><td>Surmortalité due à la chaleur, surpopulation carcérale, inexécution des jugements, pauvreté à Bruxelles</td><td>Les effets sont mesurés et touchent des personnes identifiables.</td></tr>
@@ -99,7 +133,7 @@ SYSTEME = """
 </tbody></table></div>
 
 <h2>Les limites du mot « systémique »</h2>
-<p>Les synthèses de départ décrivent toutes deux cinq boucles qui s'alimentent elles-mêmes [[doc-a doc-b]]. L'idée est utile pour penser, mais elle a un défaut : un récit en boucle paraît toujours cohérent, même quand un maillon manque. Nous n'avons donc pas repris les boucles. Nous présentons des liens séparés, que chacun peut contester un par un.</p>
+<p>Un récit en boucle paraît toujours cohérent, même quand un maillon manque. C'est pourquoi nous présentons des liens séparés, que chacun peut contester un par un.</p>
 <p>Le schéma ne montre pas non plus les amortisseurs : la sécurité sociale, la Banque centrale européenne, les marchés de l'énergie interconnectés ou l'épargne des ménages. Le FMI juge d'ailleurs l'économie belge résistante aux chocs successifs [[fmi]].</p>
 """
 
@@ -122,6 +156,11 @@ CRITIQUE = """
 <tr><td>Aucune estimation des transferts entre Régions (A et B)</td><td>Il en existe au moins deux, qui divergent du simple au double [[bnb-regions sas-truyts]].</td></tr>
 </tbody></table></div>
 
+<p>Le tableau complet de ce qui a été repris, corrigé ou écarté se trouve à la page <a href="correspondance.html">Correspondance</a>.</p>
+
+<h2>Notre première version était trop légère</h2>
+<p>La première édition de ce site comptait neuf domaines. Elle laissait de côté des chapitres entiers des deux documents sans le dire : la richesse des ménages, les faillites, les déchets nucléaires, les pollutions industrielles, la dépendance numérique ou les scénarios. L'auteur de la demande l'a relevé. Un site qui affiche sa rigueur doit aussi signaler ses trous, et cette édition corrige les deux défauts.</p>
+
 <h2>Ce que les deux synthèses ne voyaient pas</h2>
 <ul>
 <li>La surmortalité de l'été 2026 [[chaleur-en]].</li>
@@ -143,8 +182,9 @@ CRITIQUE = """
 <h2>Les limites de notre propre méthode</h2>
 <ul>
 <li><strong>Une lecture assistée.</strong> Les pages ont été lues par une intelligence artificielle, qui peut mal résumer un passage. Certaines l'ont été dans une copie enregistrée quelques jours plus tôt. Avant de citer un chiffre, ouvrez la source.</li>
+<li><strong>Des sources reprises sans être rouvertes.</strong> Une partie des références vient des deux documents de départ, et leur site refusait notre lecture ou ne répondait pas. Elles sont marquées dans les notes. Nous n'avons pas pu confirmer ces chiffres nous-mêmes.</li>
 <li><strong>Des documents inaccessibles.</strong> Nous n'avons pas pu lire le corps de l'enquête économique 2026 de l'OCDE, les rapports complets des agences de notation ni plusieurs tableaux de Statbel.</li>
-<li><strong>Un tri subjectif.</strong> Les neuf domaines viennent en grande partie des synthèses de départ. Le logement, la démographie, l'agriculture, la biodiversité, la mobilité, les violences faites aux femmes ou les discriminations mériteraient leur propre page.</li>
+<li><strong>Un tri subjectif.</strong> Les dix-sept domaines viennent en grande partie des synthèses de départ. La démographie, l'agriculture, la biodiversité, la mobilité, les violences faites aux femmes ou les discriminations mériteraient leur propre page. Le logement n'est traité qu'à travers la pauvreté.</li>
 <li><strong>Un biais francophone.</strong> La plupart des sources sont en français ou en anglais. Des analyses en néerlandais nous échappent, ce qui compte dans un pays où les diagnostics diffèrent selon la langue.</li>
 <li><strong>Une photographie datée.</strong> Une partie des données de décembre 2026 sera révisée. La crise politique évolue chaque semaine.</li>
 </ul>
