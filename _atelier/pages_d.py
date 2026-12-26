@@ -21,6 +21,7 @@ PAGES.append(dict(
 
 <h2>Une richesse très concentrée</h2>
 <p>Il faut posséder au moins 1,16 million d'euros de patrimoine net pour entrer dans les 10 % les plus riches. Ce groupe détient 54,4 % du total, la moitié la moins riche 7,7 % [[bnb-distrib]]. Les deux chiffres ont légèrement reculé sur un an, selon la synthèse A [[doc-a]].</p>
+{{graphique:patrimoine}}
 <p>Cette répartition pèse sur le débat budgétaire. Les partis qui refusent des coupes uniformes et ceux qui refusent de nouveaux impôts parlent des mêmes données. Le PTB estime par exemple que le patrimoine du 1 % le plus riche a augmenté de 22 milliards d'euros en un an [[ptb-patrimoine]]. C'est le calcul d'un parti à partir de séries de la Banque centrale européenne, et nous ne l'avons pas reproduit.</p>
 
 <h2>Entreprises désendettées, ménages un peu plus endettés</h2>
@@ -28,7 +29,7 @@ PAGES.append(dict(
 
 <h2>Des banques jugées capables d'encaisser un choc</h2>
 <p>La Banque nationale estime que le secteur financier peut absorber des chocs dans un contexte très incertain. Elle observe une baisse des risques sur l'immobilier résidentiel. Dans l'immobilier commercial, elle voit des signes de reprise mais aussi des poches de risque persistantes [[fsr]].</p>
-<p>Selon la synthèse B, le FMI juge « modeste » l'exposition des banques belges à la dette publique, et « modéré » le risque financier d'ensemble [[fmi-corps]]. C'est un point important. Dans la crise de 2010-2012, le danger venait du lien entre États et banques nationales. Aujourd'hui, les banques belges détiennent 12 % de la dette publique [[deficit-be]].</p>
+<p>Le FMI juge les risques financiers d'ensemble modérés, mais en évolution. Les banques détiennent peu de dette publique belge. Les assureurs en ont davantage, et seraient plus touchés par une hausse brutale des taux belges [[fmi-corps]]. C'est un point important. Dans la crise de 2010-2012, le danger venait du lien entre États et banques nationales. Aujourd'hui, les banques belges détiennent 12 % de la dette publique [[deficit-be]].</p>
 """,
  nuance="""<p>La Belgique reste créancière du reste du monde, avec une position extérieure nette d'environ 60 % du PIB [[akt]]. C'est une différence majeure avec les pays qui ont connu une crise de dette. Un pays créancier n'est pas pour autant à l'abri d'une hausse de ses taux.</p>""",
  inconnu="""<p>Les statistiques de patrimoine reposent sur des enquêtes, des comptes nationaux et des estimations. Les très grandes fortunes y sont mal mesurées. Nous n'avons lu que la page de présentation du rapport de stabilité financière, pas le rapport complet.</p>""",
@@ -43,16 +44,16 @@ PAGES.append(dict(
   ("Taux d'emploi au 3e trimestre 2026", "73 %, pour un objectif de 80 % en 2029 [[emploi-t3]]", "solide"),
   ("Flandre, Wallonie, Bruxelles", "77,2 %, 68,1 % et 65,2 % [[emploi-t3]]", "solide"),
   ("Emploi selon le diplôme, 2e trimestre 2026", "85,4 % pour le supérieur, 46,4 % pour les peu diplômés [[statbel-t2]]", "solide"),
-  ("Ressortissants de pays hors Union", "51,6 % en emploi, contre 65,2 % dans l'Union [[ce-semestre]]", "solide"),
+  ("Immigrés nés hors de l'Union", "58,5 % en emploi en 2025, contre 66 % dans l'Union [[immigres]]", "discute"),
   ("Chômage des 15-24 ans", "22,1 % au 3e trimestre 2026 [[emploi-t3]]", "discute"),
   ("Projection pour 2031", "75,2 % [[bfp-budget]]", "discute"),
  ],
  corps="""
 <h2>Trois lignes de fracture</h2>
 {{graphique:emploi}}
-<p><strong>Le diplôme.</strong> Trente-neuf points séparent les diplômés du supérieur des personnes peu diplômées. Le chômage touche 15,5 % des secondes et 3,7 % des premiers [[statbel-t2]].</p>
+<p><strong>Le diplôme.</strong> Trente-neuf points séparent les diplômés du supérieur des personnes peu diplômées [[statbel-t2]]. Au troisième trimestre, même les diplômés sont touchés : leur taux de chômage passe de 3,7 % à 4,3 % [[emploi-t3]].</p>
 <p><strong>La Région.</strong> Douze points séparent la Flandre de Bruxelles [[emploi-t3]]. Bruxelles concentre à la fois beaucoup d'emplois et beaucoup de chômeurs, car une partie des postes est occupée par des navetteurs.</p>
-<p><strong>L'origine.</strong> Le taux d'emploi des ressortissants de pays hors Union est inférieur de près de 14 points à la moyenne européenne [[ce-semestre]]. Le diplôme, la langue, la reconnaissance des titres et la discrimination jouent. Les sources consultées ne départagent pas ces causes.</p>
+<p><strong>L'origine.</strong> En 2025, 58,5 % des immigrés venus de pays hors Union avaient un emploi, contre 66 % en moyenne européenne [[immigres]]. L'écart est encore plus fort si l'on compte par nationalité, selon la synthèse B [[doc-b]]. Le diplôme, la langue, la reconnaissance des titres et la discrimination jouent. Les sources consultées ne départagent pas ces causes.</p>
 
 <h2>Des emplois vacants et des chômeurs en même temps</h2>
 <p>La santé, la construction, l'informatique et l'ingénierie manquent de personnel. La pénurie et le chômage ne s'annulent pas, car ils ne concernent ni les mêmes métiers ni les mêmes lieux.</p>
@@ -68,7 +69,7 @@ PAGES.append(dict(
 """,
  nuance="""<p>Le chômage wallon et bruxellois reste élevé, mais le taux d'emploi wallon a progressé d'un demi-point entre le deuxième et le troisième trimestre 2026 [[statbel-t2 emploi-t3]]. Cette variation est dans la marge d'erreur de l'enquête. Le chômage flamand, à 4,9 %, reste bas [[emploi-t3]].</p>""",
  inconnu="""<p>Le bond du chômage des jeunes, de 18,2 % à 22,1 % en un trimestre, repose sur une enquête par échantillon. Il faut attendre pour savoir s'il traduit la réforme, la conjoncture ou la rentrée. Il n'existe pas encore d'évaluation indépendante de la réforme du chômage.</p>""",
- debat="""<p>Le gouvernement sortant misait sur l'incitation financière : allocations limitées dans le temps, écart d'au moins 500 euros entre travail et inactivité [[accord]]. Les syndicats et une partie des CPAS demandent d'abord de l'accompagnement et de la formation. Le FMI recommande de combiner les deux [[fmi-corps]].</p>""",
+ debat="""<p>Le gouvernement sortant misait sur l'incitation financière : allocations limitées dans le temps, écart d'au moins 500 euros entre travail et inactivité [[accord]]. Les syndicats et une partie des CPAS demandent d'abord de l'accompagnement et de la formation. Le FMI demande des politiques actives d'emploi et constate qu'au-delà des allocations, elles restent à définir [[fmi-corps]].</p>""",
 ))
 
 PAGES.append(dict(
@@ -92,11 +93,12 @@ PAGES.append(dict(
 
 <h2>Invalidité : la moitié de l'histoire</h2>
 <p>Plus de 576 000 personnes sont en invalidité, c'est-à-dire en incapacité depuis plus d'un an [[invalides]]. Une grande partie de la hausse récente vient du report de l'âge légal de la pension : les personnes restent plus longtemps dans le système. Corrigée de cet effet, la hausse sur un an tombe de 4,5 % à 1,6 % [[inami]]. Parler d'explosion sans cette correction est trompeur.</p>
+{{graphique:invalidite}}
 <p>Les troubles mentaux, dont la dépression et l'épuisement professionnel, sont la première cause [[invalides]]. La réponse politique a surtout porté sur le contrôle. La Cour des comptes n'a pas reçu la justification de l'hypothèse centrale, selon laquelle 3 % des bénéficiaires quitteraient le régime chaque année. L'économie attendue du suivi médical en 2029 a déjà été revue de 868,8 à 670,8 millions d'euros [[cdc-malades]].</p>
 
 <h2>Une facture de soins qui augmente plus vite que l'économie</h2>
-<p>Le budget de l'assurance soins de santé atteint 46,8 milliards d'euros en 2026, avec 471 millions d'économies [[inami-budget]]. Le Bureau du Plan projette une hausse des dépenses nettes de 37,7 à 48,6 milliards entre 2025 et 2035, en euros constants. Les plus de 65 ans expliquent les deux tiers de cette hausse [[bfp-sante]].</p>
-<p>Les médicaments augmentent le plus vite. En pharmacie, 25 substances coûtent 1,37 milliard d'euros, soit 36 % de la dépense pour 19 % des volumes [[cbip]]. Une part croissante des remises négociées avec les firmes passe par des conventions confidentielles [[bfp-sante]]. Le coût réel d'un médicament échappe donc au débat public.</p>
+<p>Le budget de l'assurance soins de santé atteint 46,8 milliards d'euros en 2026, avec 471 millions d'économies [[inami-budget]]. Le Bureau du Plan projette une hausse des dépenses nettes de 37,7 à 48,6 milliards entre 2025 et 2035, à politique inchangée. Les plus de 65 ans expliquent les deux tiers de cette hausse [[bfp-sante]].</p>
+<p>Les médicaments passeraient à eux seuls de 7 à 10,4 milliards, soit 49 % de plus [[bfp-sante]]. En pharmacie, 25 substances coûtent 1,37 milliard d'euros, soit 36 % de la dépense pour 19 % des volumes [[cbip]].</p>
 
 <h2>Hôpitaux et soignants : une capacité sous tension</h2>
 <p>L'étude MAHA de Belfius porte le résultat courant des hôpitaux généraux à 18 millions d'euros en 2025, soit 0,1 % du chiffre d'affaires. Ils sont 43 % à être en déficit, et l'absentéisme atteint 10,2 % [[maha]].</p>
@@ -119,12 +121,12 @@ PAGES.append(dict(
   ("Évolution en lecture depuis 2018", "-36 points en Flandre, -15 en Fédération [[pisa-ulg]]", "solide"),
   ("Écart entre élèves favorisés et défavorisés", "92 points en Flandre, 78 en Fédération [[pisa-ulg]]", "solide"),
   ("Mathématiques et sciences en Fédération", "467 et 482, moyenne OCDE 463 et 482 [[pisa-csc]]", "solide"),
-  ("Élèves au niveau minimal en mathématiques", "72 % en Belgique, 65 % dans l'OCDE [[pisa-ocde]]", "solide"),
+  ("Recul en Fédération depuis 2018", "28 points en mathématiques, 15 en lecture, 3 en sciences [[glatigny]]", "solide"),
  ],
  corps="""
 <h2>Ce que montre PISA 2025</h2>
 {{graphique:pisa}}
-<p>Le débat francophone insiste sur la Fédération Wallonie-Bruxelles. En lecture, son score a perdu 15 points entre 2018 et 2025, contre 36 pour la Flandre. Les deux systèmes sont désormais presque à égalité [[pisa-ulg]]. En sciences, la Flandre garde une avance de 14 points [[doc-a]].</p>
+<p>Le débat francophone insiste sur la Fédération Wallonie-Bruxelles. En lecture, son score a perdu 15 points entre 2018 et 2025, contre 36 pour la Flandre. Les deux systèmes sont désormais presque à égalité [[pisa-ulg]]. En sciences, la Flandre garde une avance de 14 points, avec 496 contre 482 [[pisa-cahier]].</p>
 <p>La Fédération se situe à la moyenne de l'OCDE en sciences et légèrement au-dessus en lecture et en mathématiques. Par rapport à 2022, elle recule en lecture et en mathématiques, et progresse un peu en sciences [[pisa-csc]].</p>
 
 <h2>Le même résultat, trois récits</h2>
@@ -136,11 +138,11 @@ PAGES.append(dict(
 <p>Cette inégalité a une suite sur le marché du travail, où le taux d'emploi varie de 39 points selon le diplôme [[statbel-t2]]. La page <a href="emploi.html">Emploi</a> développe ce point.</p>
 
 <h2>Climat de classe et motivation</h2>
-<p>Selon les synthèses de départ, 26 % des élèves belges jugent que l'école a été une perte de temps, contre 24 % dans l'OCDE [[pisa-ocde]]. En Fédération Wallonie-Bruxelles, les enseignants consacreraient 21 minutes sur 100 à la discipline, contre 9 en Estonie [[pisa-mr]]. Cette seconde donnée vient de l'enquête TALIS, citée par un parti qui a choisi le point de comparaison le plus défavorable.</p>
+<p>En Fédération Wallonie-Bruxelles, 27,6 % des élèves jugent que l'école a été une perte de temps, contre 23,9 % dans l'OCDE [[pisa-cahier]]. Les enseignants y consacreraient 21 minutes sur 100 à la discipline, contre 9 en Estonie [[pisa-mr]]. Cette seconde donnée vient de l'enquête TALIS, citée par un parti qui a choisi le point de comparaison le plus défavorable.</p>
 """,
- nuance="""<p>En mathématiques, 72 % des élèves belges atteignent le niveau minimal, contre 65 % en moyenne dans l'OCDE, et 10 % sont très performants, contre 8 % [[pisa-ocde]]. Le recul n'est pas propre à la Belgique : les moyennes de l'OCDE baissent aussi.</p>""",
+ nuance="""<p>En sciences, la Fédération Wallonie-Bruxelles obtient exactement la moyenne de l'OCDE, et la Flandre la dépasse nettement [[pisa-cahier]]. Le recul n'est pas propre à la Belgique : les moyennes de l'OCDE baissent aussi.</p>""",
  inconnu="""<p>PISA repose en Fédération Wallonie-Bruxelles sur 2 819 élèves de 98 écoles [[pisa-ulg]]. Un écart de quelques points n'a pas de sens. L'enquête ne mesure ni les métiers techniques, ni la seconde langue nationale, ni la pénurie d'enseignants, que nous n'avons pas pu documenter avec une source commune aux deux Communautés.</p>""",
- debat="""<p>Côté francophone, les réformes portent sur un test diagnostique en quatrième primaire, un seuil de réussite relevé de 50 à 60 % et l'interdiction du smartphone récréatif [[glatigny]]. Relever une exigence peut tirer le niveau vers le haut, ou augmenter les redoublements. Les sources lues ne permettent pas de trancher.</p>""",
+ debat="""<p>Côté francophone, les réformes portent sur un test diagnostique en quatrième primaire, un seuil de réussite relevé à 60 % et une heure de mathématiques en plus en première secondaire [[glatigny]]. Relever une exigence peut tirer le niveau vers le haut, ou augmenter les redoublements. Les sources lues ne permettent pas de trancher.</p>""",
 ))
 
 PAGES.append(dict(
@@ -170,6 +172,7 @@ PAGES.append(dict(
 
 <h2>La facture de l'entretien différé</h2>
 <p>La Wallonie gère 5 661 ouvrages d'art. Environ 40 présentent des défauts très importants. Son effort passe de 57 millions d'euros en 2025 à 88 millions par an dès 2027. Une enquête de la RTBF affirme que certains ouvrages très dégradés restent ouverts [[ponts]].</p>
+{{graphique:entretien}}
 <p>La Commission européenne estime le coût de la congestion routière à 5,3 milliards d'euros en 2024 [[ce-pays]]. Il s'agit d'une valeur du temps perdu et des nuisances, pas d'une dépense réelle.</p>
 """,
  nuance="""<p>Le port reste le deuxième d'Europe [[europost]], avec une part de marché de 29,3 % dans sa zone de concurrence [[port25]]. Les investissements dans les conteneurs et le rail sont engagés. L'état moyen des ponts wallons ne se déduit pas des 40 cas les plus graves, qui représentent moins de 1 % du parc.</p>""",
@@ -195,6 +198,7 @@ PAGES.append(dict(
 
 <h2>Des normes qui changent d'un facteur trente</h2>
 <p>En 2020, l'agence flamande des déchets recommandait un maximum de 20 nanogrammes de PFOS par kilo et par jour. Une semaine plus tard, l'Autorité européenne de sécurité des aliments fixait 0,63 nanogramme pour quatre PFAS réunis, soit environ trente fois moins [[daardaar]]. Un sol jugé acceptable un jour ne l'était plus le suivant.</p>
+{{graphique:norme_pfas}}
 <p>Ce décalage a eu un coût public. Le Conseil d'État a suspendu en avril 2022 les chantiers de l'Oosterweel, la grande liaison routière d'Anvers, faute de permis pour évacuer les terres contaminées [[daardaar]].</p>
 
 <h2>Qui paie ?</h2>
@@ -227,7 +231,8 @@ PAGES.append(dict(
  corps="""
 <h2>Que valent les tonnes saisies ?</h2>
 <p>Les saisies à Anvers se sont effondrées en 2024, avant de remonter en 2025 [[cocaine]]. Les douanes rappellent qu'une saisie mesure autant les contrôles et les changements de route que le trafic lui-même [[cocaine]]. Une baisse peut signifier moins de drogue, ou une drogue mieux cachée.</p>
-<p>La capacité de contrôle donne un repère plus stable. Les douanes ont scanné 72 500 conteneurs à risque en 2025, soit environ un cinquième de l'objectif [[douanes]]. Même atteint, cet objectif ne couvrirait qu'une petite partie des millions de conteneurs qui passent par le port.</p>
+{{graphique:cocaine}}
+<p>La capacité de contrôle donne un repère plus stable. Les douanes ont scanné 72 500 conteneurs à risque en 2025, contre 45 000 en 2023. C'est environ un cinquième de l'objectif [[douanes]]. Même atteint, cet objectif ne couvrirait qu'une petite partie des millions de conteneurs qui passent par le port.</p>
 
 <h2>Bruxelles : la violence visible et le reste</h2>
 <p>La police a enregistré 101 fusillades en 2025 [[safe]]. Pour 2026, BX1 fait état de 80 incidents avec coups de feu [[tirs26]]. Cette baisse apparente reste à confirmer, car la définition utilisée n'est pas précisée.</p>
@@ -263,11 +268,12 @@ PAGES.append(dict(
  corps="""
 <h2>Que mesure la hausse des incidents ?</h2>
 <p>Les signalements augmentent nettement. Une part de cette hausse peut venir de l'obligation de notifier, étendue par la loi NIS2, et la source ne permet pas de séparer les deux effets [[cyber-bt]]. Le détail aide : les compromissions de comptes ont doublé en 2025, alors que les rançongiciels ont légèrement reculé [[ccb]].</p>
+{{graphique:cyber}}
 <p>Les fuites de données donnent un autre signal. L'Echo en a recensé au moins 47 entre janvier et le 24 octobre 2026, dans des communes, des hôpitaux et des entreprises [[fuites]]. Le Centre pour la cybersécurité en comptait 40 pour toute l'année 2025, mais les deux relevés n'ont pas la même méthode. La comparaison est donc fragile.</p>
 
 <h2>NIS2 : la règle est là, les moyens moins</h2>
 <p>La Cour des comptes juge la plupart des entités fédérales mal préparées à l'échéance du 18 avril 2027. Toutes n'ont pas de feuille de route formelle, le financement pluriannuel est incertain et les spécialistes manquent [[nis2]].</p>
-<p>Les petites entreprises sont dans la même situation. Moins d'un quart d'entre elles auraient une politique de cybersécurité formelle, contre 61 % des grandes [[shinka]]. Or une grande organisation bien protégée reste exposée par ses fournisseurs.</p>
+<p>Les entreprises ont aussi des retards simples à combler. Sur 250 sociétés interrogées en juillet 2025, neuf sur dix avaient un antivirus, mais moins de la moitié utilisait la double authentification [[ccb-enquete]]. Or une grande organisation bien protégée reste exposée par ses fournisseurs.</p>
 
 <h2>Une dépendance que la panne rend visible</h2>
 <p>Les 12 et 13 novembre 2026, les services Microsoft 365 ont été interrompus pendant environ 24 heures pour des clients de plusieurs pays. L'IWEPS y voit un signe de la vulnérabilité des entreprises et des États face à des services surtout américains [[iweps]]. L'incident venait d'un défaut technique, pas d'une attaque.</p>
@@ -275,7 +281,7 @@ PAGES.append(dict(
 <p>La question est aussi juridique. Un centre de données situé à Bruxelles mais exploité par une société américaine reste soumis au droit américain. Proximus, retenu en 2026 pour le cloud des institutions européennes, atteint le niveau 2 sur l'échelle européenne de souveraineté, soit le minimum exigé. Son offre repose en partie sur Google Cloud [[cloud]].</p>
 
 <h2>Sous la mer du Nord</h2>
-<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. L'entretien des câbles européens repose sur peu d'acteurs, selon une audition parlementaire française citée par la synthèse A [[cables]]. Nous ne détaillons ni tracés ni points d'atterrissement.</p>
+<p>Des câbles de données, des gazoducs et des câbles électriques traversent la zone belge. Depuis avril 2024, un pacte de sécurité lie la Belgique et cinq pays riverains [[mer-nord]]. Nous ne détaillons ni tracés ni points d'atterrissement.</p>
 """,
  nuance="""<p>Les attaques par déni de service sont restées stables en 2025, avec 63 cas [[ccb]]. Le règlement européen sur les données limite depuis septembre 2025 les frais de changement de fournisseur, et les interdira à partir du 12 janvier 2027 [[iweps]]. La dépendance peut donc diminuer, à condition que des solutions de rechange existent.</p>""",
  inconnu="""<p>Les incidents non signalés sont par définition inconnus. Beaucoup de chiffres sur la cybersécurité viennent d'entreprises qui vendent de la protection. Nous avons écarté leurs projections. L'inventaire des logiciels et contrats dont dépend l'État fédéral n'est pas public.</p>""",

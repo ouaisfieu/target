@@ -6,7 +6,9 @@ NB = "\u00a0"
 
 
 def fr(v):
-    return f"{v:.1f}".replace(".", ",") if isinstance(v, float) else str(v)
+    if isinstance(v, float):
+        return f"{v:.2f}".rstrip("0").rstrip(".").replace(".", ",") if v < 1 else f"{v:.1f}".replace(".", ",")
+    return f"{v:,}".replace(",", NB)
 
 
 def table_donnees(entetes, lignes):
@@ -18,7 +20,7 @@ def table_donnees(entetes, lignes):
 def barres(lignes, titre, note, e1, e2, unite="", maxi=None):
     maxi = maxi or max(v for _, v in lignes)
     corps = "".join(
-        f'<div class="b"><dt>{html.escape(n)}</dt><dd><span class="piste"><span class="trait" style="width:{100 * v / maxi:.1f}%"></span></span>'
+        f'<div class="b"><dt>{html.escape(n, quote=False)}</dt><dd><span class="piste"><span class="trait" style="width:{100 * v / maxi:.1f}%"></span></span>'
         f"<span class=\"val\">{fr(v)}{unite}</span></dd></div>" for n, v in lignes)
     note = f'<p class="note">{note}</p>' if note else ""
     return f'<figure class="graphe"><figcaption>{titre}</figcaption><dl class="barres">{corps}</dl>{note}</figure>'
@@ -89,12 +91,93 @@ def emploi():
                   "Deuxième trimestre 2026, enquête sur les forces de travail. [[statbel-t2]]", "Diplôme", "%", f"{NB}%", 100)
 
 
-GRAPHIQUES = {"deficit": deficit, "pisa": pisa, "arope": arope, "emploi": emploi}
+def prix_record():
+    return barres([("Belgique, 24 juin 2026", 1038), ("Belgique, veille", 658), ("France, 24 juin 2026", 281)],
+                  "Prix de gros de l'électricité pendant le pic du soir, en euros par mégawattheure",
+                  "Prix d'un quart d'heure, arrondis. Le record du 24 juin a été atteint à 20 h 45. Celui de la veille était lui-même le précédent record belge. [[kpler]]",
+                  "", "")
+
+
+def canicule():
+    return barres([("Première vague, 18 juin au 3 juillet", 2035), ("Autres vagues de l'été", 900)],
+                  "Décès supplémentaires pendant l'été 2026",
+                  "Écart entre les décès observés et attendus. Le second chiffre est la différence avec le total de 2 935. [[chaleur-en]]", "", "")
+
+
+def prisons():
+    return barres([("Gand", 162), ("Anvers", 154), ("Lantin", 149), ("Moyenne du pays", 123)],
+                  "Détenus pour 100 places, mars 2026",
+                  "À 100, une prison est pleine. Calcul à partir des détenus et des places de chaque établissement. [[vasilescu]]", "", "")
+
+
+def euroclear():
+    return barres([("Avoirs russes sanctionnés", 202), ("Fonds propres d'Euroclear", 9.2)],
+                  "Avoirs russes et fonds propres chez Euroclear, en milliards d'euros",
+                  "Fin juin 2026. Les avoirs ont pour contrepartie une dette envers leur propriétaire russe. L'écart mesure une exposition, pas une perte probable. [[euroclear]]", "", "")
+
+
+def cocaine():
+    return barres([("2014", 8.1), ("2018", 50.6), ("2019", 61.8), ("2023", 121.1), ("2024", 44.3), ("2025", 55.0)],
+                  "Cocaïne saisie au port d'Anvers, en tonnes",
+                  "Seules les années citées par la source figurent ici : l'échelle du temps n'est pas régulière. Pour 2023, une autre source donne 116 tonnes. [[douanes cocaine]]", "", "")
+
+
+def cyber():
+    return barres([("2024", 372), ("2025", 556), ("2026, neuf premiers mois", 588)],
+                  "Incidents informatiques signalés au niveau national",
+                  "La hausse mêle davantage d'attaques et davantage de déclarations. [[cyber-bt]]", "", "")
+
+
+def defense():
+    return barres([("2025, selon Eurostat", 1.4), ("2025, selon l'OTAN", 2.0), ("Objectif de l'OTAN pour 2035", 3.5)],
+                  "Dépenses de défense, en % du PIB",
+                  "L'Europe compte le matériel à la livraison, l'OTAN au paiement. [[ouvalargent otan-bt]]", "", "", f"{NB}%")
+
+
+def patrimoine():
+    return barres([("Les 10 % les plus riches", 54.4), ("Les 40 % suivants", 37.9), ("La moitié la moins riche", 7.7)],
+                  "Part du patrimoine net des ménages, en %",
+                  "Premier trimestre 2026. La part du milieu est obtenue par différence. [[bnb-distrib]]", "", "", f"{NB}%")
+
+
+def effort():
+    return barres([("Mars", 4.9), ("Juillet", 7.7), ("Objectif du gouvernement", 10.0)],
+                  "Effort budgétaire jugé nécessaire pour 2029, en milliards d'euros",
+                  "Estimations successives de 2026. L'objectif de 10 milliards a été fixé en juillet et n'a pas été réparti. [[rtbf-crise]]", "", "")
+
+
+def investissement():
+    return barres([("2016-2019", 15.3), ("Depuis 2023", 0.8)],
+                  "Part de la Belgique dans les investissements européens annoncés en chimie et pharmacie, en %",
+                  "Compilation d'annonces par la fédération du secteur. [[essenscia-inv]]", "", "", f"{NB}%")
+
+
+def invalidite():
+    return barres([("Troubles mentaux", 39), ("Os, muscles et articulations", 31), ("Autres causes", 30)],
+                  "Causes d'invalidité des salariés et chômeurs fin 2025, en %",
+                  "Calcul à partir de 209 245 et 169 238 cas sur 537 728. Les indépendants ne sont pas compris. [[invalides]]", "", "", f"{NB}%")
+
+
+def entretien():
+    return barres([("2025", 57), ("Dès 2027", 88)],
+                  "Budget annuel wallon pour les ponts et ouvrages d'art, en millions d'euros",
+                  "Montants annoncés, pas encore dépensés pour 2027. [[ponts]]", "", "")
+
+
+def norme_pfas():
+    return barres([("Agence flamande, 2020", 20.0), ("Autorité européenne, une semaine après", 0.63)],
+                  "Dose jugée acceptable, en nanogrammes par kilo et par jour",
+                  "La valeur flamande porte sur le PFOS seul, l'européenne sur quatre PFAS réunis. [[daardaar]]", "", "")
+
+
+GRAPHIQUES = {f.__name__: f for f in (
+    deficit, pisa, arope, emploi, prix_record, canicule, prisons, euroclear, cocaine, cyber, defense, patrimoine, effort,
+    investissement, invalidite, entretien, norme_pfas)}
 
 
 def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):
     pos = {i: (mx + x * (L - 2 * mx), my + y * (H - 2 * my)) for i, _, x, y in noeuds}
-    dim = {i: (len(n) * corps * .54 + corps * 1.5, corps * 2.2) for i, n, _, _ in noeuds}
+    dim = {i: (len(n) * corps * .53 + corps * 1.3, corps * 2.1) for i, n, _, _ in noeuds}
     # aucune étiquette ne sort du cadre
     pos = {i: (min(max(x, dim[i][0] / 2 + 2), L - dim[i][0] / 2 - 2), y) for i, (x, y) in pos.items()}
 
@@ -128,7 +211,7 @@ def _trace(noeuds, liens, noms, L, H, corps, mx, my, cl):
 def schema(noeuds, liens, statut, noms):
     leg = "".join(f'<li><svg viewBox="0 0 34 10" aria-hidden="true"><g class="arc {k}"><path class="trace" d="M1 5H33"/></g></svg>{v[0]}</li>'
                   for k, v in statut.items())
-    etroit = [(i, {"social": "Social, santé"}.get(i, n).replace("Climat, eau", "Climat"), x, y) for i, n, x, y in noeuds]
-    return (f'<figure class="schema">{_trace(noeuds, liens, noms, 760, 440, 17, 60, 24, "large")}'
-            f'{_trace(etroit, liens, noms, 358, 430, 14, 40, 20, "etroit")}'
+    large, etroit = [(n[0], *n[1:4]) for n in noeuds], [(n[0], *n[4:7]) for n in noeuds]
+    return (f'<figure class="schema">{_trace(large, liens, noms, 920, 600, 16, 70, 24, "large")}'
+            f'{_trace(etroit, liens, noms, 358, 640, 13.5, 40, 20, "etroit")}'
             f'<figcaption><ul class="cles">{leg}</ul><span>Une flèche se lit « aggrave ». Le choix des liens est le nôtre.</span></figcaption></figure>')
